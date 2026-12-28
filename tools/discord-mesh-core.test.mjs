@@ -346,6 +346,28 @@ test('Ядро: 26 героинь + тренер — общая история �
 
     assert.deepEqual(warnings, [], `предупреждений быть не должно: ${warnings.join(' | ')}`)
     assert.equal(chat.members.length, 27)
+
+    // Auto seats use the same Messaging instance and the same human-only gate.
+    resetCounters()
+    state().general.chatId = chatId
+    service.kernel.addMember = async (group, id) => {
+      rosterSet.add(id)
+      const current = messaging.chats.get(group)
+      await messaging.saveChat({...current,members:[...current.members,id],needsProjection:true},()=>{})
+      await messaging.projectChats()
+    }
+    service.kernel.onPlayerMessage = async ({trainerId,trainerName,text,discordMessageId}) => {
+      await messaging.send(trainerId,trainerName,{sessionKey,text,requestId:'discord:'+discordMessageId},undefined,()=>rosterSet,true)
+    }
+    const joined = await service.simulateIncomingPlayer({discordUserId:'812345678901234567',username:'Нина',text:'Спешл Уик, как прошёл день?',messageId:'new-seat'})
+    await flush()
+    assert.equal(joined.ok,true)
+    const actual = deliveries.find(d=>d.sender===joined.trainerId)
+    assert.equal(actual.byPlayer,true)
+    assert.equal(actual.senderName,'Нина · тренер')
+    assert.equal(actual.audience.length,28)
+    assert.ok(!receivedIds().includes(joined.trainerId)&&received.length<=2)
+    assert.deepEqual(warnings,[])
   } finally {
     messaging.setNotifyGate?.(undefined)
     messaging.dispose()

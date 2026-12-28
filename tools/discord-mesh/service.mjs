@@ -2,6 +2,17 @@
 // Один управляющий бот + вебхуки; беседы, приглашения и приватность — здесь,
 // сознания и память героинь остаются в Kazusa (kernel).
 import fs from 'node:fs'
+import {randomBytes} from 'node:crypto'
+
+const roles = new Map([
+  ['character','свой персонаж'], ['trainer','тренер'], ['passerby','прохожий'], ['fan','болельщик'],
+  ['reporter','корреспондент'], ['photographer','фотограф'], ['student','ученик'],
+])
+function playerName(raw, role) {
+  const name = cleanText(String(raw || 'Игрок'), 40).replace(/[\r\n@<>【】·]/g, ' ')
+  assertNoSecret(name, 'Имя')
+  return name + ' · ' + (roles.get(role) ?? 'тренер')
+}
 import path from 'node:path'
 import {
   JsonStateStore, LinkCodeStore, newId, newInviteId,
@@ -37,6 +48,7 @@ export const DEFAULT_CONFIG = Object.freeze({
   maxBotMessagesPerWindow: 12,
   router: {maxResponders: 2, decisionCandidates: 6, threshold: 0.55},
   limits: DEFAULT_LIMITS,
+  autoTrainer: true,
   allowedTrainerIds: [],
   trainerNames: {},
   assetPort: 0,
@@ -116,6 +128,8 @@ export class DiscordMeshService {
   async init() {
     const s = this.state
     await this.migrateState()
+    s.playerRoles ??= {}
+    s.optedOut ??= {}
     if (typeof this.kernel.ensureGeneral !== 'function') throw new Error('Ядро Kazusa не умеет создавать общий чат')
     const ids = this.roster.generalMemberIds(Object.keys(s.links.trainerToDiscord ?? {}))
     const previous = s.general.chatId
@@ -322,13 +336,61 @@ export class DiscordMeshService {
 
   // --- Привязка тренеров -----------------------------------------------------
 
+  characterRole(userId) {
+    const profile = this.config.characterRoles?.[userId]
+    if (!profile || typeof profile.name !== 'string' || typeof profile.role !== 'string') return
+    const name = cleanText(profile.name, 40)
+    const role = cleanText(profile.role, 32)
+    if (!name || !role || /[\r\n@<>·]/.test(name + role) || this.roster.resolve(name)) return
+    if (Object.values(this.config.trainerNames).some(n => String(n).toLowerCase() === name.toLowerCase())) return
+    const label = name + ' · ' + role
+    assertNoSecret(label, 'Роль')
+    return label
+  }
+
+  // The account gets a persistent, opaque Mesh identity, never an existing agent.
+  async participant(userId, name, role) {
+    if (!isSnowflake(userId) || (role && !roles.has(role))) return
+    return this.withChatLock('mesh:players', async () => {
+      const s = this.state
+      let id = this.trainerForDiscord(userId)
+      if (!id && (!this.config.autoTrainer || (s.optedOut[userId] && !role))) return
+      const next = role ?? s.playerRoles[id] ?? 'trainer'
+      const label = next === 'character' ? this.characterRole(userId) : playerName(name, next)
+      if (!label) return
+      if (!id) {
+        do { id = 'trainer_mesh_' + randomBytes(9).toString('hex') }
+        while (s.links.names[id] || this.config.allowedTrainerIds.includes(id))
+        s.links.discordToTrainer[userId] = id
+        s.links.trainerToDiscord[id] = userId
+        try {
+          await this.kernel.addMember(s.general.chatId, id)
+        } catch (error) {
+          delete s.links.discordToTrainer[userId]
+          delete s.links.trainerToDiscord[id]
+          throw error
+        }
+      }
+      delete s.optedOut[userId]
+      s.playerRoles[id] = next
+      s.links.names[id] = label
+      await this.store.save()
+      return id
+    })
+  }
+
   allowedTrainer(trainerId) {
+    if (String(trainerId).startsWith('trainer_mesh_')) return false
     if (!TRAINER_ID.test(String(trainerId ?? ''))) return false
     const allowed = this.config.allowedTrainerIds
     return !allowed.length || allowed.includes(trainerId)
   }
 
-  async linkTrainer(discordUserId, discordName, trainerId) {
+  linkTrainer(discordUserId, discordName, trainerId) {
+    return this.withChatLock('mesh:players', () => this.bindIdentity(discordUserId, discordName, trainerId))
+  }
+
+  async bindIdentity(discordUserId, discordName, trainerId) {
     if (!isSnowflake(discordUserId)) throw new Error('Некорректный Discord ID')
     if (!this.allowedTrainer(trainerId)) throw new Error(`Тренер ${trainerId} не разрешён в этом мире`)
     const links = this.state.links
@@ -347,6 +409,8 @@ export class DiscordMeshService {
       delete links.discordToTrainer[oldDiscord]
     }
     if (oldTrainer !== trainerId) delete links.discordToTrainer[discordUserId]
+    delete this.state.optedOut[discordUserId]
+    this.state.playerRoles[trainerId] = 'trainer'
     links.discordToTrainer[discordUserId] = trainerId
     links.trainerToDiscord[trainerId] = discordUserId
     links.names = {...(links.names ?? {}), [trainerId]: discordName || this.nameOf(trainerId)}
@@ -632,12 +696,17 @@ export class DiscordMeshService {
   async resolveTrainerForInvite(query) {
     if (typeof query !== 'string') return undefined
     const q = query.trim()
-    if (this.state.links.trainerToDiscord[q]) return {id: q, name: this.nameOf(q)}
+    const links = this.state.links
+    if (Object.hasOwn(links.trainerToDiscord,q)) return {id:q,name:this.nameOf(q)}
+    const account = isSnowflake(q) && this.trainerForDiscord(q)
+    if (account) return {id:account,name:this.nameOf(account)}
     const lower = q.toLowerCase()
-    for (const [trainerId, discordId] of Object.entries(this.state.links.trainerToDiscord)) {
-      const name = this.nameOf(trainerId).toLowerCase()
-      if (name === lower || discordId === q) return {id: trainerId, name: this.nameOf(trainerId)}
-    }
+    const matches = Object.keys(links.trainerToDiscord).filter(id => {
+      const label = this.nameOf(id).toLowerCase()
+      return label === lower || label.split(' · ')[0] === lower
+    })
+    if (matches.length > 1) throw Error('Несколько участников с таким именем. Укажите точный ID.')
+    if (matches.length === 1) return {id:matches[0],name:this.nameOf(matches[0])}
     return undefined
   }
 
@@ -723,6 +792,7 @@ export class DiscordMeshService {
     if (!hook?.token) throw new Error('Discord не выдал токен вебхука для #общий')
 
     await this.registerApplicationCommands(app.id)
+    this.state.roleCommand = true
 
     this.state.guildId = guildId
     this.state.categoryId = category.id
@@ -771,6 +841,11 @@ export class DiscordMeshService {
 
   commands() {
     return [
+      {
+        name: 'role', description: 'Ваша роль в разговорах Shiokaze. Без выбора вы тренер',
+        options: [{type: 3, name: 'as', description: 'Выберите роль', required: true,
+          choices: Array.from(roles, ([value,name]) => ({value,name}))}],
+      },
       {
         name: 'link', description: 'Привязать Discord к тренеру по одноразовому коду',
         options: [{type: 3, name: 'code', description: 'Код из команды link-code', required: true, min_length: 8, max_length: 8}],
@@ -833,7 +908,7 @@ export class DiscordMeshService {
   }
 
   async handleMessageCreate(data) {
-    if (!data || data.author?.bot || data.webhook_id) return {ignored: 'bot'}
+    if (!data || data.author?.bot || data.author?.system || data.webhook_id) return {ignored: 'bot'}
     const guildId = data.guild_id ?? data.guildId
     if (!guildId || (this.state.guildId && guildId !== this.state.guildId)) return {ignored: 'guild'}
     const conv = data.channel_id === this.state.channelId
@@ -864,11 +939,6 @@ export class DiscordMeshService {
     list.push(now)
     this.incomingTimes.set(authorId, list)
 
-    const trainerId = this.trainerForDiscord(authorId)
-    if (!trainerId) {
-      await this.notifyUnlinked(authorId, data.channel_id)
-      return {ignored: 'unlinked'}
-    }
     if (text.length > 1000) {
       await this.safeDM(authorId, 'Сообщение длиннее 1000 знаков не передано героиням. Сократите его, пожалуйста.')
       return {ignored: 'too-long'}
@@ -881,6 +951,15 @@ export class DiscordMeshService {
       return {blocked: 'secret'}
     }
 
+    const display = data.member?.nick ?? data.author?.global_name ?? data.author?.username ?? 'Игрок'
+    let trainerId = this.trainerForDiscord(authorId)
+    if (!trainerId && (conv.general || this.convAccess(conv) === 'open')) {
+      trainerId = await this.participant(authorId, display)
+    }
+    if (!trainerId) {
+      await this.notifyUnlinked(authorId, data.channel_id)
+      return {ignored: 'unlinked'}
+    }
     // Автовход сообщением разрешён только в явно открытую группу (access: "open").
     // В invitation-only тренер должен сначала принять адресное приглашение.
     if (!(await this.isMember(conv, trainerId))) {
@@ -896,7 +975,11 @@ export class DiscordMeshService {
         return {denied: 'not-member'}
       }
     }
-    const trainerName = data.member?.nick ?? data.author?.global_name ?? data.author?.username ?? this.nameOf(trainerId)
+    if (this.trainerForDiscord(authorId) !== trainerId) return {ignored:'unlinked'}
+    const role = this.state.playerRoles[trainerId]
+    const trainerName = role === 'character'
+      ? this.characterRole(authorId) ?? playerName(display, 'trainer')
+      : playerName(display, role)
     this.state.links.names = {...(this.state.links.names ?? {}), [trainerId]: trainerName}
     this.recordRecent(conv.chatId, {senderId: trainerId, senderName: trainerName, text, at: now, isHuman: true})
     this.state.activity[trainerId] = {...(this.state.activity[trainerId] ?? {}), status: 'online', lastSeenAt: now, activeChatId: conv.chatId}
@@ -922,7 +1005,7 @@ export class DiscordMeshService {
     const now = this.now()
     if ((this.unlinkedNoticeAt.get(discordUserId) ?? 0) + 60_000 > now) return
     this.unlinkedNoticeAt.set(discordUserId, now)
-    await this.safeDM(discordUserId, 'Чтобы говорить с героинями Shiokaze, привяжите Discord к тренеру: получите код у администратора и введите /link код.')
+    await this.safeDM(discordUserId, 'Для возвращения используйте /role в общем канале или привяжите Discord к тренеру: получите код у администратора и введите /link код.')
   }
 
   async safeDM(userId, content, components) {
@@ -941,13 +1024,24 @@ export class DiscordMeshService {
    * Полный отзыв привязки: убирает тренера из всех бесед и приватных веток,
    * отзывает приглашения, затем удаляет связь Discord ↔ тренер.
    */
-  async revokeLink(discordUserId) {
+  revokeLink(discordUserId) {
+    return this.withChatLock('mesh:players', () => this.removeIdentity(discordUserId))
+  }
+
+  async removeIdentity(discordUserId) {
     const trainerId = this.trainerForDiscord(discordUserId)
-    if (!trainerId) return {ok: false, message: 'Этот Discord-аккаунт не привязан ни к одному тренеру.'}
+    if (!trainerId) {
+      if (!isSnowflake(discordUserId)) return {ok:false, message:'Нет профиля.'}
+      this.state.optedOut[discordUserId] = true
+      await this.store.save()
+      return {ok:true, message:'Автовход отключён. Вернуться можно через /role или /link.'}
+    }
     await this.removeTrainerAccess(trainerId, discordUserId)
     delete this.state.links.trainerToDiscord[trainerId]
     delete this.state.links.discordToTrainer[discordUserId]
     delete this.state.activeChats[trainerId]
+    this.state.optedOut[discordUserId] = true
+    delete this.state.playerRoles[trainerId]
     await this.store.save()
     return {ok: true, trainerId, message: `Discord отвязан от тренера ${this.nameOf(trainerId)}. Доступ к приватным веткам отозван.`}
   }
@@ -1517,14 +1611,27 @@ export class DiscordMeshService {
     const options = Array.isArray(data.data?.options) ? data.data.options : []
     const option = (name) => String(options.find((o) => o.name === name)?.value ?? '')
     const boolOption = (name) => options.find((o) => o.name === name)?.value === true
+    const localUser = data.guild_id === this.state.guildId && data.member?.user && !data.member.user.bot
     const requireTrainer = async () => {
-      const trainerId = this.trainerForDiscord(userId)
+      const trainerId = this.trainerForDiscord(userId) ?? (localUser ? await this.participant(userId, userName) : undefined)
       if (!trainerId) await reply('Сначала привяжите Discord к тренеру: /link <код>. Код выдаёт администратор командой link-code.')
       return trainerId
     }
     try {
       if (data.type === 2) {
         const commandName = data.data?.name
+        if (data.guild_id && data.guild_id !== this.state.guildId) {
+          await reply('Команда доступна только на сервере Shiokaze.')
+          return {ok:false}
+        }
+        if (commandName === 'role') {
+          const role = option('as')
+          const id = localUser && roles.has(role) && await this.participant(userId, userName, role)
+          await reply(id ? 'Следующие сообщения будут от имени «' + this.nameOf(id) + '». Доступ к беседам не меняется.'
+            : role === 'character' ? 'Попросите владельца назначить вам персонажа в characterRoles.'
+            : 'Выберите роль на сервере Shiokaze. При закрытой регистрации нужен /link.')
+          return {ok:Boolean(id)}
+        }
         if (commandName === 'link') {
           const result = await this.redeemLinkCode(option('code'), {id: userId, name: userName})
           await reply(result.message)
@@ -1964,6 +2071,12 @@ export async function startMeshRuntime({
     roster, kernel, discord, statePath, linkCodesPath, logger,
   })
   await service.init()
+  if (!service.state.roleCommand && discord.getCurrentApplication) {
+    const app = await discord.getCurrentApplication()
+    await service.registerApplicationCommands(app.id)
+    service.state.roleCommand = true
+    await service.store.save()
+  }
   gateway.on('dispatch', (name, data) => {
     service.handleDispatch(name, data).catch((error) => logger(`Dispatch ${name}: ${String(error)}`))
   })

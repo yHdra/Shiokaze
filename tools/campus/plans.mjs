@@ -38,6 +38,11 @@ export function sharedPlans(io,people,notice){
    if(!people.has(id))continue
    s.planNotes??={}
    s.planNotes[id]={at:when,who:other(p,id),where:p.where,met}
+   // One recent, mutually witnessed meeting. No transcript or inferred outcome.
+   if(met){
+    s.recentMeeting??={}
+    s.recentMeeting[id]={at:when,who:other(p,id),where:p.where}
+   }
   }
  }
  function close(s,now){

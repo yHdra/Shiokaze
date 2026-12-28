@@ -11,17 +11,17 @@ test('1.3 · полная поставка, повторный запуск и �
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
   const folder=path.join(dir,'world')
   const manifest=JSON.parse(fs.readFileSync(path.join(root,'data/personas-1.3.json'),'utf8'))
-  assert.equal(Object.keys(manifest).length,119)
+  assert.equal(Object.keys(manifest).length,121)
   for(const rel of Object.keys(manifest)){
-    assert.match(rel,/^(shared\/wiki\/(characters|concepts)\/\w+|workspaces\/\w+\/(MEMORY|wiki\/(characters|concepts)\/\w+))\.md$/)
+    assert.match(rel,/^(shared\/skills\/(kazusa-tools|shiokaze-life)\/SKILL|shared\/wiki\/(characters|concepts)\/\w+|workspaces\/\w+\/(MEMORY|wiki\/(characters|concepts)\/\w+))\.md$/)
     const target=path.join(folder,rel)
     fs.mkdirSync(path.dirname(target),{recursive:true})
     fs.copyFileSync(path.join(root,'world/shiokaze',rel),target)
   }
-  assert.deepEqual(upgrade(folder,true),{pending:0,current:119,skipped:[]})
+  assert.deepEqual(upgrade(folder,true),{pending:0,current:121,skipped:[]})
   const rel='workspaces/rice_shower/MEMORY.md'
   fs.writeFileSync(path.join(folder,rel),'Личная запись')
-  assert.deepEqual(upgrade(folder,true),{pending:0,current:118,skipped:[rel]})
+  assert.deepEqual(upgrade(folder,true),{pending:0,current:120,skipped:[rel]})
   assert.equal(fs.readFileSync(path.join(folder,rel),'utf8'),'Личная запись')
   assert.deepEqual(fs.readdirSync(dir),['world'])
 })

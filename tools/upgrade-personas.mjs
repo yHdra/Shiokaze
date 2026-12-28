@@ -10,7 +10,7 @@ const hash=bytes=>createHash('sha256').update(bytes.toString('utf8').replaceAll(
 function checked(base,rel){
   let file=base
   for(const part of rel.split('/')){
-    if(!/^[a-zA-Z0-9_]+(?:\.md)?$/.test(part))throw Error('Недопустимый путь')
+    if(!/^[a-zA-Z0-9_-]+(?:\.md)?$/.test(part))throw Error('Недопустимый путь')
     file=path.join(file,part)
     if(fs.lstatSync(file,{throwIfNoEntry:false})?.isSymbolicLink())throw Error('Ссылка в пути '+rel)
   }
@@ -30,12 +30,12 @@ export function upgrade(folder,apply=false){
     if(actual===after){current++;continue}
     if(!versions.includes(actual)){skipped.push(rel);continue}
     const next=fs.readFileSync(checked(template,rel))
-    if(hash(next)!==after)throw Error('Изменён шаблон 1.3: '+rel)
+    if(hash(next)!==after)throw Error('Изменён шаблон 1.4: '+rel)
     pending.push({file,rel,old,next})
   }
   const result={pending:pending.length,current,skipped}
   if(!apply||!pending.length)return result
-  const backup=fs.mkdtempSync(path.join(path.dirname(world),'.shiokaze-1.3-backup-'))
+  const backup=fs.mkdtempSync(path.join(path.dirname(world),'.shiokaze-1.4-backup-'))
   console.log('Резервная копия исходных файлов:',backup)
   for(const {old,rel} of pending){
     const target=path.join(backup,rel)

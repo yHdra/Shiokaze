@@ -801,7 +801,8 @@ test('Тренеры: явно открытая группа, /join по при�
     assert.equal(bobChat.ok, true)
     assert.equal(service.state.conversations[bobChat.chatId].access, 'open')
 
-    // Непривязанный пользователь не попадает в Kazusa.
+    // При закрытой регистрации непривязанный пользователь не попадает в Kazusa.
+    service.config.autoTrainer = false
     const stranger = {id: '888888888888888888', username: 'stranger'}
     clock.t += 5000
     const res = await service.simulateIncomingPlayer({discordUserId: stranger.id, username: 'stranger', text: 'Привет', messageId: 'm-stranger'})
@@ -1037,4 +1038,40 @@ test('Состояние и коды привязки: атомарное сох
   } finally {
     fs.rmSync(dir, {recursive: true, force: true})
   }
+})
+
+test('1.4 · персональный тренер без кода, роль, перезапуск, выход и защита чужого имени',async t=>{
+  const {service,discord,kernel,clock,dir}=await makeService()
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
+  const user={id:'787878787878787878',username:'Саша'}
+  const lines=[]
+  kernel.onPlayer=({line})=>lines.push(line)
+  const send=(svc,id)=>svc.simulateIncomingPlayer({discordUserId:id,username:'Саша',text:'Привет!',messageId:'m'+clock.t++})
+  const first=await send(service,user.id)
+  assert.match(first.trainerId,/^trainer_mesh_/)
+  assert.equal(lines[0].byPlayer,true)
+  assert.equal(lines[0].senderName,'Саша · тренер')
+  assert.notEqual((await send(service,'898989898989898989')).trainerId,first.trainerId)
+  await assert.rejects(service.resolveTrainerForInvite('Саша'),/Несколько/)
+  assert.equal((await service.resolveTrainerForInvite(first.trainerId)).id,first.trainerId)
+  const role=(svc,value,guild_id=discord.guildId)=>svc.handleInteraction({guild_id,id:'i'+clock.t++,token:'mock',type:2,member:{user},data:{name:'role',options:[{name:'as',value}]}})
+  assert.equal((await role(service,'trainer_aki')).ok,false)
+  assert.equal((await role(service,'character')).ok,false)
+  service.config.characterRoles = {[user.id]:{name:'Райс Шауэр',role:'гость'}}
+  assert.equal((await role(service,'character')).ok,false)
+  service.config.characterRoles[user.id]={name:'Мира Танака',role:'библиотекарь'}
+  assert.equal((await role(service,'character')).ok,true)
+  assert.equal(service.nameOf(first.trainerId),'Мира Танака · библиотекарь')
+  assert.equal((await role(service,'passerby','123456789012345678')).ok,false)
+  assert.equal((await role(service,'passerby')).ok,true)
+  const {service:again,clock:later}=await makeService({dir,discord,kernel,start:clock.t})
+  clock.t+=3000
+  assert.equal((await send(again,user.id)).trainerId,first.trainerId)
+  assert.equal(lines.at(-1).senderName,'Саша · прохожий')
+  await again.revokeLink(user.id)
+  later.t+=3000
+  clock.t+=3000
+  assert.equal((await send(again,user.id)).ignored,'unlinked')
+  assert.equal((await role(again,'reporter')).ok,true)
+  assert.notEqual(again.trainerForDiscord(user.id),first.trainerId)
 })

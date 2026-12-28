@@ -73,3 +73,38 @@ assert.deepEqual(state.cup.entries,{})
 assert.deepEqual(state.cup.players,{})
 assert.deepEqual(state.waits,{})
 console.log('Day OK · 3 characters, 1 player, 1 private aside, 0 extra wakes, 0 player actions generated')
+
+// A private commitment and a project survive the night and restart.
+const project='Уже есть набросок сада, осталось дорисовать дверь'
+const promise='Обещала Дото показать страницу'
+assert.match(tool.parameters.properties.project.description,/увлечением/)
+assert.match(tool.parameters.properties.promise.description,/обещала/)
+const next=async(id,extra={},type='having fun')=>{
+ const result=await executeStartTask({type,where:'yard',description:'Читаю',duration:10,...extra},ctx(id))
+ assert.ok(result.success)
+ assert.ok(!JSON.stringify(result.payload).includes('Дото'))
+ return result.aside
+}
+time('18:30')
+await next(a,{project,promise})
+assert.equal(state.intentions[a].project.text,project)
+assert.ok(!JSON.stringify(ledger).includes('набросок'))
+at+=14*3600000
+Object.assign(ext,createLife(io,cup,data).extension)
+assert.equal(await next(b),undefined)
+assert.equal(await next(a,{},'sleeping'),undefined)
+at+=20*60000
+assert.ok((await next(a)).includes(promise))
+at+=15*60000
+assert.equal(await next(a,{promise:'-'}),undefined)
+at+=5*3600000
+assert.ok((await next(a)).includes(project))
+at+=15*60000
+assert.equal(await next(a,{project:'Сад готов, попробовать акварель'}),undefined)
+at+=86400000
+assert.match(await next(a),/акварель/)
+at+=8*86400000
+await life.tick()
+assert.equal(state.intentions[a],undefined)
+assert.equal(events.length,0)
+console.log('1.4 OK · project, promise, sleep, privacy, restart, revision, expiry')

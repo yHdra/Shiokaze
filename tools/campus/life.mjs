@@ -177,14 +177,65 @@ export function createLife(io,cup,data){
  function carry(c){
   return Object.fromEntries(Object.entries(c.players).map(([k,p])=>[k,{...p,week:-1}]))
  }
- async function commit(t,task){
+ // Personal intentions, never evidence of another person's consent or actions.
+ // At most one aside per free transition. No timers or extra model calls.
+ const kinds=['promise','project']
+ const eligible=t=>t.kind==='started'&&!['traveling','sleeping'].includes(t.params.type)
+ function updateIntentions(s,t,reminder){
+  const id=t.agentId
+  if(!eligible(t))return
+  const notes=s.intentions?.[id]??{}
+  if(reminder?.kind==='meeting'){
+   if(s.recentMeeting?.[id]?.at===reminder.at){
+    s.recentMeeting[id].shown=t.at
+   }
+  }else if(reminder){
+   const item=notes[reminder.kind]
+   if(item?.at===reminder.at&&item.text===reminder.text)item.shown=t.at
+  }
+  for(const kind of kinds){
+   const value=t.params[kind]
+   if(typeof value!=='string')continue
+   const line=value.trim().replace(/\s+/gu,' ')
+   if(line==='-')delete notes[kind]
+   else if(line&&line.length<=160&&notes[kind]?.text!==line)notes[kind]={text:line,at:t.at}
+  }
+  if(Object.keys(notes).length){
+   s.intentions??={}
+   s.intentions[id]=notes
+  }else if(s.intentions)delete s.intentions[id]
+ }
+ async function nextIntention(t){
+  if(!eligible(t)||!people.has(t.agentId)||!io.now().speed||!await io.simulated(t.agentId))return
+  const s=await io.load()
+  const notes=s?.intentions?.[t.agentId]??{}
+  if(t.params.practice||t.params.meet||t.params.waitFor)return
+  const hour=new Date(t.at).getUTCHours()
+  if(hour<7||hour>=22)return
+  const recent=s?.recentMeeting?.[t.agentId]
+  if(Object.values(notes).some(n=>n.shown&&t.at-n.shown<4*60*MIN))return
+  if(recent?.shown&&t.at-recent.shown<4*60*MIN)return
+  if(recent&&!recent.shown&&Math.floor(t.at/DAY)===Math.floor(recent.at/DAY)+1&&t.at-recent.at<36*60*MIN&&t.at-recent.at>=6*60*MIN){
+   return {kind:'meeting',at:recent.at,aside:text('after-meeting',{who:people.get(recent.who)??recent.who,where:io.title(recent.where)??recent.where})}
+  }
+  const lastShown=k=>notes[k]?.shown??0
+  for(const kind of [...kinds].sort((a,b)=>lastShown(a)-lastShown(b))){
+   const item=notes[kind]
+   if(!item||t.params[kind]!==undefined||t.at-item.at>=WEEK)continue
+   const last=item.shown??item.at
+   if(t.at-last<6*60*MIN||Math.floor(last/DAY)>=Math.floor(t.at/DAY))continue
+   return {...item,kind,aside:text(kind,{line:item.text})}
+  }
+ }
+ async function commit(t,task,reminder){
   const id=t.agentId
   if(t.kind==='delayed'||!people.has(id)||!await io.simulated(id))return
   const {practice,meet,waitFor}=t.params
   const now=io.now()
   if(!now.speed)return
   const s=await load(now.simTime)
-  if(!practice&&!meet&&!waitFor&&!s.pending[id]&&!s.waits?.[id]&&!s.planNotes?.[id])return
+  if(reminder||kinds.some(k=>t.params[k]!==undefined))updateIntentions(s,t,reminder)
+  if(!reminder&&!kinds.some(k=>t.params[k]!==undefined)&&!practice&&!meet&&!waitFor&&!s.pending[id]&&!s.waits?.[id]&&!s.planNotes?.[id])return
   if(s.planNotes?.[id]?.at<=t.at)delete s.planNotes[id]
   if(s.waits)delete s.waits[id]
   if(typeof waitFor==='string'&&waitFor!==id&&(people.has(waitFor)||/^trainer_[a-z][a-z0-9_]{1,23}$/.test(waitFor))
@@ -255,8 +306,12 @@ export function createLife(io,cup,data){
  }
  const extension={
   startTaskParameters:{},delayTaskParameters:{},required:[],
-  startTaskParametersFor:id=>people.has(id)?{waitFor:{type:'string',maxLength:40},practice:{type:'string',enum:fields},meet:{type:'string',enum:['info','enter','withdraw']}}:{},
-  prepare:async t=>({aside:await waitingAside(t),commit:task=>serial(()=>commit(t,task))})
+  startTaskParametersFor:id=>people.has(id)?{project:{type:'string',maxLength:160},promise:{type:'string',maxLength:160},waitFor:{type:'string',maxLength:40},practice:{type:'string',enum:fields},meet:{type:'string',enum:['info','enter','withdraw']}}:{},
+  prepare:async t=>{
+   const aside=await waitingAside(t)
+   const reminder=aside?undefined:await nextIntention(t)
+   return {aside:aside??reminder?.aside,commit:task=>serial(()=>commit(t,task,reminder))}
+  }
  }
  let published=''
  async function update(){
@@ -265,6 +320,13 @@ export function createLife(io,cup,data){
   const s=await load(at),before=JSON.stringify(s)
   await progress(s,at)
   await plans.advance(s,at)
+  for(const [id,item] of Object.entries(s.recentMeeting??{})){
+   if(at-item.at>=36*60*MIN)delete s.recentMeeting[id]
+  }
+  for(const [id,notes] of Object.entries(s.intentions??{})){
+   for(const kind of kinds)if(notes[kind]&&at-notes[kind].at>=WEEK)delete notes[kind]
+   if(!Object.keys(notes).length)delete s.intentions[id]
+  }
   if(!io.now().speed)return
   if(JSON.stringify(s)!==before)await io.save(s)
   return s

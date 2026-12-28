@@ -3,6 +3,8 @@
   "statePath": ".local/discord-mesh/state.json",
   "linkCodesPath": ".local/discord-mesh/link-codes.json",
   "guildId": "",
+  "autoTrainer": true,
+  "characterRoles": {},
   "categoryName": "Академия Трэйсен",
   "channelName": "общий",
   "publicBaseUrl": "",
