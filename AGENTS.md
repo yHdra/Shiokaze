@@ -107,4 +107,18 @@ git commit -m "feat|fix|docs|chore: краткое описание"
 git push origin main
 ```
 
-Ветка — `main`, remote — `https://github.com/yHdra/Shiokaze.git`. Force-push и переписывание истории запрещены. Перед push проверьте `git status --ignored` и `git diff --cached --name-only`: в коммите не должно быть `.local`, токенов, `.state` и временных файлов.
+Ветка — `main`, remote — `git@github-shiokaze:yHdra/Shiokaze.git` (SSH deploy key с правом записи только на этот репозиторий). Force-push и переписывание истории запрещены. Перед push проверьте `git status --ignored` и `git diff --cached --name-only`: в коммите не должно быть `.local`, токенов, `.state` и временных файлов.
+
+### SSH-доступ агента
+
+Push идёт через отдельный SSH-ключ `~/.ssh/id_ed25519_shiokaze`, а не через личный ключ владельца и не через HTTPS-credential GitHub, поэтому браузер не запрашивает подтверждение. В `~/.ssh/config`:
+
+```sshconfig
+Host github-shiokaze
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519_shiokaze
+  IdentitiesOnly yes
+```
+
+Публичный ключ добавлен в GitHub: `yHdra/Shiokaze` → Settings → Deploy keys → **Allow write access**. Приватный ключ не коммитить, не копировать в репозиторий и не выводить в чат. Не переключать remote обратно на `https://github.com/yHdra/Shiokaze.git` — иначе Git Credential Manager снова начнёт запрашивать разрешение владельца. На новой машине нужно сгенерировать свою пару ключей и добавить её публичную часть в Deploy keys (или заменить ключ в Deploy keys).
