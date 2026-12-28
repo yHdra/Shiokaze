@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "smug": {
+      "look": "smug, resting her chin on her hand with half-lidded eyes and a knowing smirk, saying 'Heh'"
+    },
+    "sleepy": {
+      "look": "sleepy, standing lazily with half-lidded eyes in her dark gold-trimmed outfit"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a satisfied smile and waving in her white lab coat"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Agnes Tachyon gives a calm, knowing smile"
+    },
+    "gif-chibi": {
+      "look": "chibi, animated GIF reaction: chibi Agnes Tachyon stands in her lab coat, sparkling with a smug look"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "projectRoot": "..",
+  "statePath": ".local/discord-mesh/state.json",
+  "linkCodesPath": ".local/discord-mesh/link-codes.json",
+  "guildId": "",
+  "categoryName": "Академия Трэйсен",
+  "channelName": "общий",
+  "publicBaseUrl": "",
+  "assetPort": 0,
+  "autoArchiveMinutes": 1440,
+  "maxParallelReplies": 2,
+  "maxConsecutiveBotMessages": 4,
+  "maxBotMessagesPerWindow": 12,
+  "allowedTrainerIds": [],
+  "trainerNames": {},
+  "router": {
+    "maxResponders": 2,
+    "decisionCandidates": 6,
+    "threshold": 0.55
+  },
+  "limits": {
+    "createPerHour": 3,
+    "createPerDay": 10,
+    "ownedActive": 5,
+    "invitesPerHour": 12,
+    "pendingPerInvitee": 3,
+    "maxGroupMembers": 12,
+    "maxActiveGroups": 40
+  }
+}

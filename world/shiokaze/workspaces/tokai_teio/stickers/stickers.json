@@ -1,0 +1,22 @@
+{
+  "stickers": {
+    "happy": {
+      "look": "happy, winking and waving brightly with stars around her, saying 'Nice to meetcha!'"
+    },
+    "hello": {
+      "look": "hello, winking brightly and waving with stars around her, saying 'Yahoo!' (やっほーい)"
+    },
+    "cheer": {
+      "look": "cheer, eyes closed in a delighted smile with her hands clasped, saying 'This is the best!' (最高だよ！)"
+    },
+    "agree": {
+      "look": "agree, grinning and giving a big thumbs-up with sparkles, saying 'Exactly!!' (それな!!)"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Tokai Teio waves hello with a huge grin"
+    },
+    "gif-dance": {
+      "look": "dance, animated GIF reaction: Tokai Teio dances an upbeat, energetic routine"
+    }
+  }
+}

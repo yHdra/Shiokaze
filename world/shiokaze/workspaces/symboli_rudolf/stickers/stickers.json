@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "smug": {
+      "look": "smug, leaning on her desk with steepled fingers and a knowing smile, saying 'Easy'"
+    },
+    "confident": {
+      "look": "confident, grinning with sparkles and declaring 'That sort of thing is a piece of cake!' (そんなもの鎧袖一触だ！)"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a warm smile and waving in her green and gold outfit"
+    },
+    "gif-think": {
+      "look": "think, animated GIF reaction: Symboli Rudolf rests her chin on her hand, nodding thoughtfully"
+    },
+    "gif-chibi-dance": {
+      "look": "chibi-dance, animated GIF reaction: chibi Symboli Rudolf dances cheerfully beside a jukebox"
+    }
+  }
+}

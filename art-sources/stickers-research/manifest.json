@@ -1,0 +1,4262 @@
+{
+ "generated": "2026-12-28T00:40:43Z",
+ "project": "Shiokaze stickers research (agent #5)",
+ "universe": "26 canonical heroines from data/characters.json",
+ "note": "Personal stickers only: every sticker belongs to the heroine depicted. style_ok follows the user's taste filter (clean cute chibi, solo heroine, short/no caption, transparent bg). style_ok=true files live in <id>/, rejected official stamps in _review/<id>/ for audit. shared-in-game/ is a REFERENCE catalogue of official in-game stamps only and must NOT be used as a cross-heroine shared pack.",
+ "characters": {
+  "special_week": {
+   "name_en": "Special Week",
+   "name_ru": "Спешл Уик",
+   "gallery_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+   "wiki_stamp_count": 13,
+   "candidates_style_ok": 7,
+   "rejected_style": 6,
+   "items": [
+    {
+     "file": "special_week/ingame_thanks_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "thanks",
+     "lang": "jp",
+     "text": "ありがとうございます",
+     "notes": "Чиби Спешл Уик: глаза закрыты, широкая улыбка, руки вместе, искры; классический in-game стиль, крупная японская надпись, прозрачный фон.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c2/100001.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "100001.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "special_week/ingame_thanks_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "thanks",
+     "lang": "en",
+     "text": "Thank you!",
+     "notes": "Эталонный кандидат: тот же чистый милый чиби, короткая английская надпись «Thank you!», прозрачный фон.",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/f7/100001GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "100001GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "special_week/line_hello.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hello",
+     "lang": "jp",
+     "text": "はーい",
+     "notes": "Чиби Спешл Уик машет рукой, клевер, короткая надпись «はーい»; чистый чиби-стиль официального LINE-набора S1.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500318/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500318.png",
+     "wiki_url": "https://umamusu.wiki/w/images/f/fb/61500318.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "special_week/line_dinner.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hungry",
+     "lang": "none",
+     "text": "",
+     "notes": "Чиби Спешл Уик с тарелкой еды и морковками, без текста; мило, но лёгкий «обеденный» реквизит.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500339/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500339.png",
+     "wiki_url": "https://umamusu.wiki/w/images/d/d1/61500339.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "special_week/line_carrot.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "snack",
+     "lang": "none",
+     "text": "",
+     "notes": "Чиби Спешл Уик грызёт морковку, искры; без текста.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500340/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500340.png",
+     "wiki_url": "https://umamusu.wiki/w/images/9/96/61500340.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "special_week/line_sorry.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sorry",
+     "lang": "jp",
+     "text": "ごめんね",
+     "notes": "Чиби Спешл Уик со слезами, извиняется; короткая надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500341/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500341.png",
+     "wiki_url": "https://umamusu.wiki/w/images/a/ab/61500341.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "special_week/line_crying.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "crying",
+     "lang": "jp",
+     "text": "負けましたぁ",
+     "notes": "Чиби Спешл Уик плачет; короткая надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500349/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500349.png",
+     "wiki_url": "https://umamusu.wiki/w/images/0/09/61500349.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/special_week/line_413197351.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ボケてんの？",
+     "notes": "Аниме-кадр с дощечкой и крупной надписью — не чиби.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/5f/413197351.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "413197351.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      146,
+      175
+     ]
+    },
+    {
+     "file": "_review/special_week/line_413197361.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "あげません！",
+     "notes": "Крупный аниме-фейс (не чиби) + кричащая надпись — вне фильтра.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/72/413197361.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "413197361.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/special_week/line_413197368.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "待機中…",
+     "notes": "Групповая аниме-сцена (несколько героинь) — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a2/413197368.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "413197368.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/special_week/line_429766398.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ありがとうございます",
+     "notes": "Дуэт/несколько персонажей в кадре — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/7f/429766398.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "429766398.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      196,
+      175
+     ]
+    },
+    {
+     "file": "_review/special_week/line_61500351.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "調子に乗んな！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/04/61500351.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "61500351.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/special_week/line_61500356.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Дуэт с Сайленс Сузукой (аниме-арт) — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/31/61500356.png",
+     "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+     "wiki_file": "61500356.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    }
+   ]
+  },
+  "silence_suzuka": {
+   "name_en": "Silence Suzuka",
+   "name_ru": "Сайленс Сузука",
+   "gallery_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+   "wiki_stamp_count": 9,
+   "candidates_style_ok": 4,
+   "rejected_style": 5,
+   "items": [
+    {
+     "file": "silence_suzuka/ingame_hello_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hello",
+     "lang": "jp",
+     "text": "こんにちは…",
+     "notes": "Чиби Сузука смотрит вбок, крупная вертикальная надпись «こんにちは…»; милый in-game стиль, прозрачный фон.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/e1/100002.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "100002.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "silence_suzuka/ingame_hello_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hello",
+     "lang": "en",
+     "text": "Hello...",
+     "notes": "Лучший кандидат: тот же чиби, короткая английская надпись «Hello...».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/81/100002GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "100002GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "silence_suzuka/line_thanks.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "thanks",
+     "lang": "jp",
+     "text": "ありがとう",
+     "notes": "Чиби Сузука улыбается и благодарит; короткая надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500319/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500319.png",
+     "wiki_url": "https://umamusu.wiki/w/images/b/b8/61500319.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "silence_suzuka/line_smile.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smile",
+     "lang": "none",
+     "text": "",
+     "notes": "Чиби Сузука с закрытыми глазами в искрах, без текста.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500338/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500338.png",
+     "wiki_url": "https://umamusu.wiki/w/images/4/44/61500338.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/silence_suzuka/line_413197352.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "おー",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a2/413197352.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "413197352.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      208,
+      175
+     ]
+    },
+    {
+     "file": "_review/silence_suzuka/line_429766404.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "頑張りましょう",
+     "notes": "Дуэт/несколько персонажей в кадре — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a2/429766404.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "429766404.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      174
+     ]
+    },
+    {
+     "file": "_review/silence_suzuka/line_61500345.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "楽しまないと",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/77/61500345.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "61500345.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/silence_suzuka/line_61500355.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "負けられない!!",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/db/61500355.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "61500355.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/silence_suzuka/line_61500356.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Дуэт со Спешл Уик (аниме-арт) — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/31/61500356.png",
+     "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+     "wiki_file": "61500356.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    }
+   ]
+  },
+  "oguri_cap": {
+   "name_en": "Oguri Cap",
+   "name_ru": "Огури Кап",
+   "gallery_url": "https://umamusu.wiki/wiki/Oguri_Cap/Gallery",
+   "wiki_stamp_count": 2,
+   "candidates_style_ok": 4,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "oguri_cap/ingame_carrot_snack_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "carrot_snack",
+     "lang": "jp",
+     "text": "",
+     "notes": "Чиби Огури с закрытыми глазами уплетает морковку, искры; чисто, без текста. EN-версии нет. Самый милый стикер Огури.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4c/100007.png",
+     "page_url": "https://umamusu.wiki/wiki/Oguri_Cap/Gallery",
+     "wiki_file": "100007.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "oguri_cap/line_sorry.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sorry",
+     "lang": "jp",
+     "text": "すまない…",
+     "notes": "Чиби Огури с извиняющимся видом; короткая надпись «すまない…».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500328/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500328.png",
+     "wiki_url": "https://umamusu.wiki/w/images/8/89/61500328.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "oguri_cap/sigstick_hungry.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hungry",
+     "lang": "jp",
+     "text": "おなかすいた",
+     "notes": "Чиби Огури в зелёном капюшоне-лягушке дремлет с морковкой; надпись «おなかすいた» (я голодна). Чистый милый чиби, но файл SigStick ~187px и с полупрозрачным фоном ниже качеством, чем in-game 256px.",
+     "origin": "SigStick pack \"Umamusume: Pretty Derby 1st Race\" by lyly (#11; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/iwH3bboTVzQUbjqcsm1h/11-1.png",
+     "page_url": "https://www.sigstick.com/pack/iwH3bboTVzQUbjqcsm1h-umamusume%3A-pretty-derby-1st-race",
+     "sigstick_pack": "iwH3bboTVzQUbjqcsm1h",
+     "sigstick_index": 11,
+     "dims": [
+      187,
+      175
+     ],
+     "mode": "RGBA"
+    },
+    {
+     "file": "oguri_cap/sigstick_nap_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sleepy",
+     "lang": "en",
+     "text": "You earned a nap",
+     "notes": "EN-версия того же чиби: Огури дремлет с морковкой, «You earned a nap» (заслужила вздремнуть). Чисто и мило, но ~172px и белый (непрозрачный) фон.",
+     "origin": "SigStick pack \"Umamusume Stamps\" by SigStick (#18; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/R60uHnoyXU1A3e5YgtK7/18-1.png",
+     "page_url": "https://www.sigstick.com/pack/R60uHnoyXU1A3e5YgtK7-umamusume-stamps",
+     "sigstick_pack": "R60uHnoyXU1A3e5YgtK7",
+     "sigstick_index": 18,
+     "dims": [
+      172,
+      173
+     ],
+     "mode": "RGB"
+    }
+   ]
+  },
+  "tamamo_cross": {
+   "name_en": "Tamamo Cross",
+   "name_ru": "Тамамо Кросс",
+   "gallery_url": "https://umamusu.wiki/wiki/Tamamo_Cross/Gallery",
+   "wiki_stamp_count": 2,
+   "candidates_style_ok": 2,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "tamamo_cross/ingame_surprised_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "surprised",
+     "lang": "jp",
+     "text": "なんだってね！",
+     "notes": "Чиби Тамамо вскидывает руки, энергичное удивление; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a2/100048.png",
+     "page_url": "https://umamusu.wiki/wiki/Tamamo_Cross/Gallery",
+     "wiki_file": "100048.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "tamamo_cross/ingame_surprised_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "surprised",
+     "lang": "en",
+     "text": "Da heck?!",
+     "notes": "Лучший кандидат: тот же чиби, короткая английская надпись «Da heck?!».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/77/100048GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Tamamo_Cross/Gallery",
+     "wiki_file": "100048GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    }
+   ]
+  },
+  "daitaku_helios": {
+   "name_en": "Daitaku Helios",
+   "name_ru": "Дайтаку Гелиос",
+   "gallery_url": "https://umamusu.wiki/wiki/Daitaku_Helios/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 1,
+   "rejected_style": 2,
+   "items": [
+    {
+     "file": "daitaku_helios/ingame_excited_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "excited",
+     "lang": "jp",
+     "text": "ヒャッホー",
+     "notes": "Чиби Гелиос в прыжке с искрами, крупная розовая надпись «ヒャッホー»; EN-версии нет, надпись большая.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/02/100078.png",
+     "page_url": "https://umamusu.wiki/wiki/Daitaku_Helios/Gallery",
+     "wiki_file": "100078.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "_review/daitaku_helios/line_413197354.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "りょ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/dc/413197354.png",
+     "page_url": "https://umamusu.wiki/wiki/Daitaku_Helios/Gallery",
+     "wiki_file": "413197354.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/daitaku_helios/line_413197365.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ハイテンションあはって〜",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/34/413197365.png",
+     "page_url": "https://umamusu.wiki/wiki/Daitaku_Helios/Gallery",
+     "wiki_file": "413197365.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    }
+   ]
+  },
+  "daiichi_ruby": {
+   "name_en": "Daiichi Ruby",
+   "name_ru": "Дайичи Руби",
+   "gallery_url": "https://umamusu.wiki/wiki/Daiichi_Ruby/Gallery",
+   "wiki_stamp_count": 1,
+   "candidates_style_ok": 1,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "daiichi_ruby/ingame_determined_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "determined",
+     "lang": "jp",
+     "text": "至高へ…！さらなる",
+     "notes": "Чиби Руби с решительным взглядом; крупная японская надпись (её фраза), EN-версии нет.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/22/100080.png",
+     "page_url": "https://umamusu.wiki/wiki/Daiichi_Ruby/Gallery",
+     "wiki_file": "100080.png",
+     "dims": [
+      256,
+      256
+     ]
+    }
+   ]
+  },
+  "tm_opera_o": {
+   "name_en": "T.M. Opera O",
+   "name_ru": "Т.М. Опера О",
+   "gallery_url": "https://umamusu.wiki/wiki/T.M._Opera_O/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 2,
+   "rejected_style": 1,
+   "items": [
+    {
+     "file": "tm_opera_o/ingame_wink_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "wink",
+     "lang": "jp",
+     "text": "",
+     "notes": "Чиби Опера О подмигивает, искры; чисто, без текста. Самый чистый стикер Оперы.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/f2/100013.png",
+     "page_url": "https://umamusu.wiki/wiki/T.M._Opera_O/Gallery",
+     "wiki_file": "100013.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "tm_opera_o/line_sparkle.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sparkle",
+     "lang": "none",
+     "text": "",
+     "notes": "Чиби Опера О в костюме, сияет; без текста.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500332/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500332.png",
+     "wiki_url": "https://umamusu.wiki/w/images/7/7b/61500332.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/tm_opera_o/line_429766417.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ようこそ",
+     "notes": "Групповой кадр (4 героини) — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/07/429766417.png",
+     "page_url": "https://umamusu.wiki/wiki/T.M._Opera_O/Gallery",
+     "wiki_file": "429766417.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    }
+   ]
+  },
+  "meisho_doto": {
+   "name_en": "Meisho Doto",
+   "name_ru": "Мэйшо Дото",
+   "gallery_url": "https://umamusu.wiki/wiki/Meisho_Doto/Gallery",
+   "wiki_stamp_count": 2,
+   "candidates_style_ok": 2,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "meisho_doto/ingame_sorry_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sorry",
+     "lang": "jp",
+     "text": "ごめんなさい…",
+     "notes": "Чиби Дото сжимает кулачки и извиняется; крупная надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/3b/100046.png",
+     "page_url": "https://umamusu.wiki/wiki/Meisho_Doto/Gallery",
+     "wiki_file": "100046.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "meisho_doto/ingame_sorry_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sorry",
+     "lang": "en",
+     "text": "I'm so sorry...",
+     "notes": "Лучший кандидат: тот же чиби с английской надписью «I'm so sorry...».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/1c/100046GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Meisho_Doto/Gallery",
+     "wiki_file": "100046GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    }
+   ]
+  },
+  "grass_wonder": {
+   "name_en": "Grass Wonder",
+   "name_ru": "Грасс Вондер",
+   "gallery_url": "https://umamusu.wiki/wiki/Grass_Wonder/Gallery",
+   "wiki_stamp_count": 4,
+   "candidates_style_ok": 3,
+   "rejected_style": 1,
+   "items": [
+    {
+     "file": "grass_wonder/ingame_apology_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "apology",
+     "lang": "jp",
+     "text": "申し訳ございません",
+     "notes": "Чиби Грасс кланяется, извиняется; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a9/100039.png",
+     "page_url": "https://umamusu.wiki/wiki/Grass_Wonder/Gallery",
+     "wiki_file": "100039.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "grass_wonder/ingame_apology_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "apology",
+     "lang": "en",
+     "text": "I'M VERY SORRY",
+     "notes": "Лучший кандидат: тот же чиби с английской надписью «I'M VERY SORRY».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/09/100039GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Grass_Wonder/Gallery",
+     "wiki_file": "100039GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "grass_wonder/line_please.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "please",
+     "lang": "jp",
+     "text": "おねがいします♡",
+     "notes": "Чиби Грасс с сердечком, просит; короткая надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500326/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500326.png",
+     "wiki_url": "https://umamusu.wiki/w/images/1/15/61500326.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/grass_wonder/line_61500354.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "私も一緒に…",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c1/61500354.png",
+     "page_url": "https://umamusu.wiki/wiki/Grass_Wonder/Gallery",
+     "wiki_file": "61500354.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    }
+   ]
+  },
+  "el_condor_pasa": {
+   "name_en": "El Condor Pasa",
+   "name_ru": "Эль Кондор Паса",
+   "gallery_url": "https://umamusu.wiki/wiki/El_Condor_Pasa/Gallery",
+   "wiki_stamp_count": 4,
+   "candidates_style_ok": 3,
+   "rejected_style": 1,
+   "items": [
+    {
+     "file": "el_condor_pasa/ingame_congrats_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "congrats",
+     "lang": "jp",
+     "text": "Congratulation!!",
+     "notes": "Чиби Эль Кондор Паса радуется с искрами; английская надпись уже в JP-файле (с «Congratulation!!»).",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/bd/100006.png",
+     "page_url": "https://umamusu.wiki/wiki/El_Condor_Pasa/Gallery",
+     "wiki_file": "100006.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "el_condor_pasa/ingame_congrats_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "congrats",
+     "lang": "en",
+     "text": "Congratulations!",
+     "notes": "Лучший кандидат: тот же чиби, исправленная английская надпись «Congratulations!».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/02/100006GL.png",
+     "page_url": "https://umamusu.wiki/wiki/El_Condor_Pasa/Gallery",
+     "wiki_file": "100006GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "el_condor_pasa/line_ok.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "ok",
+     "lang": "jp",
+     "text": "OK",
+     "notes": "Чиби Эль Кондор Паса показывает жест OK; короткая универсальная надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500327/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500327.png",
+     "wiki_url": "https://umamusu.wiki/w/images/f/fa/61500327.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/el_condor_pasa/line_61500357.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いちばん楽しいレース",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b2/61500357.png",
+     "page_url": "https://umamusu.wiki/wiki/El_Condor_Pasa/Gallery",
+     "wiki_file": "61500357.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    }
+   ]
+  },
+  "tokai_teio": {
+   "name_en": "Tokai Teio",
+   "name_ru": "Токай Тэйо",
+   "gallery_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+   "wiki_stamp_count": 11,
+   "candidates_style_ok": 5,
+   "rejected_style": 6,
+   "items": [
+    {
+     "file": "tokai_teio/ingame_greeting_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "greeting",
+     "lang": "jp",
+     "text": "よろしく！",
+     "notes": "Чиби Тэйо машет рукой, искры; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/9/91/100010.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "100010.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "tokai_teio/ingame_greeting_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "greeting",
+     "lang": "en",
+     "text": "Nice to meetcha!",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Nice to meetcha!».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/5c/100010GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "100010GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "tokai_teio/line_hello.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hello",
+     "lang": "jp",
+     "text": "やっほーい",
+     "notes": "Чиби Тэйо машет, звёздочки; короткая надпись «やっほーい».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500320/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500320.png",
+     "wiki_url": "https://umamusu.wiki/w/images/2/25/61500320.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "tokai_teio/line_cheer.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "cheer",
+     "lang": "jp",
+     "text": "最高だよ！",
+     "notes": "Чиби Тэйо подмигивает с искрами; короткая надпись «最高だよ！」.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500342/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500342.png",
+     "wiki_url": "https://umamusu.wiki/w/images/3/3e/61500342.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "tokai_teio/line_agree.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "agree",
+     "lang": "jp",
+     "text": "それな!!",
+     "notes": "Чиби Тэйо показывает большой палец; короткая надпись «それな!!».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500352/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500352.png",
+     "wiki_url": "https://umamusu.wiki/w/images/1/19/61500352.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/tokai_teio/line_413197334.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "まかせて！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/cc/413197334.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "413197334.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      186,
+      175
+     ]
+    },
+    {
+     "file": "_review/tokai_teio/line_413197340.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いっちょやるよ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/58/413197340.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "413197340.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      208,
+      175
+     ]
+    },
+    {
+     "file": "_review/tokai_teio/line_413197347.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "がんばる！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/d0/413197347.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "413197347.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/tokai_teio/line_413197360.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "もおー！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/9/91/413197360.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "413197360.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/tokai_teio/line_429766418.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "おはよう！",
+     "notes": "Дуэт/несколько персонажей в кадре — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/7e/429766418.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "429766418.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      207,
+      175
+     ]
+    },
+    {
+     "file": "_review/tokai_teio/line_664604263.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "まあね♪",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b7/664604263.png",
+     "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+     "wiki_file": "664604263.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    }
+   ]
+  },
+  "mejiro_mcqueen": {
+   "name_en": "Mejiro McQueen",
+   "name_ru": "Меджиро Маккуин",
+   "gallery_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+   "wiki_stamp_count": 10,
+   "candidates_style_ok": 3,
+   "rejected_style": 7,
+   "items": [
+    {
+     "file": "mejiro_mcqueen/ingame_shock_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "shock",
+     "lang": "jp",
+     "text": "",
+     "notes": "Чиби Маккуин в шоке (символ молнии); чисто, без текста, EN-версии нет.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/48/100017.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "100017.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "mejiro_mcqueen/line_smug.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smug",
+     "lang": "jp",
+     "text": "なんの用ですの？",
+     "notes": "Чиби Маккуин с надменным видом; короткая надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500322/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500322.png",
+     "wiki_url": "https://umamusu.wiki/w/images/5/55/61500322.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "mejiro_mcqueen/line_smile.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smile",
+     "lang": "jp",
+     "text": "ハラハラさせますわ",
+     "notes": "Чиби Маккуин с закрытыми глазами; короткая надпись.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500347/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500347.png",
+     "wiki_url": "https://umamusu.wiki/w/images/3/36/61500347.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_101009865.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "en",
+     "text": "YOU LOSE / WINNER WINNER",
+     "notes": "Мем/постер, не персонажный стикер.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/66/101009865.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "101009865.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_413197335.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "やりますわね",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/9/94/413197335.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "413197335.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_413197341.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ぺこり",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/25/413197341.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "413197341.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_413197348.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "どういたしまして",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/f6/413197348.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "413197348.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_413197353.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "お先に失礼しますわ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/07/413197353.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "413197353.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_413197368.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "待機中…",
+     "notes": "Групповая аниме-сцена (несколько героинь) — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a2/413197368.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "413197368.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/mejiro_mcqueen/line_429766429.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "よかったです",
+     "notes": "Дуэт/несколько персонажей в кадре — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/df/429766429.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+     "wiki_file": "429766429.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      208,
+      175
+     ]
+    }
+   ]
+  },
+  "mejiro_palmer": {
+   "name_en": "Mejiro Palmer",
+   "name_ru": "Меджиро Палмер",
+   "gallery_url": "https://umamusu.wiki/wiki/Mejiro_Palmer/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 2,
+   "rejected_style": 1,
+   "items": [
+    {
+     "file": "mejiro_palmer/ingame_whats_up_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "whats_up",
+     "lang": "jp",
+     "text": "どじゃん？",
+     "notes": "Чиби Палмер с вопросительным жестом; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/0f/100059.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_Palmer/Gallery",
+     "wiki_file": "100059.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "mejiro_palmer/ingame_whats_up_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "whats_up",
+     "lang": "en",
+     "text": "What's up?",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «What's up?».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/42/100059GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_Palmer/Gallery",
+     "wiki_file": "100059GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "_review/mejiro_palmer/line_413197364.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "爆走!",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/1e/413197364.png",
+     "page_url": "https://umamusu.wiki/wiki/Mejiro_Palmer/Gallery",
+     "wiki_file": "413197364.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    }
+   ]
+  },
+  "gold_ship": {
+   "name_en": "Gold Ship",
+   "name_ru": "Голд Шип",
+   "gallery_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+   "wiki_stamp_count": 75,
+   "candidates_style_ok": 4,
+   "rejected_style": 71,
+   "items": [
+    {
+     "file": "gold_ship/ingame_victory_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "victory",
+     "lang": "jp",
+     "text": "絶対勝つ",
+     "notes": "Чиби Голд Шип в боевом азарте; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/2d/100009.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "100009.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "gold_ship/ingame_victory_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "victory",
+     "lang": "en",
+     "text": "Victory or Death!",
+     "notes": "Тот же чиби с английской надписью «Victory or Death!»; энергично-комично, не «милота», но чисто и соло.",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/39/100009GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "100009GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "gold_ship/line_otukare.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "cheers",
+     "lang": "jp",
+     "text": "おつかれ！",
+     "notes": "Чиби Голд Шип с тайяки, короткая надпись «おつかれ！».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500321/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500321.png",
+     "wiki_url": "https://umamusu.wiki/w/images/1/12/61500321.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "gold_ship/line_sign.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "teasing",
+     "lang": "jp",
+     "text": "ボケろ",
+     "notes": "Чиби Голд Шип держит табличку «ボケろ»; соло, коротко, шутливо-грубовато.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500350/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500350.png",
+     "wiki_url": "https://umamusu.wiki/w/images/f/f2/61500350.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009846.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ピース",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a0/101009846.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009846.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009847.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "うえええん",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b2/101009847.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009847.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009848.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "許せねえ…",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/d2/101009848.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009848.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009849.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "わかってるくせに♡",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/17/101009849.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009849.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009850.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ガーン",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/39/101009850.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009850.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009851.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ど〜ん…",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/30/101009851.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009851.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009852.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "まる",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/2c/101009852.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009852.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009853.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "速報です。",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/2a/101009853.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009853.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009854.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ナメちゃあいけねえぜ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/f6/101009854.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009854.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009855.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "どやっ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/ae/101009855.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009855.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009856.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "またね〜",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/62/101009856.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009856.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009857.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "スッゴくフツー",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/3b/101009857.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009857.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009858.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "出せよー",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8f/101009858.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009858.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009859.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "超リスペクトしております。",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b6/101009859.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009859.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009860.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "世知辛い時代だな…",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/ad/101009860.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009860.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009861.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "スイカ割りやろうぜ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/ad/101009861.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009861.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009862.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ぶっかましてやる!!",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/f7/101009862.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009862.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009863.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "よっしゃー！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/e6/101009863.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009863.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009864.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "興味ない〜…",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/62/101009864.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009864.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009865.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "en",
+     "text": "YOU LOSE / WINNER WINNER",
+     "notes": "Мем/постер, не персонажный стикер.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/66/101009865.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009865.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009866.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "寝る めんどいから",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/2d/101009866.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009866.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009867.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "あ”あ”あ”あ”あ”",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/73/101009867.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009867.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009868.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "はーい",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/ff/101009868.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009868.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009869.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "絶対起こすなよ？",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/51/101009869.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009869.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009870.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ウマ娘★",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/50/101009870.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009870.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009871.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "マックイーンの名にかけて！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b4/101009871.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009871.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009872.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "目が痛い",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/1c/101009872.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009872.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009873.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ふーん",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/6f/101009873.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009873.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009874.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "今のうちに選んでおこう！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4a/101009874.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009874.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009875.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "買って",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/82/101009875.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009875.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009876.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "限界だ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/73/101009876.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009876.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009877.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "何か？…ぱかチューブ？",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/75/101009877.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009877.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009878.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "勝った！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/10/101009878.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009878.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009879.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ああ゛〜〜〜",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a6/101009879.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009879.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009880.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "練習に来いよ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c1/101009880.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009880.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009881.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ありがとうございました",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/fd/101009881.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009881.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009882.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "おはよーー！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8e/101009882.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009882.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009883.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "可愛いから許して",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/80/101009883.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009883.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009884.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "どうする？",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/ef/101009884.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009884.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_101009885.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "笑っちまった",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/70/101009885.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "101009885.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_413197336.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "それな",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/7f/413197336.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "413197336.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      183,
+      175
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_413197350.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/cf/413197350.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "413197350.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_413197368.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "待機中…",
+     "notes": "Групповая аниме-сцена (несколько героинь) — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a2/413197368.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "413197368.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_429766437.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Дуэт + аниме-арт — не соло и не чиби.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/5b/429766437.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "429766437.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      206,
+      175
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187350.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ひすぶーす！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/25/495187350.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187350.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      196,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187351.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "宣伝担当ゴルシちゃんだぞ〜！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/e6/495187351.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187351.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      197,
+      163
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187352.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "en",
+     "text": "FOOOooo!",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/6b/495187352.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187352.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      197,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187353.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "サンキューッ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/1b/495187353.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187353.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      195,
+      166
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187354.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "お願いする いいかな♡",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/e5/495187354.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187354.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      198,
+      168
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187355.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いい話と面構えだ よし。",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b6/495187355.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187355.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      198,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187356.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "オマエら目を離すんじゃないぞ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/55/495187356.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187356.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      179,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187357.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "出て来いや！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/56/495187357.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187357.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      190,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187358.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "顔を映せ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/64/495187358.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187358.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      179,
+      163
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187359.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "マジかよ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a8/495187359.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187359.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      200,
+      163
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187360.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "今回はゆるすか",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/aa/495187360.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187360.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      200,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187361.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "逆にごめんな！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8d/495187361.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187361.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      188,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187362.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ということで",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/69/495187362.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187362.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      173,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187363.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "初公開だぜ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8d/495187363.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187363.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      186,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187364.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "タイシテン マンテン ゴールデン カラメ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/6a/495187364.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187364.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      198,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187365.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "564歳 しちゃったぜ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/71/495187365.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187365.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      195,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187366.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ゴルシちゃんを選ぶんだぞ♪",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c6/495187366.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187366.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      160,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187367.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "おーい スタッフー",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/9/91/495187367.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187367.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      187,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187368.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ホクレンクラインが なってやねぇか！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a4/495187368.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187368.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      195,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187369.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "めっ！ だぞ♡",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/5b/495187369.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187369.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      200,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187370.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "こんばんは",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/1f/495187370.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187370.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      163,
+      164
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187371.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "すみませんが少し集中したいので",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/18/495187371.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187371.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      196,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187372.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "もうゲート開いちゃった？",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8b/495187372.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187372.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      172,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_495187373.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "まったねー！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/54/495187373.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "495187373.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      200,
+      165
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_664604257.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "あたしの夢に終わりはねぇ！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4c/664604257.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "664604257.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_664604278.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/2b/664604278.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "664604278.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      153
+     ]
+    },
+    {
+     "file": "_review/gold_ship/line_664604285.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/a9/664604285.png",
+     "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+     "wiki_file": "664604285.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      179,
+      175
+     ]
+    }
+   ]
+  },
+  "hishi_amazon": {
+   "name_en": "Hishi Amazon",
+   "name_ru": "Хиши Амазон",
+   "gallery_url": "https://umamusu.wiki/wiki/Hishi_Amazon/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 3,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "hishi_amazon/ingame_cheer_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "cheer",
+     "lang": "jp",
+     "text": "ダイヤンっ！",
+     "notes": "Чиби Хиши в энергичном жесте, искры; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8e/100028.png",
+     "page_url": "https://umamusu.wiki/wiki/Hishi_Amazon/Gallery",
+     "wiki_file": "100028.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "hishi_amazon/ingame_cheer_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "cheer",
+     "lang": "en",
+     "text": "One-on-one!",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «One-on-one!».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/d9/100028GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Hishi_Amazon/Gallery",
+     "wiki_file": "100028GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "hishi_amazon/line_angry.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "angry",
+     "lang": "none",
+     "text": "",
+     "notes": "Чиби Хиши с паром из ушей, без текста; милая сердитая эмоция.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500337/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500337.png",
+     "wiki_url": "https://umamusu.wiki/w/images/a/a7/61500337.png",
+     "dims": [
+      370,
+      320
+     ]
+    }
+   ]
+  },
+  "symboli_rudolf": {
+   "name_en": "Symboli Rudolf",
+   "name_ru": "Симболи Рудольф",
+   "gallery_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+   "wiki_stamp_count": 5,
+   "candidates_style_ok": 3,
+   "rejected_style": 2,
+   "items": [
+    {
+     "file": "symboli_rudolf/ingame_easy_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "easy",
+     "lang": "jp",
+     "text": "余裕だな",
+     "notes": "Чиби Рудольф с самодовольной улыбкой за столом; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/8/8a/100014.png",
+     "page_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+     "wiki_file": "100014.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "symboli_rudolf/ingame_easy_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "easy",
+     "lang": "en",
+     "text": "Easy",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Easy».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/6/66/100014GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+     "wiki_file": "100014GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "symboli_rudolf/line_confident.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "confident",
+     "lang": "jp",
+     "text": "そんなもの鎧袖一触だ！",
+     "notes": "Чиби Рудольф в зелёном костюме, уверенная улыбка; короткая надпись «そんなもの鎧袖一触だ！」.",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500335/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500335.png",
+     "wiki_url": "https://umamusu.wiki/w/images/9/9c/61500335.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/symboli_rudolf/line_413197346.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "おつかれ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4a/413197346.png",
+     "page_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+     "wiki_file": "413197346.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/symboli_rudolf/line_429766425.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "まだ連絡する",
+     "notes": "Чиби, но с посторонним маскотом в кадре — не чистый соло-портрет.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c9/429766425.png",
+     "page_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+     "wiki_file": "429766425.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      205,
+      175
+     ]
+    }
+   ]
+  },
+  "air_groove": {
+   "name_en": "Air Groove",
+   "name_ru": "Эйр Грув",
+   "gallery_url": "https://umamusu.wiki/wiki/Air_Groove/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 3,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "air_groove/ingame_need_something_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "need_something",
+     "lang": "jp",
+     "text": "何か用か？",
+     "notes": "Чиби Эйр Грув, рука у подбородка, строгий взгляд; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/f/f3/100041.png",
+     "page_url": "https://umamusu.wiki/wiki/Air_Groove/Gallery",
+     "wiki_file": "100041.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "air_groove/ingame_need_something_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "need_something",
+     "lang": "en",
+     "text": "Need something?",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Need something?».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/08/100041GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Air_Groove/Gallery",
+     "wiki_file": "100041GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "air_groove/line_understand.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "understand",
+     "lang": "jp",
+     "text": "なるほどね",
+     "notes": "Чиби Эйр Грув, короткая надпись «なるほどね».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500334/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500334.png",
+     "wiki_url": "https://umamusu.wiki/w/images/7/7e/61500334.png",
+     "dims": [
+      370,
+      320
+     ]
+    }
+   ]
+  },
+  "daiwa_scarlet": {
+   "name_en": "Daiwa Scarlet",
+   "name_ru": "Дайва Скарлет",
+   "gallery_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+   "wiki_stamp_count": 6,
+   "candidates_style_ok": 4,
+   "rejected_style": 3,
+   "items": [
+    {
+     "file": "daiwa_scarlet/ingame_dont_give_up_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "dont_give_up",
+     "lang": "jp",
+     "text": "あきらめないで!!",
+     "notes": "Чиби Дайва Скарлет сжимает кулачки, поддерживает; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/dd/100012.png",
+     "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+     "wiki_file": "100012.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "daiwa_scarlet/ingame_dont_give_up_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "dont_give_up",
+     "lang": "en",
+     "text": "Don't give up!",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Don't give up!».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4a/100012GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+     "wiki_file": "100012GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "daiwa_scarlet/line_morning.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "morning",
+     "lang": "jp",
+     "text": "おはよー",
+     "notes": "Чиби Скарлет с искрами, короткая надпись «おはよー».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500324/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500324.png",
+     "wiki_url": "https://umamusu.wiki/w/images/5/58/61500324.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/daiwa_scarlet/line_413197337.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ふぅ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/57/413197337.png",
+     "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+     "wiki_file": "413197337.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/daiwa_scarlet/line_413197355.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いいじゃん",
+     "notes": "Дуэт + аниме-арт — не соло и не чиби.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/5d/413197355.png",
+     "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+     "wiki_file": "413197355.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/daiwa_scarlet/line_61500346.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いけー!!",
+     "notes": "Дуэт + аниме-арт — не соло и не чиби.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c0/61500346.png",
+     "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+     "wiki_file": "61500346.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    },
+    {
+     "file": "daiwa_scarlet/sigstick_charging_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "charging",
+     "lang": "en",
+     "text": "Charging...",
+     "notes": "Чиби Дайва Скарлет подпирает голову, над головой молния; «Charging...» (заряжается). Чистый чиби, EN-версия (JP-двойник «充電中…» — pack iwH3bboTVzQUbjqcsm1h #13). ~170px, белый фон.",
+     "origin": "SigStick pack \"Umamusume Stamps\" by SigStick (#9; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/ZrXVHNMJ4TmMotPR1ZyR/9-1.png",
+     "page_url": "https://www.sigstick.com/pack/ZrXVHNMJ4TmMotPR1ZyR-umamusume-stamps",
+     "sigstick_pack": "ZrXVHNMJ4TmMotPR1ZyR",
+     "sigstick_index": 9,
+     "dims": [
+      170,
+      175
+     ],
+     "mode": "RGB"
+    }
+   ]
+  },
+  "vodka": {
+   "name_en": "Vodka",
+   "name_ru": "Водка",
+   "gallery_url": "https://umamusu.wiki/wiki/Vodka/Gallery",
+   "wiki_stamp_count": 5,
+   "candidates_style_ok": 2,
+   "rejected_style": 3,
+   "items": [
+    {
+     "file": "vodka/ingame_splash_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "splash",
+     "lang": "jp",
+     "text": "",
+     "notes": "Чиби Водка в брызгах, комично-испуганное лицо; чисто, без текста, EN-версии нет.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/3b/100004.png",
+     "page_url": "https://umamusu.wiki/wiki/Vodka/Gallery",
+     "wiki_file": "100004.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "vodka/line_please.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "please",
+     "lang": "jp",
+     "text": "頼む！よろしく",
+     "notes": "Чиби Водка с просящим лицом; короткая надпись «頼む！よろしく».",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500323/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500323.png",
+     "wiki_url": "https://umamusu.wiki/w/images/7/7b/61500323.png",
+     "dims": [
+      370,
+      320
+     ]
+    },
+    {
+     "file": "_review/vodka/line_413197355.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いいじゃん",
+     "notes": "Дуэт + аниме-арт — не соло и не чиби.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/5d/413197355.png",
+     "page_url": "https://umamusu.wiki/wiki/Vodka/Gallery",
+     "wiki_file": "413197355.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/vodka/line_413197362.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "en",
+     "text": "?",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/52/413197362.png",
+     "page_url": "https://umamusu.wiki/wiki/Vodka/Gallery",
+     "wiki_file": "413197362.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/vodka/line_61500346.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いけー!!",
+     "notes": "Дуэт + аниме-арт — не соло и не чиби.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/c0/61500346.png",
+     "page_url": "https://umamusu.wiki/wiki/Vodka/Gallery",
+     "wiki_file": "61500346.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      185,
+      160
+     ]
+    }
+   ]
+  },
+  "inari_one": {
+   "name_en": "Inari One",
+   "name_ru": "Инари Ван",
+   "gallery_url": "https://umamusu.wiki/wiki/Inari_One/Gallery",
+   "wiki_stamp_count": 2,
+   "candidates_style_ok": 4,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "inari_one/ingame_smug_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smug",
+     "lang": "jp",
+     "text": "だねぇ〜",
+     "notes": "Чиби Инари с лисой-маскотом на голове, довольная; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/45/100060.png",
+     "page_url": "https://umamusu.wiki/wiki/Inari_One/Gallery",
+     "wiki_file": "100060.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "inari_one/ingame_smug_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smug",
+     "lang": "en",
+     "text": "Cultured",
+     "notes": "Тот же чиби, EN-надпись «Cultured» (официальная, но мемно-локализованная).",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/7/7c/100060GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Inari_One/Gallery",
+     "wiki_file": "100060GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "inari_one/sigstick_tehee_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "playful",
+     "lang": "en",
+     "text": "Tee-hee♥",
+     "notes": "Чиби Инари Ван подмигивает и показывает жест «мира», искры; «Tee-hee♥». Чисто и мило, EN-версия; ~176px, белый фон.",
+     "origin": "SigStick pack \"Umamusume Stamps\" by SigStick (#5; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/ZrXVHNMJ4TmMotPR1ZyR/5-1.png",
+     "page_url": "https://www.sigstick.com/pack/ZrXVHNMJ4TmMotPR1ZyR-umamusume-stamps",
+     "sigstick_pack": "ZrXVHNMJ4TmMotPR1ZyR",
+     "sigstick_index": 5,
+     "dims": [
+      176,
+      176
+     ],
+     "mode": "RGB"
+    },
+    {
+     "file": "inari_one/sigstick_love_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "love",
+     "lang": "jp",
+     "text": "ラブ",
+     "notes": "Тот же чиби Инари с сердечками, JP-надпись «ラブ» (love). ~181px, полупрозрачный фон.",
+     "origin": "SigStick pack \"Umamusume: Pretty Derby 1st Race\" by lyly (#17; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/iwH3bboTVzQUbjqcsm1h/17-1.png",
+     "page_url": "https://www.sigstick.com/pack/iwH3bboTVzQUbjqcsm1h-umamusume%3A-pretty-derby-1st-race",
+     "sigstick_pack": "iwH3bboTVzQUbjqcsm1h",
+     "sigstick_index": 17,
+     "dims": [
+      181,
+      175
+     ],
+     "mode": "RGBA"
+    }
+   ]
+  },
+  "winning_ticket": {
+   "name_en": "Winning Ticket",
+   "name_ru": "Уининг Тикет",
+   "gallery_url": "https://umamusu.wiki/wiki/Winning_Ticket/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 2,
+   "rejected_style": 1,
+   "items": [
+    {
+     "file": "winning_ticket/ingame_crying_cheer_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "crying_cheer",
+     "lang": "jp",
+     "text": "応援よろしくお願いします",
+     "notes": "Чиби Уининг Тикет с плачем-криком и зелёной вспышкой; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/20/100038.png",
+     "page_url": "https://umamusu.wiki/wiki/Winning_Ticket/Gallery",
+     "wiki_file": "100038.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "winning_ticket/ingame_crying_cheer_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "crying_cheer",
+     "lang": "en",
+     "text": "OH THE FEELS",
+     "notes": "Тот же чиби, EN-надпись «OH THE FEELS» (эмоционально-мемная, но официальная).",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/b/b8/100038GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Winning_Ticket/Gallery",
+     "wiki_file": "100038GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "_review/winning_ticket/line_413197372.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "どやっ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/e1/413197372.png",
+     "page_url": "https://umamusu.wiki/wiki/Winning_Ticket/Gallery",
+     "wiki_file": "413197372.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    }
+   ]
+  },
+  "nice_nature": {
+   "name_en": "Nice Nature",
+   "name_ru": "Найс Нейчур",
+   "gallery_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+   "wiki_stamp_count": 7,
+   "candidates_style_ok": 3,
+   "rejected_style": 5,
+   "items": [
+    {
+     "file": "nice_nature/ingame_hey_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hey",
+     "lang": "jp",
+     "text": "おいっすー",
+     "notes": "Чиби Найс Нейчур сидит и машет; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/1/14/100027.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "100027.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "nice_nature/ingame_hey_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "hey",
+     "lang": "en",
+     "text": "Hey",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Hey».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4b/100027GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "100027GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "_review/nice_nature/line_413197342.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ねえねえ",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/44/413197342.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "413197342.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      198,
+      175
+     ]
+    },
+    {
+     "file": "_review/nice_nature/line_413197358.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "言わせない！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/9/95/413197358.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "413197358.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      162
+     ]
+    },
+    {
+     "file": "_review/nice_nature/line_664604250.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "en",
+     "text": "!",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/3b/664604250.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "664604250.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      203,
+      175
+     ]
+    },
+    {
+     "file": "_review/nice_nature/line_664604260.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "いけー!!",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/4a/664604260.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "664604260.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/nice_nature/line_664604281.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "大丈夫だって！",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/5/57/664604281.png",
+     "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+     "wiki_file": "664604281.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      161
+     ]
+    },
+    {
+     "file": "nice_nature/sigstick_shocked.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "shocked",
+     "lang": "none",
+     "text": "",
+     "notes": "Чиби Найс Нейчур с вытаращенными глазами и зелёным «!» — удивление/шок. Чисто, почти без текста; 305px, прозрачный фон (лучший по качеству из SigStick).",
+     "origin": "SigStick pack \"Umamusume: Pretty Derby MIX!\" by Noxtura (#15; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/kjcEB1m4mIuY1Sf1e87H/15-1.png",
+     "page_url": "https://www.sigstick.com/pack/kjcEB1m4mIuY1Sf1e87H-umamusume%3A-pretty-derby-mix!",
+     "sigstick_pack": "kjcEB1m4mIuY1Sf1e87H",
+     "sigstick_index": 15,
+     "dims": [
+      305,
+      263
+     ],
+     "mode": "RGBA"
+    }
+   ]
+  },
+  "rice_shower": {
+   "name_en": "Rice Shower",
+   "name_ru": "Райс Шауэр",
+   "gallery_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+   "wiki_stamp_count": 5,
+   "candidates_style_ok": 2,
+   "rejected_style": 4,
+   "items": [
+    {
+     "file": "rice_shower/ingame_sweat_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "sweat",
+     "lang": "jp",
+     "text": "",
+     "notes": "Чиби Райс Шауэр сидит, капельки пота; чисто, без текста, EN-версии нет. Очень милый стикер.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/3/31/100003.png",
+     "page_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+     "wiki_file": "100003.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "_review/rice_shower/line_413197338.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "しょんぼり",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/2/20/413197338.png",
+     "page_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+     "wiki_file": "413197338.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/rice_shower/line_413197359.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "ごめんなさい",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/02/413197359.png",
+     "page_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+     "wiki_file": "413197359.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    },
+    {
+     "file": "_review/rice_shower/line_429766432.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "none",
+     "text": "",
+     "notes": "Дуэт/несколько персонажей в кадре — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/c/ca/429766432.png",
+     "page_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+     "wiki_file": "429766432.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      206,
+      170
+     ]
+    },
+    {
+     "file": "_review/rice_shower/line_664604275.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "おはよ〜",
+     "notes": "Аниме-арт (не чиби) + крупная японская надпись — вне фильтра «чистый милый чиби».",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/dc/664604275.png",
+     "page_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+     "wiki_file": "664604275.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      205,
+      175
+     ]
+    },
+    {
+     "file": "rice_shower/sigstick_with_feeling_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "determined",
+     "lang": "en",
+     "text": "With feeling!",
+     "notes": "Чиби Райс Шауэр в шляпке с синей розой, решительно вскидывает руку; «With feeling!» (с чувством!). Чисто, EN-версия; ~180px, белый фон.",
+     "origin": "SigStick pack \"Umamusume Stamps\" by SigStick (#0; fan re-upload of official stamp art)",
+     "official": true,
+     "attribution_confidence": "high",
+     "source_url": "https://cdn2.cdnstep.com/ZrXVHNMJ4TmMotPR1ZyR/0-1.png",
+     "page_url": "https://www.sigstick.com/pack/ZrXVHNMJ4TmMotPR1ZyR-umamusume-stamps",
+     "sigstick_pack": "ZrXVHNMJ4TmMotPR1ZyR",
+     "sigstick_index": 0,
+     "dims": [
+      180,
+      178
+     ],
+     "mode": "RGB"
+    }
+   ]
+  },
+  "haru_urara": {
+   "name_en": "Haru Urara",
+   "name_ru": "Хару Урара",
+   "gallery_url": "https://umamusu.wiki/wiki/Haru_Urara/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 3,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "haru_urara/ingame_morning_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "morning",
+     "lang": "jp",
+     "text": "おはよー！",
+     "notes": "Чиби Хару Урара с распростёртыми руками, искры; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/d/da/100018.png",
+     "page_url": "https://umamusu.wiki/wiki/Haru_Urara/Gallery",
+     "wiki_file": "100018.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "haru_urara/ingame_morning_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "morning",
+     "lang": "en",
+     "text": "Morning!",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Morning!».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/43/100018GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Haru_Urara/Gallery",
+     "wiki_file": "100018GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "haru_urara/line_dont_give_up.png",
+     "kind": "line",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "dont_give_up",
+     "lang": "jp",
+     "text": "あきらめないよ 負けじゃないよ",
+     "notes": "Чиби Хару Урара улыбается; надпись чуть длиннее («あきらめないよ 負けじゃないよ»).",
+     "origin": "LINE STORE official (LINE CDN sticker@2x)",
+     "official": true,
+     "source_url": "https://stickershop.line-scdn.net/stickershop/v1/sticker/61500329/iphone/sticker@2x.png",
+     "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+     "wiki_file": "61500329.png",
+     "wiki_url": "https://umamusu.wiki/w/images/1/1c/61500329.png",
+     "dims": [
+      370,
+      320
+     ]
+    }
+   ]
+  },
+  "admira_vega": {
+   "name_en": "Admire Vega",
+   "name_ru": "Адмайр Вега",
+   "gallery_url": "https://umamusu.wiki/wiki/Admire_Vega/Gallery",
+   "wiki_stamp_count": 2,
+   "candidates_style_ok": 2,
+   "rejected_style": 0,
+   "items": [
+    {
+     "file": "admira_vega/ingame_thinking_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "thinking",
+     "lang": "jp",
+     "text": "うーん",
+     "notes": "Чиби Адмайр Вега в задумчивой позе; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/4/47/100064.png",
+     "page_url": "https://umamusu.wiki/wiki/Admire_Vega/Gallery",
+     "wiki_file": "100064.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "admira_vega/ingame_thinking_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "thinking",
+     "lang": "en",
+     "text": "Hmm...",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Hmm...».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/a/ab/100064GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Admire_Vega/Gallery",
+     "wiki_file": "100064GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    }
+   ]
+  },
+  "agnes_tachyon": {
+   "name_en": "Agnes Tachyon",
+   "name_ru": "Агнес Тахион",
+   "gallery_url": "https://umamusu.wiki/wiki/Agnes_Tachyon/Gallery",
+   "wiki_stamp_count": 3,
+   "candidates_style_ok": 2,
+   "rejected_style": 1,
+   "items": [
+    {
+     "file": "agnes_tachyon/ingame_smug_jp.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smug",
+     "lang": "jp",
+     "text": "ふ〜ん",
+     "notes": "Чиби Тахион с улыбочкой, рука у подбородка; крупная японская надпись.",
+     "origin": "umamusu.wiki stamp (In-game stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/e/eb/100023.png",
+     "page_url": "https://umamusu.wiki/wiki/Agnes_Tachyon/Gallery",
+     "wiki_file": "100023.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "agnes_tachyon/ingame_smug_en.png",
+     "kind": "in-game",
+     "bucket": "candidate",
+     "style_ok": true,
+     "mood": "smug",
+     "lang": "en",
+     "text": "Heh",
+     "notes": "Лучший кандидат: тот же чиби с короткой английской надписью «Heh».",
+     "origin": "umamusu.wiki stamp (In-game stamp EN)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/0/06/100023GL.png",
+     "page_url": "https://umamusu.wiki/wiki/Agnes_Tachyon/Gallery",
+     "wiki_file": "100023GL.png",
+     "dims": [
+      256,
+      256
+     ]
+    },
+    {
+     "file": "_review/agnes_tachyon/line_429766402.png",
+     "kind": "line",
+     "bucket": "review",
+     "style_ok": false,
+     "mood": null,
+     "lang": "jp",
+     "text": "素晴らしい",
+     "notes": "Дуэт/несколько персонажей в кадре — не соло.",
+     "origin": "umamusu.wiki stamp (LINE stamp)",
+     "official": true,
+     "source_url": "https://umamusu.wiki/w/images/9/9d/429766402.png",
+     "page_url": "https://umamusu.wiki/wiki/Agnes_Tachyon/Gallery",
+     "wiki_file": "429766402.png",
+     "wiki_file_title": "LINE stamp",
+     "dims": [
+      210,
+      175
+     ]
+    }
+   ]
+  }
+ },
+ "totals": {
+  "candidates_style_ok": 76,
+  "rejected_official": 120,
+  "in_game_jp": 26,
+  "in_game_en": 19,
+  "in_game_total": 45,
+  "line_cdn_fallback": [],
+  "sigstick_added": 7
+ },
+ "sigstick_review": [
+  {
+   "id": "meisho_doto",
+   "file": "_review/_sigstick/_sigstick_doto_confused.png",
+   "mood": "confused",
+   "text": "?",
+   "why": "Чиби с большим зелёным «?»: коричневые волосы, бело-зелёное украшение-цветок как у Мэйшо Дото, но цвет глаз на стикере янтарный (у Дото по артам — фиолетовый). Атрибуция под вопросом (~80%). Файл 176x175.",
+   "source_url": "https://cdn2.cdnstep.com/uim3c9jpEVv8LdIZ81To/1-1.png",
+   "page_url": "https://www.sigstick.com/pack/uim3c9jpEVv8LdIZ81To-umamusume%3A-pretty-derby-2nd-race",
+   "dims": [
+    176,
+    175
+   ],
+   "attribution_confidence": "medium"
+  }
+ ],
+ "updated": "2026-12-28T00:47:24Z",
+ "line_store_sets": [
+  {
+   "title": "ウマ娘 プリティーダービー 第1レース",
+   "product_id": "25501",
+   "page_url": "https://store.line.me/stickershop/product/25501/ja",
+   "cover_file": "_line-store-covers/race1_25501.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/25501/LINEStorePC/main.png?v=1",
+   "stamps": 24,
+   "note": "Голосовые LINE-версии in-game стикеров; на обложке — Спешл Уик (арт 100001). Официальные LINE-версии in-game стикеров (JP)."
+  },
+  {
+   "title": "ウマ娘 プリティーダービー 第2レース",
+   "product_id": "27775",
+   "page_url": "https://store.line.me/stickershop/product/27775/ja",
+   "cover_file": "_line-store-covers/race2_27775.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/27775/LINEStorePC/main.png?v=1",
+   "stamps": 24,
+   "note": "Продолжение голосовых LINE-версий in-game стикеров; на обложке — Огури Кап (арт 100007)."
+  },
+  {
+   "title": "ウマ娘 プリティーダービー 第3レース",
+   "product_id": "30682",
+   "page_url": "https://store.line.me/stickershop/product/30682/ja",
+   "cover_file": "_line-store-covers/race3_30682.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/30682/LINEStorePC/main.png?v=1",
+   "stamps": 24,
+   "note": "На обложке — блондинка '頑張ります!' (не из списка 26)."
+  },
+  {
+   "title": "ウマ娘プリティーダービー Season3",
+   "product_id": "30585",
+   "page_url": "https://store.line.me/stickershop/product/30585/ja",
+   "cover_file": "_line-store-covers/anime_s3_30585.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/30585/LINEStorePC/main.png?v=1",
+   "stamps": null,
+   "note": "Аниме Season 3; на обложке — Китасан Блэк ('明るく、楽しく、あたらしく！', не из списка 26)."
+  },
+  {
+   "title": "ウマ娘プリティーダービー Season2",
+   "product_id": "23915",
+   "page_url": "https://store.line.me/stickershop/product/23915/ja",
+   "cover_file": "_line-store-covers/anime_s2_23915.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/23915/LINEStorePC/main.png?v=1",
+   "stamps": 40,
+   "note": "Аниме Season 2, 40 стикеров; на обложке — Токай Тэйо (id 413197347, 'がんばる！'). Диапазон sticker id 413197334–413197373."
+  },
+  {
+   "title": "TVアニメ『ウマ娘 プリティーダービー』",
+   "product_id": "4032199",
+   "page_url": "https://store.line.me/stickershop/product/4032199/ja",
+   "cover_file": "_line-store-covers/anime_s1_4032199.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/4032199/LINEStorePC/main.png?v=1",
+   "stamps": 40,
+   "note": "Аниме Season 1, 40 чиби-стикеров; на обложке — Спешл Уик (id 61500318, 'はーい'). Диапазон sticker id 61500318–61500357. Именно из этого набора большинство чистых чиби-LINE стикеров (JP)."
+  },
+  {
+   "title": "「ぱかチューブっ!」スタンプ",
+   "product_id": "5161474",
+   "page_url": "https://store.line.me/stickershop/product/5161474/ja",
+   "cover_file": "_line-store-covers/pakatube_5161474.png",
+   "cover_url": "https://stickershop.line-scdn.net/stickershop/v1/product/5161474/LINEStorePC/main.png?v=1",
+   "stamps": 40,
+   "note": "Официальный канал Paka Tube; на обложке — Голд Шип (id 101009846, 'ピース'). Почти все стикеры набора — Голд Шип в аниме-стиле с крупными телоппами (отклонены), кроме 61500321/61500350 из S1."
+  }
+ ],
+ "line_store_note": "Превью-листы на store.line.me отдаются только через JS и в нашем регионе/без входа не показываются (страница пишет 'не отображаются/не продаются'); официальные обложки main.png (240x240) скачаны с LINE CDN. Индивидуальные LINE-стикеры взяты с официального LINE CDN в максимальном качестве 2x: https://stickershop.line-scdn.net/stickershop/v1/sticker/<stickerId>/iphone/sticker@2x.png (370x320, прозрачный фон) — stickerId совпадает с именем файла в секции LINE stamp на umamusu.wiki. Список наборов сверен по subestamp.com/tag/ウマ娘.",
+ "sigstick": {
+  "findings_file": "_sigstick/findings.json",
+  "picked": 7,
+  "review_pending": [
+   "_review/_sigstick/_sigstick_doto_confused.png (Meisho Doto?, medium confidence)"
+  ],
+  "note": "SigStick использован только как резерв: 7 официальных по арту чиби-стикеров (EN/JP), отсутствующих в вики-галереях, но качество ниже (170–190px, часть на белом фоне)."
+ },
+ "shared_in_game": {
+  "dir": "shared-in-game/",
+  "manifest": "shared-in-game/manifest.json",
+  "note": "ТОЛЬКО СПРАВОЧНЫЙ КАТАЛОГ. Не является общим пакетом для использования разными героинями: каждый стикер остаётся персональным стикером своей героини. См. docs/STICKERS-RESEARCH.md."
+ }
+}

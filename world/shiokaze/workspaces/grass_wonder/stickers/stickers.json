@@ -1,0 +1,22 @@
+{
+  "stickers": {
+    "sorry": {
+      "look": "sorry, sitting with eyes closed and head bowed, saying 'I'm very sorry'"
+    },
+    "please": {
+      "look": "please, clasping her hands with a hopeful heart and asking 'Please' (おねがいします)"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a gentle smile and waving in her blue and white racewear"
+    },
+    "gif-excited": {
+      "look": "excited, animated GIF reaction: Grass Wonder clasps her hands, eyes sparkling with excitement"
+    },
+    "gif-surprised": {
+      "look": "surprised, animated GIF reaction: Grass Wonder covers her mouth in gentle surprise"
+    },
+    "gif-chibi-dance": {
+      "look": "chibi-dance, animated GIF reaction: chibi Grass Wonder dances happily beside a jukebox"
+    }
+  }
+}

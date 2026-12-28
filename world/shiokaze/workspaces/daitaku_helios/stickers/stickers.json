@@ -1,0 +1,31 @@
+{
+  "stickers": {
+    "okay": {
+      "look": "okay, winking and giving a little salute with a playful smile, saying 'Got it!' (りょ！)"
+    },
+    "excited": {
+      "look": "excited, jumping for joy with sparkling eyes and shouting 'Woohoo!' (ヒャッホー)"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a bright grin and waving in her blue and white outfit"
+    },
+    "smug": {
+      "look": "smug, standing coolly with a confident smile, top hat and orange flower"
+    },
+    "happy": {
+      "look": "happy, eyes closed with a beaming smile and waving in her top hat and red outfit"
+    },
+    "gif-happy": {
+      "look": "happy, animated GIF reaction: Daitaku Helios bounces happily, grinning wide"
+    },
+    "gif-confident": {
+      "look": "confident, animated GIF reaction: Daitaku Helios stands with hands on her hips, confident and cheeky"
+    },
+    "gif-laugh": {
+      "look": "laugh, animated GIF reaction: Daitaku Helios bursts into a hearty, confident laugh"
+    },
+    "gif-peace": {
+      "look": "peace, animated GIF reaction: Daitaku Helios flashes a bright peace sign under the blue sky"
+    }
+  }
+}

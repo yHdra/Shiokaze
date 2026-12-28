@@ -1,0 +1,914 @@
+{
+  "special_week": {
+    "name": "Special Week",
+    "gallery": "Special_Week/Gallery",
+    "stamps": [
+      {
+        "file": "100001.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100001GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197351.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197361.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197368.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766398.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500318.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500339.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500340.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500341.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500349.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500351.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500356.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "silence_suzuka": {
+    "name": "Silence Suzuka",
+    "gallery": "Silence_Suzuka/Gallery",
+    "stamps": [
+      {
+        "file": "100002.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100002GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197352.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766404.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500319.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500338.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500345.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500355.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500356.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "oguri_cap": {
+    "name": "Oguri Cap",
+    "gallery": "Oguri_Cap/Gallery",
+    "stamps": [
+      {
+        "file": "100007.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "61500328.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "tamamo_cross": {
+    "name": "Tamamo Cross",
+    "gallery": "Tamamo_Cross/Gallery",
+    "stamps": [
+      {
+        "file": "100048.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100048GL.png",
+        "title": "In-game stamp (EN)"
+      }
+    ]
+  },
+  "daitaku_helios": {
+    "name": "Daitaku Helios",
+    "gallery": "Daitaku_Helios/Gallery",
+    "stamps": [
+      {
+        "file": "100078.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "413197354.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197365.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "daiichi_ruby": {
+    "name": "Daiichi Ruby",
+    "gallery": "Daiichi_Ruby/Gallery",
+    "stamps": [
+      {
+        "file": "100080.png",
+        "title": "In-game stamp"
+      }
+    ]
+  },
+  "tm_opera_o": {
+    "name": "T.M. Opera O",
+    "gallery": "T.M._Opera_O/Gallery",
+    "stamps": [
+      {
+        "file": "100013.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "429766417.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500332.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "meisho_doto": {
+    "name": "Meisho Doto",
+    "gallery": "Meisho_Doto/Gallery",
+    "stamps": [
+      {
+        "file": "100046.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100046GL.png",
+        "title": "In-game stamp (EN)"
+      }
+    ]
+  },
+  "grass_wonder": {
+    "name": "Grass Wonder",
+    "gallery": "Grass_Wonder/Gallery",
+    "stamps": [
+      {
+        "file": "100039.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100039GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "61500326.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500354.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "el_condor_pasa": {
+    "name": "El Condor Pasa",
+    "gallery": "El_Condor_Pasa/Gallery",
+    "stamps": [
+      {
+        "file": "100006.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100006GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "61500327.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500357.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "tokai_teio": {
+    "name": "Tokai Teio",
+    "gallery": "Tokai_Teio/Gallery",
+    "stamps": [
+      {
+        "file": "100010.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100010GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197334.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197340.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197347.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197360.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766418.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500320.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500342.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500352.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604263.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "mejiro_mcqueen": {
+    "name": "Mejiro McQueen",
+    "gallery": "Mejiro_McQueen/Gallery",
+    "stamps": [
+      {
+        "file": "100017.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "101009865.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197335.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197341.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197348.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197353.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197368.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766429.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500322.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500347.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "mejiro_palmer": {
+    "name": "Mejiro Palmer",
+    "gallery": "Mejiro_Palmer/Gallery",
+    "stamps": [
+      {
+        "file": "100059.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100059GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197364.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "gold_ship": {
+    "name": "Gold Ship",
+    "gallery": "Gold_Ship/Gallery",
+    "stamps": [
+      {
+        "file": "100009.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100009GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "101009846.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009847.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009848.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009849.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009850.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009851.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009852.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009853.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009854.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009855.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009856.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009857.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009858.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009859.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009860.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009861.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009862.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009863.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009864.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009865.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009866.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009867.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009868.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009869.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009870.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009871.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009872.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009873.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009874.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009875.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009876.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009877.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009878.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009879.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009880.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009881.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009882.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009883.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009884.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "101009885.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197336.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197350.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197368.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766437.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187350.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187351.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187352.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187353.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187354.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187355.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187356.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187357.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187358.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187359.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187360.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187361.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187362.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187363.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187364.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187365.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187366.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187367.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187368.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187369.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187370.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187371.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187372.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "495187373.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500321.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500350.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604257.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604278.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604285.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "hishi_amazon": {
+    "name": "Hishi Amazon",
+    "gallery": "Hishi_Amazon/Gallery",
+    "stamps": [
+      {
+        "file": "100028.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100028GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "61500337.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "symboli_rudolf": {
+    "name": "Symboli Rudolf",
+    "gallery": "Symboli_Rudolf/Gallery",
+    "stamps": [
+      {
+        "file": "100014.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100014GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197346.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766425.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500335.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "air_groove": {
+    "name": "Air Groove",
+    "gallery": "Air_Groove/Gallery",
+    "stamps": [
+      {
+        "file": "100041.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100041GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "61500334.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "daiwa_scarlet": {
+    "name": "Daiwa Scarlet",
+    "gallery": "Daiwa_Scarlet/Gallery",
+    "stamps": [
+      {
+        "file": "100012.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100012GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197337.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197355.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500324.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500346.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "vodka": {
+    "name": "Vodka",
+    "gallery": "Vodka/Gallery",
+    "stamps": [
+      {
+        "file": "100004.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "413197355.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197362.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500323.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "61500346.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "inari_one": {
+    "name": "Inari One",
+    "gallery": "Inari_One/Gallery",
+    "stamps": [
+      {
+        "file": "100060.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100060GL.png",
+        "title": "In-game stamp (EN)"
+      }
+    ]
+  },
+  "winning_ticket": {
+    "name": "Winning Ticket",
+    "gallery": "Winning_Ticket/Gallery",
+    "stamps": [
+      {
+        "file": "100038.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100038GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197372.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "nice_nature": {
+    "name": "Nice Nature",
+    "gallery": "Nice_Nature/Gallery",
+    "stamps": [
+      {
+        "file": "100027.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100027GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "413197342.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197358.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604250.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604260.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604281.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "rice_shower": {
+    "name": "Rice Shower",
+    "gallery": "Rice_Shower/Gallery",
+    "stamps": [
+      {
+        "file": "100003.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "413197338.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "413197359.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "429766432.png",
+        "title": "LINE stamp"
+      },
+      {
+        "file": "664604275.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "haru_urara": {
+    "name": "Haru Urara",
+    "gallery": "Haru_Urara/Gallery",
+    "stamps": [
+      {
+        "file": "100018.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100018GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "61500329.png",
+        "title": "LINE stamp"
+      }
+    ]
+  },
+  "admira_vega": {
+    "name": "Admire Vega",
+    "gallery": "Admire_Vega/Gallery",
+    "stamps": [
+      {
+        "file": "100064.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100064GL.png",
+        "title": "In-game stamp (EN)"
+      }
+    ]
+  },
+  "agnes_tachyon": {
+    "name": "Agnes Tachyon",
+    "gallery": "Agnes_Tachyon/Gallery",
+    "stamps": [
+      {
+        "file": "100023.png",
+        "title": "In-game stamp"
+      },
+      {
+        "file": "100023GL.png",
+        "title": "In-game stamp (EN)"
+      },
+      {
+        "file": "429766402.png",
+        "title": "LINE stamp"
+      }
+    ]
+  }
+}

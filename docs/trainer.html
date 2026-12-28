@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Анкета тренера · Шиоказе</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163d40;background:#edf3ee;font:16px/1.5 system-ui}main{max-width:950px;margin:auto;padding:5vh 22px}header{font-weight:750;letter-spacing:.13em;font-size:13px;border-bottom:1px solid #97b6ae;padding-bottom:14px}h1{font:normal clamp(40px,6vw,65px)/1.1 Georgia;margin:30px 0 12px}p{margin:0 0 22px}form{display:grid;grid-template-columns:1.55fr 1fr;gap:26px;align-items:start}label{display:block;font-weight:650;font-size:15px;margin-bottom:12px}input,textarea,button{font:inherit;border:1px solid #aac2b9;border-radius:8px;padding:11px;width:100%;margin-top:5px;color:inherit;background:#fff;font-weight:400}textarea{resize:vertical;display:block}aside{background:#124749;color:#f6faf3;border-radius:18px;padding:25px;position:sticky;top:15px;overflow-wrap:anywhere}small{color:#c6e7c7;letter-spacing:.12em}h2{font:32px Georgia;margin:16px 0}button{background:#f8cf78;color:#143837;border:none;font-weight:700;cursor:pointer}button:hover{background:#ffdf9e}#error{color:#ffdcba}#detail{white-space:pre-line;font-size:15px}footer{margin-top:18px;font-size:14px}@media(max-width:680px){form{grid-template-columns:1fr;gap:5px}aside{position:static}}
+</style>
+<main><header>ШИОКАЗЕ　 /　 АКАДЕМИЯ ТРЭЙСЕН</header>
+<h1>Анкета тренера</h1>
+<p>Придумайте имя и опишите внешность. Команду можно не указывать.<br>Данные попадут в общую вики. Используйте только вымышленные сведения.</p>
+<form><section>
+<label>Имя *<input name="name" required maxlength="40" placeholder="Аки Морита"></label>
+<label>Внешность *<textarea name="description" required maxlength="180" placeholder="Светлая ветровка и старый секундомер"></textarea></label>
+<label>Команда или клуб<input name="team" maxlength="60"></label>
+</section>
+<aside><small>ПРОПУСК　 /　 ТРЕНЕР</small><h2>Ваше имя</h2><p id="detail"></p>
+<p id="error" role="alert"></p><button>Скачать анкету JSON</button>
+<footer>Передайте файл администратору до сборки мира. Эта страница работает локально и ничего не отправляет.</footer></aside></form></main>
+<script type="module">
+const form=document.querySelector('form'), error=document.querySelector('#error')
+function update(){
+ const data=Object.fromEntries([...new FormData(form)].map(([k,v])=>[k,v.trim()]).filter(([,v])=>v))
+ document.querySelector('h2').textContent=data.name||'Ваше имя'
+ document.querySelector('#detail').textContent=[data.team,data.description].filter(Boolean).join('\n\n')
+ error.textContent=''
+ return data
+}
+form.oninput=update
+form.onsubmit=e=>{
+ e.preventDefault()
+ const data=update()
+ if(!data.description||!data.name||!/^[\p{L}][\p{L}\p{M} .’'-]*$/u.test(data.name)||Object.values(data).some(v=>/[\p{C}\p{Zl}\p{Zp}\[\]<>#`*_{}\\]/u.test(v)||/https?:|www\./i.test(v))){
+ error.textContent='Проверьте имя и описание. В каждом поле нужен обычный текст в одну строку без разметки и ссылок.';return
+ }
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}))
+ a.download='trainer.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+</script></html>

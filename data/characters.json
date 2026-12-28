@@ -1,0 +1,470 @@
+[
+  {
+    "id": "special_week",
+    "name_ru": "Спешл Уик",
+    "name_en": "Special Week",
+    "short": "Спе",
+    "group": "core",
+    "dorm": "ritto",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 420, "stamina": 440, "power": 380, "guts": 420, "wisdom": 340 },
+    "growth": { "speed": 0.10, "stamina": 0.20, "power": 0.10, "guts": 0.15, "wisdom": 0.05 },
+    "uniqueSkill": "best_in_japan",
+    "links": ["silence_suzuka", "oguri_cap", "tamamo_cross", "grass_wonder"]
+  },
+  {
+    "id": "silence_suzuka",
+    "name_ru": "Сайленс Сузука",
+    "name_en": "Silence Suzuka",
+    "short": "Сузука",
+    "group": "core",
+    "dorm": "ritto",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "D" },
+      "styles": { "nige": "A", "senko": "B", "sashi": "D", "oikomi": "E" }
+    },
+    "baseStats": { "speed": 470, "stamina": 380, "power": 360, "guts": 350, "wisdom": 330 },
+    "growth": { "speed": 0.20, "stamina": 0.05, "power": 0.05, "guts": 0.05, "wisdom": 0.10 },
+    "uniqueSkill": "silent_breakaway",
+    "links": ["special_week", "oguri_cap", "mejiro_mcqueen"]
+  },
+  {
+    "id": "oguri_cap",
+    "name_ru": "Огури Кап",
+    "name_en": "Oguri Cap",
+    "short": "Огури",
+    "group": "core",
+    "dorm": "ritto",
+    "style": "sashi",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "A", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "C", "senko": "B", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 450, "stamina": 430, "power": 420, "guts": 380, "wisdom": 320 },
+    "growth": { "speed": 0.10, "stamina": 0.15, "power": 0.15, "guts": 0.10, "wisdom": 0.00 },
+    "uniqueSkill": "hungry_legend",
+    "links": ["tamamo_cross", "special_week", "silence_suzuka"]
+  },
+  {
+    "id": "tamamo_cross",
+    "name_ru": "Тамамо Кросс",
+    "name_en": "Tamamo Cross",
+    "short": "Тамамо",
+    "group": "core",
+    "dorm": "ritto",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "A", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 440, "stamina": 400, "power": 400, "guts": 460, "wisdom": 340 },
+    "growth": { "speed": 0.10, "stamina": 0.05, "power": 0.10, "guts": 0.20, "wisdom": 0.05 },
+    "uniqueSkill": "far_straight_cry",
+    "links": ["oguri_cap", "special_week", "daitaku_helios", "inari_one"]
+  },
+  {
+    "id": "daitaku_helios",
+    "name_ru": "Дайтаку Гелиос",
+    "name_en": "Daitaku Helios",
+    "short": "Гелиос",
+    "group": "core",
+    "dorm": "miho",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "A", "mile": "A", "medium": "C", "long": "D" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "A", "senko": "B", "sashi": "C", "oikomi": "D" }
+    },
+    "baseStats": { "speed": 450, "stamina": 330, "power": 360, "guts": 320, "wisdom": 380 },
+    "growth": { "speed": 0.20, "stamina": 0.00, "power": 0.05, "guts": 0.05, "wisdom": 0.15 },
+    "uniqueSkill": "party_in_front",
+    "links": ["daiichi_ruby", "mejiro_palmer", "inari_one", "el_condor_pasa"]
+  },
+  {
+    "id": "daiichi_ruby",
+    "name_ru": "Дайичи Руби",
+    "name_en": "Daiichi Ruby",
+    "short": "Руби",
+    "group": "core",
+    "dorm": "miho",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "B", "mile": "A", "medium": "B", "long": "C" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 420, "stamina": 340, "power": 330, "guts": 330, "wisdom": 420 },
+    "growth": { "speed": 0.10, "stamina": 0.05, "power": 0.05, "guts": 0.05, "wisdom": 0.20 },
+    "uniqueSkill": "cool_calculation",
+    "links": ["daitaku_helios", "meisho_doto", "mejiro_mcqueen"]
+  },
+  {
+    "id": "tm_opera_o",
+    "name_ru": "Т.М. Опера О",
+    "name_en": "T.M. Opera O",
+    "short": "Опера",
+    "group": "core",
+    "dorm": "miho",
+    "style": "sashi",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "C", "senko": "B", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 420, "stamina": 440, "power": 400, "guts": 420, "wisdom": 360 },
+    "growth": { "speed": 0.05, "stamina": 0.10, "power": 0.15, "guts": 0.15, "wisdom": 0.05 },
+    "uniqueSkill": "kings_final_act",
+    "links": ["meisho_doto", "admira_vega", "daitaku_helios"]
+  },
+  {
+    "id": "meisho_doto",
+    "name_ru": "Мэйшо Дото",
+    "name_en": "Meisho Doto",
+    "short": "Дото",
+    "group": "core",
+    "dorm": "miho",
+    "style": "oikomi",
+    "aptitudes": {
+      "distances": { "sprint": "E", "mile": "C", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "C", "sashi": "B", "oikomi": "A" }
+    },
+    "baseStats": { "speed": 360, "stamina": 430, "power": 340, "guts": 330, "wisdom": 300 },
+    "growth": { "speed": 0.05, "stamina": 0.20, "power": 0.05, "guts": 0.10, "wisdom": 0.00 },
+    "uniqueSkill": "tears_to_finish",
+    "links": ["tm_opera_o", "daiichi_ruby", "rice_shower"]
+  },
+  {
+    "id": "grass_wonder",
+    "name_ru": "Грасс Вондер",
+    "name_en": "Grass Wonder",
+    "short": "Грасс",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "sashi",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "B", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 420, "stamina": 430, "power": 360, "guts": 380, "wisdom": 370 },
+    "growth": { "speed": 0.10, "stamina": 0.15, "power": 0.05, "guts": 0.05, "wisdom": 0.10 },
+    "uniqueSkill": "gentle_smile",
+    "links": ["el_condor_pasa", "special_week", "silence_suzuka"]
+  },
+  {
+    "id": "el_condor_pasa",
+    "name_ru": "Эль Кондор Паса",
+    "name_en": "El Condor Pasa",
+    "short": "Эль",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "A", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 440, "stamina": 390, "power": 410, "guts": 380, "wisdom": 330 },
+    "growth": { "speed": 0.15, "stamina": 0.05, "power": 0.15, "guts": 0.10, "wisdom": 0.00 },
+    "uniqueSkill": "strongest_in_world",
+    "links": ["grass_wonder", "tokai_teio", "daitaku_helios"]
+  },
+  {
+    "id": "tokai_teio",
+    "name_ru": "Токай Тэйо",
+    "name_en": "Tokai Teio",
+    "short": "Тэйо",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "C", "senko": "A", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 450, "stamina": 410, "power": 400, "guts": 430, "wisdom": 350 },
+    "growth": { "speed": 0.15, "stamina": 0.05, "power": 0.10, "guts": 0.15, "wisdom": 0.05 },
+    "uniqueSkill": "imperial_step",
+    "links": ["mejiro_mcqueen", "symboli_rudolf", "el_condor_pasa"]
+  },
+  {
+    "id": "mejiro_mcqueen",
+    "name_ru": "Меджиро Маккуин",
+    "name_en": "Mejiro McQueen",
+    "short": "Маккуин",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "D" },
+      "styles": { "nige": "D", "senko": "A", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 410, "stamina": 470, "power": 390, "guts": 380, "wisdom": 370 },
+    "growth": { "speed": 0.05, "stamina": 0.20, "power": 0.10, "guts": 0.05, "wisdom": 0.10 },
+    "uniqueSkill": "tea_ceremony",
+    "links": ["tokai_teio", "daiichi_ruby", "gold_ship", "silence_suzuka"]
+  },
+  {
+    "id": "mejiro_palmer",
+    "name_ru": "Меджиро Палмер",
+    "name_en": "Mejiro Palmer",
+    "short": "Палмер",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "C", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 400, "stamina": 390, "power": 380, "guts": 360, "wisdom": 360 },
+    "growth": { "speed": 0.10, "stamina": 0.05, "power": 0.10, "guts": 0.05, "wisdom": 0.10 },
+    "uniqueSkill": "team_spirit",
+    "links": ["daitaku_helios", "mejiro_mcqueen", "daiichi_ruby"]
+  },
+  {
+    "id": "gold_ship",
+    "name_ru": "Голд Шип",
+    "name_en": "Gold Ship",
+    "short": "Голд",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "A" },
+      "styles": { "nige": "B", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 420, "stamina": 440, "power": 410, "guts": 420, "wisdom": 150 },
+    "growth": { "speed": 0.10, "stamina": 0.10, "power": 0.10, "guts": 0.10, "wisdom": 0.00 },
+    "uniqueSkill": "absurd_finish",
+    "links": ["mejiro_mcqueen", "hishi_amazon", "tamamo_cross", "inari_one"]
+  },
+  {
+    "id": "hishi_amazon",
+    "name_ru": "Хиши Амазон",
+    "name_en": "Hishi Amazon",
+    "short": "Хиши",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "C", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 410, "stamina": 390, "power": 440, "guts": 420, "wisdom": 350 },
+    "growth": { "speed": 0.05, "stamina": 0.10, "power": 0.20, "guts": 0.10, "wisdom": 0.05 },
+    "uniqueSkill": "dorm_mistress",
+    "links": ["gold_ship", "mejiro_mcqueen", "daitaku_helios", "meisho_doto"]
+  },
+  {
+    "id": "symboli_rudolf",
+    "name_ru": "Симболи Рудольф",
+    "name_en": "Symboli Rudolf",
+    "short": "Рудольф",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "C", "senko": "A", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 430, "stamina": 430, "power": 390, "guts": 380, "wisdom": 420 },
+    "growth": { "speed": 0.10, "stamina": 0.10, "power": 0.05, "guts": 0.05, "wisdom": 0.20 },
+    "uniqueSkill": "emperors_will",
+    "links": ["tokai_teio", "air_groove", "admira_vega"]
+  },
+  {
+    "id": "air_groove",
+    "name_ru": "Эйр Грув",
+    "name_en": "Air Groove",
+    "short": "Эйр",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "C", "senko": "A", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 430, "stamina": 420, "power": 390, "guts": 400, "wisdom": 390 },
+    "growth": { "speed": 0.15, "stamina": 0.10, "power": 0.05, "guts": 0.05, "wisdom": 0.10 },
+    "uniqueSkill": "royal_bearing",
+    "links": ["symboli_rudolf", "daiwa_scarlet", "daiichi_ruby"]
+  },
+  {
+    "id": "daiwa_scarlet",
+    "name_ru": "Дайва Скарлет",
+    "name_en": "Daiwa Scarlet",
+    "short": "Скарлет",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "A", "senko": "A", "sashi": "C", "oikomi": "D" }
+    },
+    "baseStats": { "speed": 460, "stamina": 400, "power": 420, "guts": 400, "wisdom": 350 },
+    "growth": { "speed": 0.20, "stamina": 0.05, "power": 0.10, "guts": 0.05, "wisdom": 0.05 },
+    "uniqueSkill": "perfect_plan",
+    "links": ["vodka", "air_groove", "gold_ship", "haru_urara"]
+  },
+  {
+    "id": "vodka",
+    "name_ru": "Водка",
+    "name_en": "Vodka",
+    "short": "Водка",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "A", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 455, "stamina": 390, "power": 430, "guts": 410, "wisdom": 340 },
+    "growth": { "speed": 0.15, "stamina": 0.05, "power": 0.15, "guts": 0.10, "wisdom": 0.00 },
+    "uniqueSkill": "straight_strike",
+    "links": ["daiwa_scarlet", "daitaku_helios", "inari_one", "winning_ticket"]
+  },
+  {
+    "id": "inari_one",
+    "name_ru": "Инари Ван",
+    "name_en": "Inari One",
+    "short": "Инари",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "senko",
+    "aptitudes": {
+      "distances": { "sprint": "B", "mile": "A", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "B", "senko": "A", "sashi": "B", "oikomi": "C" }
+    },
+    "baseStats": { "speed": 410, "stamina": 400, "power": 380, "guts": 380, "wisdom": 410 },
+    "growth": { "speed": 0.10, "stamina": 0.05, "power": 0.05, "guts": 0.10, "wisdom": 0.15 },
+    "uniqueSkill": "tote_luck",
+    "links": ["daitaku_helios", "winning_ticket", "vodka", "tamamo_cross"]
+  },
+  {
+    "id": "winning_ticket",
+    "name_ru": "Уининг Тикет",
+    "name_en": "Winning Ticket",
+    "short": "Тикет",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "sashi",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "B", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "C", "senko": "B", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 420, "stamina": 390, "power": 380, "guts": 410, "wisdom": 360 },
+    "growth": { "speed": 0.10, "stamina": 0.05, "power": 0.10, "guts": 0.15, "wisdom": 0.05 },
+    "uniqueSkill": "lucky_ticket",
+    "links": ["inari_one", "vodka", "daiwa_scarlet"]
+  },
+  {
+    "id": "nice_nature",
+    "name_ru": "Найс Нейчур",
+    "name_en": "Nice Nature",
+    "short": "Нейчур",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "sashi",
+    "aptitudes": {
+      "distances": { "sprint": "D", "mile": "B", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "B", "sashi": "A", "oikomi": "B" }
+    },
+    "baseStats": { "speed": 380, "stamina": 400, "power": 350, "guts": 360, "wisdom": 390 },
+    "growth": { "speed": 0.05, "stamina": 0.10, "power": 0.05, "guts": 0.05, "wisdom": 0.20 },
+    "uniqueSkill": "third_place_irony",
+    "links": ["rice_shower", "haru_urara", "tamamo_cross", "agnes_tachyon"]
+  },
+  {
+    "id": "rice_shower",
+    "name_ru": "Райс Шауэр",
+    "name_en": "Rice Shower",
+    "short": "Райс",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "oikomi",
+    "aptitudes": {
+      "distances": { "sprint": "E", "mile": "C", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "C", "sashi": "B", "oikomi": "A" }
+    },
+    "baseStats": { "speed": 400, "stamina": 470, "power": 350, "guts": 400, "wisdom": 300 },
+    "growth": { "speed": 0.05, "stamina": 0.20, "power": 0.05, "guts": 0.15, "wisdom": 0.00 },
+    "uniqueSkill": "blue_rose",
+    "links": ["meisho_doto", "haru_urara", "nice_nature", "special_week"]
+  },
+  {
+    "id": "haru_urara",
+    "name_ru": "Хару Урара",
+    "name_en": "Haru Urara",
+    "short": "Урара",
+    "group": "expansion",
+    "dorm": "miho",
+    "style": "oikomi",
+    "aptitudes": {
+      "distances": { "sprint": "B", "mile": "B", "medium": "C", "long": "D" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "C", "senko": "B", "sashi": "B", "oikomi": "A" }
+    },
+    "baseStats": { "speed": 300, "stamina": 320, "power": 300, "guts": 450, "wisdom": 250 },
+    "growth": { "speed": 0.05, "stamina": 0.05, "power": 0.05, "guts": 0.25, "wisdom": 0.00 },
+    "uniqueSkill": "never_give_up",
+    "links": ["rice_shower", "nice_nature", "daiwa_scarlet", "inari_one"]
+  },
+  {
+    "id": "admira_vega",
+    "name_ru": "Адмайр Вега",
+    "name_en": "Admire Vega",
+    "short": "Вега",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "oikomi",
+    "aptitudes": {
+      "distances": { "sprint": "E", "mile": "C", "medium": "A", "long": "A" },
+      "surfaces": { "turf": "A", "dirt": "C" },
+      "styles": { "nige": "D", "senko": "C", "sashi": "B", "oikomi": "A" }
+    },
+    "baseStats": { "speed": 420, "stamina": 430, "power": 380, "guts": 440, "wisdom": 330 },
+    "growth": { "speed": 0.05, "stamina": 0.10, "power": 0.10, "guts": 0.20, "wisdom": 0.00 },
+    "uniqueSkill": "dark_flame",
+    "links": ["tm_opera_o", "symboli_rudolf", "meisho_doto"]
+  },
+  {
+    "id": "agnes_tachyon",
+    "name_ru": "Агнес Тахион",
+    "name_en": "Agnes Tachyon",
+    "short": "Тахион",
+    "group": "expansion",
+    "dorm": "ritto",
+    "style": "nige",
+    "aptitudes": {
+      "distances": { "sprint": "C", "mile": "B", "medium": "A", "long": "B" },
+      "surfaces": { "turf": "A", "dirt": "B" },
+      "styles": { "nige": "A", "senko": "B", "sashi": "C", "oikomi": "D" }
+    },
+    "baseStats": { "speed": 440, "stamina": 380, "power": 360, "guts": 320, "wisdom": 470 },
+    "growth": { "speed": 0.15, "stamina": 0.05, "power": 0.05, "guts": 0.00, "wisdom": 0.25 },
+    "uniqueSkill": "experiment",
+    "links": ["nice_nature", "symboli_rudolf", "air_groove"]
+  }
+]

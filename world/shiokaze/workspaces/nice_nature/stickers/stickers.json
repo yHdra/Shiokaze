@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "happy": {
+      "look": "happy, winking and waving with a playful grin, saying 'Hey'"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide and mouth open with a green exclamation mark and a red shock mark beside her"
+    },
+    "reassuring": {
+      "look": "reassuring, smiling warmly with sparkling eyes, saying 'It's okay, because!' (大丈夫、だって！)"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Nice Nature smiles with her eyes closed, relaxed and happy"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Nice Nature waves cheerfully hello"
+    }
+  }
+}

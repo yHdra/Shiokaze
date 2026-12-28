@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "stern": {
+      "look": "stern, looking over her shoulder with a sharp, serious gaze, asking 'Need something?'"
+    },
+    "thinking": {
+      "look": "thinking, arms crossed with a calm, knowing look, saying 'I see' (なるほどね)"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a soft smile and waving in her blue and white outfit"
+    },
+    "gif-heart": {
+      "look": "heart, animated GIF reaction: Air Groove makes a heart with her hands and smiles"
+    },
+    "gif-eating": {
+      "look": "eating, animated GIF reaction: Air Groove eats ramen with chopsticks, eyes closed in satisfaction"
+    }
+  }
+}

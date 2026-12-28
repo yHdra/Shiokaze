@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "surprised": {
+      "look": "surprised, eyes squeezed shut and arms flung wide, blurting 'Da heck?!'"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a big grin and waving in her blue and red outfit"
+    },
+    "smug": {
+      "look": "smug, standing with a confident little smile in her blue and red outfit"
+    },
+    "happy": {
+      "look": "happy, smiling with eyes closed and waving in her purple outfit"
+    },
+    "gif-happy": {
+      "look": "happy, animated GIF reaction: Tamamo Cross beams over her rice bowl and throws her hands up in delight"
+    },
+    "gif-laughing": {
+      "look": "laughing, animated GIF reaction: Tamamo Cross points and bursts out laughing"
+    },
+    "gif-shrug": {
+      "look": "shrug, animated GIF reaction: Tamamo Cross shrugs with open palms and a carefree grin"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Tamamo Cross flashes a bright smile in her 'Umai' sweater"
+    }
+  }
+}

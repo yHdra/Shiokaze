@@ -1,0 +1,25 @@
+{
+  "stickers": {
+    "fired-up": {
+      "look": "fired-up, charging forward with a fierce grin and flames, shouting 'Victory or Death!'"
+    },
+    "supportive": {
+      "look": "supportive, smiling gently with a plate of fish and saying 'Good work!' (おつかれ！)"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a cheeky grin and waving in her red and white racewear"
+    },
+    "teasing": {
+      "look": "teasing, holding up a whiteboard with a cheeky grin that reads 'Play the fool!' (ボケろ), red exclamation marks around her"
+    },
+    "gif-happy": {
+      "look": "happy, animated GIF reaction: Gold Ship sways with a bright, eyes-closed smile"
+    },
+    "gif-smug": {
+      "look": "smug, animated GIF reaction: Gold Ship grins smugly with a finger to her lips"
+    },
+    "gif-chibi-dance": {
+      "look": "chibi-dance, animated GIF reaction: chibi Gold Ship dances merrily beside a jukebox"
+    }
+  }
+}

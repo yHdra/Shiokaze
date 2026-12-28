@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "sorry": {
+      "look": "sorry, crying with tears flying and pressing her hands together in apology, saying 'I'm so sorry...'"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a happy grin and waving in her blue and red outfit"
+    },
+    "excited": {
+      "look": "excited, arms spread wide with a big smile in her orange and black outfit"
+    },
+    "calm": {
+      "look": "calm, standing timidly with a soft smile in her blue and red outfit"
+    },
+    "gif-hungry": {
+      "look": "hungry, animated GIF reaction: Meisho Doto happily munches a burger with puffed cheeks"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Meisho Doto looks at you with sparkling eyes and a soft smile"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Meisho Doto waves hello shyly in the classroom"
+    },
+    "gif-shy": {
+      "look": "shy, animated GIF reaction: Meisho Doto fidgets with her fingers, shy and flustered"
+    }
+  }
+}

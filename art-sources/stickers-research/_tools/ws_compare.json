@@ -1,0 +1,388 @@
+{
+ "special_week": {
+  "ws_files": [
+   "happy",
+   "hungry",
+   "sorry",
+   "thanks"
+  ],
+  "candidates": 7,
+  "already_in_ws": [
+   {
+    "file": "special_week/ingame_thanks_en.png",
+    "ws": "thanks",
+    "mse": 0.0
+   }
+  ]
+ },
+ "silence_suzuka": {
+  "ws_files": [
+   "calm",
+   "cheerful",
+   "content",
+   "hello"
+  ],
+  "candidates": 4,
+  "already_in_ws": [
+   {
+    "file": "silence_suzuka/ingame_hello_en.png",
+    "ws": "hello",
+    "mse": 0.0
+   }
+  ]
+ },
+ "oguri_cap": {
+  "ws_files": [
+   "calm",
+   "happy",
+   "laughing",
+   "sorry"
+  ],
+  "candidates": 4,
+  "already_in_ws": [
+   {
+    "file": "oguri_cap/ingame_carrot_snack_jp.png",
+    "ws": "happy",
+    "mse": 0.0
+   }
+  ]
+ },
+ "tamamo_cross": {
+  "ws_files": [
+   "happy",
+   "laughing",
+   "smug",
+   "surprised"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "tamamo_cross/ingame_surprised_en.png",
+    "ws": "surprised",
+    "mse": 0.0
+   }
+  ]
+ },
+ "daitaku_helios": {
+  "ws_files": [
+   "happy",
+   "laughing",
+   "okay",
+   "smug"
+  ],
+  "candidates": 1,
+  "already_in_ws": []
+ },
+ "daiichi_ruby": {
+  "ws_files": [
+   "content",
+   "elegant",
+   "happy",
+   "shy"
+  ],
+  "candidates": 1,
+  "already_in_ws": []
+ },
+ "tm_opera_o": {
+  "ws_files": [
+   "confident",
+   "laughing",
+   "proud",
+   "smug"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "tm_opera_o/ingame_wink_jp.png",
+    "ws": "smug",
+    "mse": 0.0
+   }
+  ]
+ },
+ "meisho_doto": {
+  "ws_files": [
+   "calm",
+   "excited",
+   "laughing",
+   "sorry"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "meisho_doto/ingame_sorry_en.png",
+    "ws": "sorry",
+    "mse": 0.0
+   }
+  ]
+ },
+ "grass_wonder": {
+  "ws_files": [
+   "laughing",
+   "please",
+   "sorry"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "grass_wonder/ingame_apology_en.png",
+    "ws": "sorry",
+    "mse": 0.0
+   }
+  ]
+ },
+ "el_condor_pasa": {
+  "ws_files": [
+   "excited",
+   "laughing",
+   "okay"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "el_condor_pasa/ingame_congrats_en.png",
+    "ws": "excited",
+    "mse": 0.0
+   }
+  ]
+ },
+ "tokai_teio": {
+  "ws_files": [
+   "confident",
+   "happy",
+   "smug"
+  ],
+  "candidates": 5,
+  "already_in_ws": [
+   {
+    "file": "tokai_teio/ingame_greeting_en.png",
+    "ws": "happy",
+    "mse": 0.0
+   }
+  ]
+ },
+ "mejiro_mcqueen": {
+  "ws_files": [
+   "haughty",
+   "polite",
+   "surprised"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "mejiro_mcqueen/ingame_shock_jp.png",
+    "ws": "surprised",
+    "mse": 0.0
+   }
+  ]
+ },
+ "mejiro_palmer": {
+  "ws_files": [
+   "excited",
+   "happy",
+   "laughing"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "mejiro_palmer/ingame_whats_up_en.png",
+    "ws": "happy",
+    "mse": 0.0
+   }
+  ]
+ },
+ "gold_ship": {
+  "ws_files": [
+   "fired-up",
+   "laughing",
+   "supportive"
+  ],
+  "candidates": 4,
+  "already_in_ws": [
+   {
+    "file": "gold_ship/ingame_victory_en.png",
+    "ws": "fired-up",
+    "mse": 0.0
+   }
+  ]
+ },
+ "hishi_amazon": {
+  "ws_files": [
+   "annoyed",
+   "confident",
+   "laughing"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "hishi_amazon/ingame_cheer_en.png",
+    "ws": "confident",
+    "mse": 0.0
+   }
+  ]
+ },
+ "symboli_rudolf": {
+  "ws_files": [
+   "cheerful",
+   "relaxed",
+   "smug"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "symboli_rudolf/ingame_easy_en.png",
+    "ws": "smug",
+    "mse": 0.0
+   }
+  ]
+ },
+ "air_groove": {
+  "ws_files": [
+   "happy",
+   "stern",
+   "thinking"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "air_groove/ingame_need_something_en.png",
+    "ws": "stern",
+    "mse": 0.0
+   }
+  ]
+ },
+ "daiwa_scarlet": {
+  "ws_files": [
+   "cheerful",
+   "determined",
+   "relieved"
+  ],
+  "candidates": 4,
+  "already_in_ws": [
+   {
+    "file": "daiwa_scarlet/ingame_dont_give_up_en.png",
+    "ws": "determined",
+    "mse": 0.0
+   }
+  ]
+ },
+ "vodka": {
+  "ws_files": [
+   "confident",
+   "confused",
+   "crying"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "vodka/ingame_splash_jp.png",
+    "ws": "crying",
+    "mse": 0.0
+   }
+  ]
+ },
+ "inari_one": {
+  "ws_files": [
+   "calm",
+   "laughing",
+   "smug"
+  ],
+  "candidates": 4,
+  "already_in_ws": [
+   {
+    "file": "inari_one/ingame_smug_en.png",
+    "ws": "smug",
+    "mse": 0.0
+   }
+  ]
+ },
+ "winning_ticket": {
+  "ws_files": [
+   "crying",
+   "happy",
+   "laughing"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "winning_ticket/ingame_crying_cheer_en.png",
+    "ws": "crying",
+    "mse": 0.0
+   }
+  ]
+ },
+ "nice_nature": {
+  "ws_files": [
+   "happy",
+   "reassuring",
+   "surprised"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "nice_nature/ingame_hey_en.png",
+    "ws": "happy",
+    "mse": 0.0
+   }
+  ]
+ },
+ "rice_shower": {
+  "ws_files": [
+   "nervous",
+   "sorry",
+   "thinking"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "rice_shower/ingame_sweat_jp.png",
+    "ws": "nervous",
+    "mse": 0.0
+   }
+  ]
+ },
+ "haru_urara": {
+  "ws_files": [
+   "excited",
+   "happy",
+   "laughing"
+  ],
+  "candidates": 3,
+  "already_in_ws": [
+   {
+    "file": "haru_urara/ingame_morning_en.png",
+    "ws": "happy",
+    "mse": 0.0
+   }
+  ]
+ },
+ "admira_vega": {
+  "ws_files": [
+   "happy",
+   "shy",
+   "thinking"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "admira_vega/ingame_thinking_en.png",
+    "ws": "thinking",
+    "mse": 0.0
+   }
+  ]
+ },
+ "agnes_tachyon": {
+  "ws_files": [
+   "happy",
+   "sleepy",
+   "smug"
+  ],
+  "candidates": 2,
+  "already_in_ws": [
+   {
+    "file": "agnes_tachyon/ingame_smug_en.png",
+    "ws": "smug",
+    "mse": 0.0
+   }
+  ]
+ }
+}

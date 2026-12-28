@@ -1,0 +1,25 @@
+{
+  "stickers": {
+    "nervous": {
+      "look": "nervous, crouching with a huge sweat drop and an anxious look, hands held to her chest"
+    },
+    "sorry": {
+      "look": "sorry, looking up with teary eyes and a hand on her chest, saying 'I'm sorry' (ごめんなさい)"
+    },
+    "thinking": {
+      "look": "thinking, gazing away with a quiet, pensive look, murmuring 'Hmm...' (ふぅん…)"
+    },
+    "determined": {
+      "look": "determined, beaming and reaching her hand forward with spirit, sunburst rays around her and the caption 'With feeling!'"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Rice Shower waves hello softly"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Rice Shower gives a shy, gentle smile, hand over her heart"
+    },
+    "gif-cheer": {
+      "look": "cheer, animated GIF reaction: Rice Shower raises both arms in a happy cheer"
+    }
+  }
+}

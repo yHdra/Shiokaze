@@ -1,0 +1,74 @@
+[
+ {
+  "n": 8,
+  "id": "11274879280243872201",
+  "dur": 3.5,
+  "desc": "a cartoon character with brown hair and red eyes is standing in a field .",
+  "tags": [
+   "agnes tachyon",
+   "uma musume",
+   "tachyon"
+  ],
+  "itemurl": "https://tenor.com/view/agnes-tachyon-uma-musume-tachyon-gif-11274879280243872201",
+  "gif_size": 920320,
+  "mp4_size": 120857,
+  "probe": {
+   "w": 294,
+   "h": 482,
+   "dur": 3.5,
+   "fps": 10.0,
+   "nb_frames": "35"
+  },
+  "w": 294,
+  "h": 482
+ },
+ {
+  "n": 9,
+  "id": "13998039574826462883",
+  "dur": 8.3,
+  "desc": "a close up of a person 's face with horse ears",
+  "tags": [
+   "agnes si",
+   "uma musume",
+   "Agnes Tachyon",
+   "si"
+  ],
+  "itemurl": "https://tenor.com/view/agnes-si-uma-musume-agnes-tachyon-si-gif-13998039574826462883",
+  "gif_size": 2425851,
+  "mp4_size": 319697,
+  "probe": {
+   "w": 352,
+   "h": 360,
+   "dur": 8.3,
+   "fps": 10.0,
+   "nb_frames": "83"
+  },
+  "w": 352,
+  "h": 360
+ },
+ {
+  "n": 10,
+  "id": "9397649089822309290",
+  "dur": 5.066667,
+  "desc": "a drawing of a girl with brown hair and a white jacket with a tie and a question mark above her head",
+  "tags": [
+   "umamusume",
+   "anime",
+   "Agnes",
+   "Agnes Tachyon",
+   "Tachyon"
+  ],
+  "itemurl": "https://tenor.com/view/umamusume-anime-agnes-agnes-tachyon-tachyon-gif-9397649089822309290",
+  "gif_size": 3875364,
+  "mp4_size": 352908,
+  "probe": {
+   "w": 400,
+   "h": 400,
+   "dur": 5.066667,
+   "fps": 15.0,
+   "nb_frames": "76"
+  },
+  "w": 400,
+  "h": 400
+ }
+]

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шиоказе · Скачки Трэйсена</title>
+  <meta name="description" content="Шиоказе · Скачки Трэйсена — интерактивный детерминированный прототип забегов академии Трэйсен: телеметрия, репортаж, мысли героинь и прогноз тренировок.">
+  <!--
+    Сгенерировано tools/build-race-demo.mjs. Не редактируйте race/index.html вручную:
+    правьте race/src/*, tools/race-core.mjs, tools/race-story.mjs, race/voices.json и пересоберите:
+      node tools/build-race-demo.mjs
+    Страница полностью автономна: без CDN, внешних шрифтов, сети и обязательного сервера.
+  -->
+  <style>
+/*__STYLES__*/
+  </style>
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="48" height="48" role="presentation">
+            <defs>
+              <linearGradient id="bmGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fbbf24"/>
+                <stop offset="1" stop-color="#fb7185"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#bmGrad)"/>
+            <path d="M10 28c5-7 10-7 14-2s9 5 14-2" fill="none" stroke="#0b1220" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M10 36c5-6 10-6 14-1s9 4 14-2" fill="none" stroke="#0b1220" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+            <circle cx="33" cy="15" r="4.2" fill="#0b1220"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Шиоказе · Скачки Трэйсена</h1>
+          <p class="tagline">Детерминированный прототип: математика — в коде, характер — в репликах. Без LLM, CDN и внешних библиотек.</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="themeToggle" class="btn ghost" type="button" aria-label="Переключить тему">Светлая тема</button>
+      </div>
+    </header>
+
+    <section class="setup card" aria-label="Настройки забега">
+      <div class="setup-grid">
+        <div class="field">
+          <span class="field-label" id="lblDistance">Дистанция</span>
+          <div class="chips" id="distanceChips" role="group" aria-labelledby="lblDistance"></div>
+          <span class="field-hint" id="distanceHint"></span>
+        </div>
+        <div class="field">
+          <span class="field-label" id="lblSurface">Покрытие</span>
+          <div class="chips" id="surfaceChips" role="group" aria-labelledby="lblSurface"></div>
+          <span class="field-hint" id="surfaceHint">Трава быстрее, грунт проверяет характер.</span>
+        </div>
+        <div class="field">
+          <label class="field-label" for="seedInput">Seed</label>
+          <div class="seed-row">
+            <input id="seedInput" class="input" type="number" inputmode="numeric" step="1" value="42" autocomplete="off">
+            <button id="seedDice" class="btn ghost icon-btn" type="button" title="Случайный seed" aria-label="Случайный seed">🎲</button>
+          </div>
+          <span class="field-hint">Один seed — один и тот же забег.</span>
+        </div>
+        <div class="field field-wide">
+          <span class="field-label" id="lblLineup">Состав</span>
+          <div class="chips" id="lineupChips" role="group" aria-labelledby="lblLineup"></div>
+          <span class="field-hint" id="lineupHint"></span>
+        </div>
+      </div>
+
+      <div id="customPanel" class="custom-panel" hidden>
+        <div class="custom-head">
+          <span class="custom-count" id="customCount">Выбрано: 8</span>
+          <div class="custom-actions">
+            <button id="customCore" class="btn tiny" type="button">Стартовая восьмёрка</button>
+            <button id="customAll" class="btn tiny" type="button">Все 26</button>
+          </div>
+        </div>
+        <div id="customGrid" class="custom-grid" role="group" aria-label="Выбор участниц"></div>
+      </div>
+
+      <div class="setup-actions">
+        <button id="runBtn" class="btn primary big" type="button">▶ Свободный забег</button>
+        <span class="field-hint" id="runHint">Забег считается мгновенно прямо в браузере; смотрите его как трансляцию.</span>
+      </div>
+    </section>
+
+    <!--cup-->
+    <main class="layout">
+      <section class="track-card card" aria-label="Трек и управление воспроизведением">
+        <div class="track-head">
+          <div class="track-titles">
+            <h2 id="raceTitle">Воскресная миля</h2>
+            <p id="raceSub" class="muted"></p>
+          </div>
+          <div class="clock-box" aria-live="off">
+            <span id="clock" class="clock">0:00.00</span>
+            <span id="clockTotal" class="clock-total">/ 0:00.00</span>
+          </div>
+        </div>
+
+        <div class="track-wrap">
+          <svg id="trackSvg" class="track-svg" viewBox="0 0 1000 652" role="img" aria-label="Схема овального трека с дорожками и бегуньями"></svg>
+          <div id="toastLayer" class="toast-layer" aria-hidden="true"></div>
+        </div>
+
+        <div class="transport">
+          <button id="playBtn" class="btn primary play-btn" type="button">▶ Пуск</button>
+          <button id="restartBtn" class="btn ghost icon-btn" type="button" title="Начать забег заново" aria-label="Начать забег заново">⟲</button>
+          <input id="seek" class="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Перемотка забега">
+          <div class="transport-side">
+            <div id="speedBtns" class="speed-btns" role="group" aria-label="Скорость воспроизведения"></div>
+            <span id="progressText" class="progress-text">0 / 1600 м</span>
+          </div>
+        </div>
+
+        <div id="statStrip" class="stat-strip">
+          <div class="stat">
+            <span class="stat-label">Лидер</span>
+            <span class="stat-value" id="statLeader">—</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Отрыв</span>
+            <span class="stat-value" id="statGap">—</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Финиш</span>
+            <span class="stat-value" id="statFinish">—</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side">
+        <section class="card leaderboard-card" aria-label="Лидерборд">
+          <div class="card-head">
+            <h2>Лидерборд</h2>
+            <span class="muted small" id="leaderboardMeta"></span>
+          </div>
+          <div class="lb-legend muted small">
+            <span><i class="legend-dot speed"></i>скорость</span>
+            <span><i class="legend-dot energy"></i>энергия</span>
+            <span>⚡ навык</span>
+            <span>💨 драфтинг</span>
+          </div>
+          <div id="leaderboard" class="leaderboard"></div>
+        </section>
+
+        <section class="card feed-card" aria-label="Лента забега">
+          <div class="card-head">
+            <h2>Лента забега</h2>
+            <span class="muted small">репортаж и мысли</span>
+          </div>
+          <div id="feed" class="feed" tabindex="0"></div>
+        </section>
+      </aside>
+    </main>
+
+    <section id="protocolCard" class="card protocol-card" aria-label="Протокол забега" hidden>
+      <div class="card-head">
+        <h2>Протокол забега</h2>
+        <span class="muted small" id="protocolMeta"></span>
+      </div>
+      <p id="protocolHeadline" class="headline"></p>
+      <div id="podium" class="podium"></div>
+      <div class="table-wrap">
+        <table id="protocolTable" class="protocol-table"></table>
+      </div>
+      <h3 class="subhead">Реакции</h3>
+      <div id="reactions" class="reactions"></div>
+    </section>
+
+    <section id="trainingCard" class="card training-card" aria-label="Тренировка и прогноз">
+      <div class="card-head">
+        <h2>Тренировка</h2>
+        <span class="muted small">прибавка и прогноз на выбранных дистанции, покрытии и seed</span>
+      </div>
+      <div class="training-controls">
+        <label class="field">
+          <span class="field-label">Героиня</span>
+          <select id="trainChar" class="input select"></select>
+        </label>
+        <label class="field">
+          <span class="field-label">Действие</span>
+          <select id="trainAction" class="input select">
+            <option value="speed">Скорость (speed)</option>
+            <option value="stamina">Выносливость (stamina)</option>
+            <option value="power">Сила (power)</option>
+            <option value="guts">Характер (guts)</option>
+            <option value="wisdom">Мудрость (wisdom)</option>
+            <option value="rest">Отдых (rest)</option>
+          </select>
+        </label>
+        <label class="field field-narrow">
+          <span class="field-label">Сессий</span>
+          <input id="trainTimes" class="input" type="number" min="1" max="8" step="1" value="1">
+        </label>
+        <button id="trainBtn" class="btn" type="button">Рассчитать прогноз</button>
+      </div>
+      <div id="trainResult" class="training-result">
+        <p class="muted">Выберите героиню и действие — покажем прибавку к статам и как изменятся места в пяти заездах с тем же составом.</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Фанатская некоммерческая AU по Uma Musume: Pretty Derby для проекта Shiokaze. Персонажи принадлежат Cygames, Inc.
+      Прототип: <code>tools/race-core.mjs</code> · <code>tools/race-story.mjs</code> · <code>race/voices.json</code>; сборка — <code>node tools/build-race-demo.mjs</code>.</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <p style="padding:16px;text-align:center">Для интерактивного просмотра нужен JavaScript. Текстовый отчёт: <code>node tools/race-cli.mjs race --seed 42</code>.</p>
+  </noscript>
+
+  <script>
+(function () {
+"use strict";
+const DATA = /*__DATA__*/;
+
+/*__CORE__*/
+
+/*__STORY__*/
+
+/*__APP__*/
+})();
+  </script>
+</body>
+</html>

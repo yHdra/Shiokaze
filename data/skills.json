@@ -1,0 +1,398 @@
+[
+  {
+    "id": "best_in_japan",
+    "owner": "special_week",
+    "name": "Лучшая ума Японии",
+    "type": "unique",
+    "trigger": "last_spurt",
+    "chance": 0.86,
+    "effects": [{ "kind": "speed", "mult": 1.06, "duration_m": 300 }],
+    "description": "На последнем отрезке, когда силы на исходе, Спе вспоминает обещание мамам и выкладывается до конца."
+  },
+  {
+    "id": "silent_breakaway",
+    "owner": "silence_suzuka",
+    "name": "Тихий отрыв",
+    "type": "unique",
+    "trigger": "early",
+    "chance": 0.82,
+    "effects": [
+      { "kind": "speed", "mult": 1.04, "duration_m": 500 },
+      { "kind": "drain_save", "mult": 0.94, "duration_m": 500 }
+    ],
+    "description": "В начале забега Сузука уходит вперёд ровным, почти беззвучным темпом и бережёт дыхание."
+  },
+  {
+    "id": "hungry_legend",
+    "owner": "oguri_cap",
+    "name": "Голодная легенда",
+    "type": "unique",
+    "trigger": "late",
+    "chance": 0.84,
+    "effects": [{ "kind": "speed", "mult": 1.05, "duration_m": 400 }],
+    "description": "После половины дистанции Огури наконец просыпается и начинает есть соперниц одну за другой."
+  },
+  {
+    "id": "far_straight_cry",
+    "owner": "tamamo_cross",
+    "name": "Крик с дальней прямой",
+    "type": "unique",
+    "trigger": "final_corner",
+    "chance": 0.86,
+    "effects": [
+      { "kind": "speed", "mult": 1.05, "duration_m": 350 },
+      { "kind": "accel", "mult": 1.25, "duration_m": 200 }
+    ],
+    "description": "На последнем повороте Тамамо рявкает так, что соперницы вздрагивают, а сама вылетает из виража как из пушки."
+  },
+  {
+    "id": "party_in_front",
+    "owner": "daitaku_helios",
+    "name": "Вечеринка впереди",
+    "type": "unique",
+    "trigger": "start",
+    "chance": 0.84,
+    "effects": [{ "kind": "accel", "mult": 1.35, "duration_m": 180 }],
+    "description": "Гелиос стартует так, будто за спиной уже играет музыка и все смотрят только на неё."
+  },
+  {
+    "id": "cool_calculation",
+    "owner": "daiichi_ruby",
+    "name": "Холодный расчёт",
+    "type": "unique",
+    "trigger": "final_straight",
+    "chance": 0.82,
+    "effects": [
+      { "kind": "speed", "mult": 1.05, "duration_m": 300 },
+      { "kind": "drain_save", "mult": 0.9, "duration_m": 300 }
+    ],
+    "description": "Руби не паникует. Она давно посчитала, где именно нужно добавить ровно столько, сколько нужно."
+  },
+  {
+    "id": "kings_final_act",
+    "owner": "tm_opera_o",
+    "name": "Финальный акт короля",
+    "type": "unique",
+    "trigger": "last_spurt",
+    "chance": 0.84,
+    "effects": [
+      { "kind": "speed", "mult": 1.07, "duration_m": 250 },
+      { "kind": "accel", "mult": 1.2, "duration_m": 150 }
+    ],
+    "description": "Опера О не может закончить выступление буднично. Последние триста метров — его сцена."
+  },
+  {
+    "id": "tears_to_finish",
+    "owner": "meisho_doto",
+    "name": "Слёзы до финиша",
+    "type": "unique",
+    "trigger": "stamina_low",
+    "chance": 0.82,
+    "effects": [{ "kind": "speed", "mult": 1.04, "duration_m": 300 }],
+    "description": "Дото уже готова расплакаться, но продолжает бежать. Иногда этого оказывается достаточно."
+  },
+  {
+    "id": "gentle_smile",
+    "owner": "grass_wonder",
+    "name": "Мягкая улыбка",
+    "type": "unique",
+    "trigger": "final_straight",
+    "chance": 0.82,
+    "effects": [{ "kind": "speed", "mult": 1.05, "duration_m": 320 }],
+    "description": "Грасс мило улыбается — и на последней прямой перестаёт быть милой."
+  },
+  {
+    "id": "strongest_in_world",
+    "owner": "el_condor_pasa",
+    "name": "Сильнейшая в мире",
+    "type": "unique",
+    "trigger": "early",
+    "chance": 0.84,
+    "effects": [
+      { "kind": "speed", "mult": 1.04, "duration_m": 420 },
+      { "kind": "accel", "mult": 1.2, "duration_m": 200 }
+    ],
+    "description": "Эль объявляет себя сильнейшей в мире и бежит так, будто уже получила титул."
+  },
+  {
+    "id": "imperial_step",
+    "owner": "tokai_teio",
+    "name": "Императорский шаг",
+    "type": "unique",
+    "trigger": "final_corner",
+    "chance": 0.85,
+    "effects": [{ "kind": "speed", "mult": 1.06, "duration_m": 300 }],
+    "description": "Тэйо чувствует взгляды трибун и вспоминает, чей пример хочет повторить."
+  },
+  {
+    "id": "tea_ceremony",
+    "owner": "mejiro_mcqueen",
+    "name": "Чайная церемония",
+    "type": "unique",
+    "trigger": "mid",
+    "chance": 0.86,
+    "effects": [{ "kind": "drain_save", "mult": 0.88, "duration_m": 700 }],
+    "description": "Маккуин бежит так же безупречно, как заваривает чай: без спешки, без лишних движений."
+  },
+  {
+    "id": "team_spirit",
+    "owner": "mejiro_palmer",
+    "name": "Командный дух",
+    "type": "unique",
+    "trigger": "behind",
+    "chance": 0.8,
+    "effects": [{ "kind": "speed", "mult": 1.05, "duration_m": 350 }],
+    "description": "Палмер не любит бежать в одиночестве. Если она позади, значит, скоро будет обгон."
+  },
+  {
+    "id": "absurd_finish",
+    "owner": "gold_ship",
+    "name": "Абсурдный финиш",
+    "type": "unique",
+    "trigger": "late_random",
+    "chance": 0.5,
+    "effects": [
+      { "kind": "speed", "mult": 1.12, "duration_m": 220 },
+      { "kind": "accel", "mult": 1.3, "duration_m": 150 }
+    ],
+    "description": "Никто, включая саму Голд Шип, не знает, что она выкинет на финише. Иногда это гениально."
+  },
+  {
+    "id": "dorm_mistress",
+    "owner": "hishi_amazon",
+    "name": "Хозяйка общежития",
+    "type": "unique",
+    "trigger": "overtake",
+    "chance": 0.84,
+    "effects": [
+      { "kind": "speed", "mult": 1.05, "duration_m": 300 },
+      { "kind": "accel", "mult": 1.2, "duration_m": 180 }
+    ],
+    "description": "Хиши не привыкла уступать дорогу. Если она кого-то обходит, то делает это основательно."
+  },
+  {
+    "id": "emperors_will",
+    "owner": "symboli_rudolf",
+    "name": "Воля императора",
+    "type": "unique",
+    "trigger": "mid",
+    "chance": 0.86,
+    "effects": [
+      { "kind": "speed", "mult": 1.04, "duration_m": 500 },
+      { "kind": "drain_save", "mult": 0.94, "duration_m": 500 }
+    ],
+    "description": "Рудольф не повышает голос. Ей достаточно решить, что этот забег уже её."
+  },
+  {
+    "id": "royal_bearing",
+    "owner": "air_groove",
+    "name": "Королевская осанка",
+    "type": "unique",
+    "trigger": "final_straight",
+    "chance": 0.83,
+    "effects": [{ "kind": "speed", "mult": 1.05, "duration_m": 320 }],
+    "description": "Эйр Грув не позволяет себе выглядеть уставшей. Даже когда очень хочется."
+  },
+  {
+    "id": "perfect_plan",
+    "owner": "daiwa_scarlet",
+    "name": "Идеальный план",
+    "type": "unique",
+    "trigger": "final_corner",
+    "chance": 0.84,
+    "effects": [{ "kind": "speed", "mult": 1.06, "duration_m": 300 }],
+    "description": "Скарлет всё рассчитала ещё вчера. Осталось только не дать Водке всё испортить."
+  },
+  {
+    "id": "straight_strike",
+    "owner": "vodka",
+    "name": "Прямой удар",
+    "type": "unique",
+    "trigger": "overtake",
+    "chance": 0.84,
+    "effects": [
+      { "kind": "speed", "mult": 1.05, "duration_m": 280 },
+      { "kind": "accel", "mult": 1.25, "duration_m": 150 }
+    ],
+    "description": "Водка не любит сложные схемы. Увидела спину — догнала."
+  },
+  {
+    "id": "tote_luck",
+    "owner": "inari_one",
+    "name": "Удача на тотализаторе",
+    "type": "unique",
+    "trigger": "mid_random",
+    "chance": 0.72,
+    "effects": [
+      { "kind": "speed", "mult": 1.05, "duration_m": 300 },
+      { "kind": "restore", "amount": 18 }
+    ],
+    "description": "Инари Ван ставит на себя. Иногда вселенная соглашается."
+  },
+  {
+    "id": "lucky_ticket",
+    "owner": "winning_ticket",
+    "name": "Счастливый билет",
+    "type": "unique",
+    "trigger": "final_corner",
+    "chance": 0.76,
+    "effects": [
+      { "kind": "speed", "mult": 1.07, "duration_m": 300 },
+      { "kind": "accel", "mult": 1.2, "duration_m": 160 }
+    ],
+    "description": "Уининг Тикет верит в удачу. На финишном повороте её билет иногда оказывается выигрышным."
+  },
+  {
+    "id": "third_place_irony",
+    "owner": "nice_nature",
+    "name": "Третье место?",
+    "type": "unique",
+    "trigger": "stamina_low",
+    "chance": 0.78,
+    "effects": [{ "kind": "speed", "mult": 1.05, "duration_m": 300 }],
+    "description": "Нейчур привыкла, что её списывают со счетов. На последних метрах это иногда помогает."
+  },
+  {
+    "id": "blue_rose",
+    "owner": "rice_shower",
+    "name": "Синяя роза",
+    "type": "unique",
+    "trigger": "last_spurt",
+    "chance": 0.82,
+    "effects": [{ "kind": "speed", "mult": 1.06, "duration_m": 300 }],
+    "description": "Райс боится, что снова всё испортит. Потом перестаёт бояться и бежит."
+  },
+  {
+    "id": "never_give_up",
+    "owner": "haru_urara",
+    "name": "Никогда не сдавайся",
+    "type": "unique",
+    "trigger": "behind",
+    "chance": 0.9,
+    "effects": [
+      { "kind": "speed", "mult": 1.05, "duration_m": 400 },
+      { "kind": "drain_save", "mult": 0.9, "duration_m": 400 }
+    ],
+    "description": "Хару Урара проигрывает почти всегда. Это никогда не мешало ей бежать до конца с улыбкой."
+  },
+  {
+    "id": "dark_flame",
+    "owner": "admira_vega",
+    "name": "Тёмное пламя",
+    "type": "unique",
+    "trigger": "last_spurt",
+    "chance": 0.83,
+    "effects": [{ "kind": "speed", "mult": 1.07, "duration_m": 280 }],
+    "description": "Вега копит злость весь забег. На последних трёхстах метрах она наконец находит ей применение."
+  },
+  {
+    "id": "experiment",
+    "owner": "agnes_tachyon",
+    "name": "Эксперимент",
+    "type": "unique",
+    "trigger": "mid_random",
+    "chance": 0.7,
+    "effects": [{ "kind": "speed", "mult": 1.08, "duration_m": 350 }],
+    "description": "Тахион проверяет гипотезу: что будет, если резко ускориться прямо сейчас? Результат непредсказуем."
+  },
+  {
+    "id": "clean_start",
+    "owner": null,
+    "name": "Старт с места",
+    "type": "common",
+    "trigger": "start",
+    "chance": 0.55,
+    "effects": [{ "kind": "accel", "mult": 1.2, "duration_m": 150 }],
+    "description": "Уверенный старт без заминки."
+  },
+  {
+    "id": "steady_pace",
+    "owner": null,
+    "name": "Ровный темп",
+    "type": "common",
+    "trigger": "mid",
+    "chance": 0.5,
+    "effects": [{ "kind": "drain_save", "mult": 0.93, "duration_m": 500 }],
+    "description": "Бегунья держит темп и не тратит лишние силы."
+  },
+  {
+    "id": "straight_overtake",
+    "owner": null,
+    "name": "Обгон по прямой",
+    "type": "common",
+    "trigger": "overtake",
+    "chance": 0.5,
+    "effects": [{ "kind": "speed", "mult": 1.03, "duration_m": 220 }],
+    "description": "Обгон на прямой проходит чище, чем в повороте."
+  },
+  {
+    "id": "final_corner",
+    "owner": null,
+    "name": "Последний поворот",
+    "type": "common",
+    "trigger": "final_corner",
+    "chance": 0.5,
+    "effects": [{ "kind": "speed", "mult": 1.03, "duration_m": 250 }],
+    "description": "Кто хорошо проходит последний поворот, тот хорошо финиширует."
+  },
+  {
+    "id": "last_kick",
+    "owner": null,
+    "name": "Финишный рывок",
+    "type": "common",
+    "trigger": "last_spurt",
+    "chance": 0.5,
+    "effects": [{ "kind": "speed", "mult": 1.04, "duration_m": 220 }],
+    "description": "На последних метрах открывается второе дыхание."
+  },
+  {
+    "id": "second_wind",
+    "owner": null,
+    "name": "Второе дыхание",
+    "type": "common",
+    "trigger": "stamina_low",
+    "chance": 0.5,
+    "effects": [{ "kind": "restore", "amount": 20 }],
+    "description": "Организм вспоминает, что ещё может."
+  },
+  {
+    "id": "pace_reader",
+    "owner": null,
+    "name": "Чувство темпа",
+    "type": "common",
+    "trigger": "early",
+    "chance": 0.5,
+    "effects": [{ "kind": "drain_save", "mult": 0.94, "duration_m": 400 }],
+    "description": "Бегунья сразу находит удобный темп."
+  },
+  {
+    "id": "leader_aura",
+    "owner": null,
+    "name": "Взгляд лидера",
+    "type": "common",
+    "trigger": "behind",
+    "chance": 0.45,
+    "effects": [{ "kind": "speed", "mult": 1.03, "duration_m": 260 }],
+    "description": "Находиться позади неприятно, но это хороший повод прибавить."
+  },
+  {
+    "id": "dirt_stride",
+    "owner": null,
+    "name": "Грунтовый шаг",
+    "type": "common",
+    "trigger": "mid",
+    "chance": 0.4,
+    "effects": [{ "kind": "drain_save", "mult": 0.95, "duration_m": 600 }],
+    "description": "На грунте важно не проваливаться в поворотах."
+  },
+  {
+    "id": "iron_nerves",
+    "owner": null,
+    "name": "Железные нервы",
+    "type": "common",
+    "trigger": "final_corner",
+    "chance": 0.45,
+    "effects": [{ "kind": "accel", "mult": 1.15, "duration_m": 200 }],
+    "description": "Спокойствие на последнем повороте сохраняет скорость."
+  }
+]

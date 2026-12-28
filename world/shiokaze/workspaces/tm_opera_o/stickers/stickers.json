@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "smug": {
+      "look": "smug, posing with one hand across her face and a self-satisfied smile, golden sparkles around her"
+    },
+    "proud": {
+      "look": "proud, standing tall with a confident smile and pink sparkles all around"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a delighted grin and waving in her pink and gold stage outfit"
+    },
+    "confident": {
+      "look": "confident, standing with a poised smile in her blue and gold outfit"
+    },
+    "gif-sleepy": {
+      "look": "sleepy, animated GIF reaction: T.M. Opera O dozes off, eyes closed and serene"
+    },
+    "gif-thinking": {
+      "look": "thinking, animated GIF reaction: T.M. Opera O rests her chin on her hand, deep in thought"
+    },
+    "gif-laughing": {
+      "look": "laughing, animated GIF reaction: T.M. Opera O throws her head back in a hearty laugh"
+    },
+    "gif-wink": {
+      "look": "wink, animated GIF reaction: T.M. Opera O winks at you with a playful smile"
+    }
+  }
+}

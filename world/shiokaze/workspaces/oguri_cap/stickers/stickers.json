@@ -1,0 +1,31 @@
+{
+  "stickers": {
+    "happy": {
+      "look": "happy, eyes closed and munching a carrot with one hand on her cheek, little clouds of delight around her"
+    },
+    "sorry": {
+      "look": "sorry, looking down with a gloomy expression and saying 'Sorry...' (すまない…)"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a joyful grin and waving in her white and blue racewear"
+    },
+    "calm": {
+      "look": "calm, standing quietly with a gentle smile in her white and gold outfit"
+    },
+    "hungry": {
+      "look": "hungry, dozing in her green frog hood while hugging a carrot, drooling and murmuring 'I'm hungry' (おなかすいた)"
+    },
+    "gif-hungry": {
+      "look": "hungry, animated GIF reaction: Oguri Cap eats happily with puffed cheeks, savoring her food"
+    },
+    "gif-happy": {
+      "look": "happy, animated GIF reaction: Oguri Cap gives a warm, gentle smile"
+    },
+    "gif-sleepy": {
+      "look": "sleepy, animated GIF reaction: Oguri Cap sits up in bed, sleepy-eyed and still half asleep"
+    },
+    "gif-tea": {
+      "look": "tea, animated GIF reaction: Oguri Cap cradles a cup of tea, calm and content"
+    }
+  }
+}

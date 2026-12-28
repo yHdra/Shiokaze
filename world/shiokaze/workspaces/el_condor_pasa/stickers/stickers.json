@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "excited": {
+      "look": "excited, throwing her arms wide with stars in her eyes and shouting 'Congratulations!'"
+    },
+    "okay": {
+      "look": "okay, beaming and flashing an 'OK!' sign with orange dots around her (オッケーです)"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a huge grin and waving in her red and gold outfit"
+    },
+    "gif-surprised": {
+      "look": "surprised, animated GIF reaction: El Condor Pasa gasps, wide-eyed and surprised"
+    },
+    "gif-dance": {
+      "look": "dance, animated GIF reaction: El Condor Pasa breaks into a lively dance in her purple dress"
+    }
+  }
+}

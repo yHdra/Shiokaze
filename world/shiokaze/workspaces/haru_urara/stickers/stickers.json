@@ -1,0 +1,25 @@
+{
+  "stickers": {
+    "happy": {
+      "look": "happy, throwing her arms wide in an energetic greeting, saying 'Morning!'"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a huge cheerful grin and waving in her red and white outfit"
+    },
+    "excited": {
+      "look": "excited, arms spread wide with a joyful smile in her pink kimono"
+    },
+    "determined": {
+      "look": "determined, smiling bravely with a raised fist and declaring 'I won't give up, I won't lose!' (あきらめないよ 負けないよ)"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Haru Urara smiles sweetly with big sparkling eyes"
+    },
+    "gif-thumbsup": {
+      "look": "thumbsup, animated GIF reaction: Haru Urara gives a cheerful thumbs up"
+    },
+    "gif-chibi-dance": {
+      "look": "chibi-dance, animated GIF reaction: chibi Haru Urara dances happily beside a jukebox"
+    }
+  }
+}

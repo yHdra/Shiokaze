@@ -1,0 +1,22 @@
+{
+  "stickers": {
+    "surprised": {
+      "look": "surprised, eyes blank and mouth open in shock with a big '!?' and an exclamation mark"
+    },
+    "smug": {
+      "look": "smug, looking down her nose with a cool expression and sparkles, asking 'What do you want?' (なんの用ですの？)"
+    },
+    "smile": {
+      "look": "smile, eyes closed with a soft, relieved smile and a gentle blush, saying 'You keep me on edge' (ハラハラさせますわ)"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Mejiro McQueen waves politely with a refined, gentle smile"
+    },
+    "gif-shy": {
+      "look": "shy, animated GIF reaction: Mejiro McQueen fidgets nervously, looking away shyly"
+    },
+    "gif-chibi-dance": {
+      "look": "chibi-dance, animated GIF reaction: chibi Mejiro McQueen sways happily beside a jukebox"
+    }
+  }
+}

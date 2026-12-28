@@ -1,0 +1,25 @@
+# Локальные секреты, токены и состояние — никогда не коммитить
+.local/
+.env
+.env.*
+!.env.example
+.state/
+state.json
+link-codes.json
+openclaw.json*
+*.pem
+*.key
+
+# Движок Kazusa и зависимости — отдельные проекты/установки
+Kazusa/
+node_modules/
+.next/
+dist/
+__pycache__/
+*.pyc
+
+# Локальные данные и резервные копии
+*.sqlite3
+*.log
+*.bak-*
+/origin-*/

@@ -1,0 +1,208 @@
+{
+  "_comment": "Hand-made picks for Shiokaze avatars and stickers (updated 2026-12-28 with agent #5 research picks). Edit here, then run tools/art/build_art.py. Source's avatar: official (Icon).png close-up from umamusu.wiki. Sticker sources: stamp (file in art-sources/cache/umamusu-wiki/stamps/), petit (Game Asset petit chr title without 'File:'), charastand (Game Asset chara stand title without 'File:'), research (path inside art-sources/stickers-research/, e.g. 'silence_suzuka/line_smile.png' - 2x official LINE chibi or SigStick reserve). Rule: clean cute chibi, one heroine alone, her own image only, short caption.",
+  "avatar": { "role": "icon", "size": 512 },
+  "limits": { "core_min": 4, "core_max": 6, "other_min": 3, "other_max": 5 },
+  "characters": {
+    "special_week": {
+      "stickers": [
+        { "name": "thanks", "source": "stamp", "file": "100001GL.png", "look": "thanks, beaming with eyes squeezed shut and both fists raised, saying 'Thank you!' with sparkles" },
+        { "name": "happy", "source": "research", "file": "special_week/line_hello.png", "look": "happy, waving brightly with a cheerful grin and saying 'Yes!' (はーい), with green sparkles" },
+        { "name": "hungry", "source": "research", "file": "special_week/line_dinner.png", "look": "hungry, grinning with a bowl of rice and a plate of food while carrots float around her" },
+        { "name": "sorry", "source": "research", "file": "special_week/line_sorry.png", "look": "sorry, squeezing her eyes shut and pressing her hands together in apology, sweating, saying 'Sorry' (ごめんね)" },
+        { "name": "snack", "source": "research", "file": "special_week/line_carrot.png", "look": "snack, happily munching a carrot on the run with puffed cheeks, a sweat drop and little sparkles" },
+        { "name": "crying", "source": "research", "file": "special_week/line_crying.png", "look": "crying, eyes shut and mouth wide open in comical defeat, wailing 'I lost!' (負けましたぁ)" }
+      ]
+    },
+    "silence_suzuka": {
+      "stickers": [
+        { "name": "hello", "source": "stamp", "file": "100002GL.png", "look": "hello, tilting her head with a soft smile and saying 'Hello...'" },
+        { "name": "smile", "source": "research", "file": "silence_suzuka/line_smile.png", "look": "smile, eyes closed with a serene, happy smile, surrounded by soft green sparkles" },
+        { "name": "thanks", "source": "research", "file": "silence_suzuka/line_thanks.png", "look": "thanks, smiling gently with a soft blush and saying 'Thank you' (ありがとう), warm sparkles around her" },
+        { "name": "cheerful", "source": "petit", "file": "Game Asset petit chr 1002 100230 0011.png", "look": "cheerful, smiling with eyes closed and waving happily in her blue summer dress" }
+      ]
+    },
+    "oguri_cap": {
+      "stickers": [
+        { "name": "happy", "source": "stamp", "file": "100007.png", "look": "happy, eyes closed and munching a carrot with one hand on her cheek, little clouds of delight around her" },
+        { "name": "sorry", "source": "research", "file": "oguri_cap/line_sorry.png", "look": "sorry, looking down with a gloomy expression and saying 'Sorry...' (すまない…)" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1006 100601 0011.png", "look": "laughing, eyes closed in a joyful grin and waving in her white and blue racewear" },
+        { "name": "calm", "source": "petit", "file": "Game Asset petit chr 1006 100646 0010.png", "look": "calm, standing quietly with a gentle smile in her white and gold outfit" },
+        { "name": "hungry", "source": "research", "file": "oguri_cap/sigstick_hungry.png", "look": "hungry, dozing in her green frog hood while hugging a carrot, drooling and murmuring 'I'm hungry' (おなかすいた)" }
+      ]
+    },
+    "tamamo_cross": {
+      "stickers": [
+        { "name": "surprised", "source": "stamp", "file": "100048GL.png", "look": "surprised, eyes squeezed shut and arms flung wide, blurting 'Da heck?!'" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1021 102101 0011.png", "look": "laughing, eyes closed in a big grin and waving in her blue and red outfit" },
+        { "name": "smug", "source": "petit", "file": "Game Asset petit chr 1021 102101 0010.png", "look": "smug, standing with a confident little smile in her blue and red outfit" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1021 102143 0011.png", "look": "happy, smiling with eyes closed and waving in her purple outfit" }
+      ]
+    },
+    "daitaku_helios": {
+      "stickers": [
+        { "name": "okay", "source": "stamp", "file": "413197354.png", "look": "okay, winking and giving a little salute with a playful smile, saying 'Got it!' (りょ！)" },
+        { "name": "excited", "source": "research", "file": "daitaku_helios/ingame_excited_jp.png", "look": "excited, jumping for joy with sparkling eyes and shouting 'Woohoo!' (ヒャッホー)" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1065 106501 0011.png", "look": "laughing, eyes closed in a bright grin and waving in her blue and white outfit" },
+        { "name": "smug", "source": "petit", "file": "Game Asset petit chr 1065 106520 0010.png", "look": "smug, standing coolly with a confident smile, top hat and orange flower" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1065 106520 0011.png", "look": "happy, eyes closed with a beaming smile and waving in her top hat and red outfit" }
+      ]
+    },
+    "daiichi_ruby": {
+      "stickers": [
+        { "name": "content", "source": "petit", "file": "Game Asset petit chr 1085 108501 0010.png", "look": "content, standing calmly with a soft smile in her purple racewear" },
+        { "name": "determined", "source": "research", "file": "daiichi_ruby/ingame_determined_jp.png", "look": "determined, gazing ahead with a resolute sparkle and declaring 'To even greater heights...!' (至高へ…！さらなる)" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1085 108501 0011.png", "look": "happy, raising a hand to her chest with a gentle smile in her purple racewear" },
+        { "name": "shy", "source": "petit", "file": "Game Asset petit chr 1085 108520 0011.png", "look": "shy, holding a hand to her chest with a bashful smile in her blue idol dress" },
+        { "name": "elegant", "source": "petit", "file": "Game Asset petit chr 1085 108520 0010.png", "look": "elegant, standing gracefully with a serene smile in her blue idol dress" }
+      ]
+    },
+    "tm_opera_o": {
+      "stickers": [
+        { "name": "smug", "source": "stamp", "file": "100013.png", "look": "smug, posing with one hand across her face and a self-satisfied smile, golden sparkles around her" },
+        { "name": "proud", "source": "research", "file": "tm_opera_o/line_sparkle.png", "look": "proud, standing tall with a confident smile and pink sparkles all around" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1015 101501 0011.png", "look": "laughing, eyes closed in a delighted grin and waving in her pink and gold stage outfit" },
+        { "name": "confident", "source": "petit", "file": "Game Asset petit chr 1015 101510 0010.png", "look": "confident, standing with a poised smile in her blue and gold outfit" }
+      ]
+    },
+    "meisho_doto": {
+      "stickers": [
+        { "name": "sorry", "source": "stamp", "file": "100046GL.png", "look": "sorry, crying with tears flying and pressing her hands together in apology, saying 'I'm so sorry...'" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1058 105801 0011.png", "look": "laughing, eyes closed in a happy grin and waving in her blue and red outfit" },
+        { "name": "excited", "source": "petit", "file": "Game Asset petit chr 1058 105840 0011.png", "look": "excited, arms spread wide with a big smile in her orange and black outfit" },
+        { "name": "calm", "source": "petit", "file": "Game Asset petit chr 1058 105801 0010.png", "look": "calm, standing timidly with a soft smile in her blue and red outfit" }
+      ]
+    },
+    "grass_wonder": {
+      "stickers": [
+        { "name": "sorry", "source": "stamp", "file": "100039GL.png", "look": "sorry, sitting with eyes closed and head bowed, saying 'I'm very sorry'" },
+        { "name": "please", "source": "research", "file": "grass_wonder/line_please.png", "look": "please, clasping her hands with a hopeful heart and asking 'Please' (おねがいします)" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1011 101101 0011.png", "look": "laughing, eyes closed in a gentle smile and waving in her blue and white racewear" }
+      ]
+    },
+    "el_condor_pasa": {
+      "stickers": [
+        { "name": "excited", "source": "stamp", "file": "100006GL.png", "look": "excited, throwing her arms wide with stars in her eyes and shouting 'Congratulations!'" },
+        { "name": "okay", "source": "research", "file": "el_condor_pasa/line_ok.png", "look": "okay, beaming and flashing an 'OK!' sign with orange dots around her (オッケーです)" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1014 101401 0011.png", "look": "laughing, eyes closed in a huge grin and waving in her red and gold outfit" }
+      ]
+    },
+    "tokai_teio": {
+      "stickers": [
+        { "name": "happy", "source": "stamp", "file": "100010GL.png", "look": "happy, winking and waving brightly with stars around her, saying 'Nice to meetcha!'" },
+        { "name": "hello", "source": "research", "file": "tokai_teio/line_hello.png", "look": "hello, winking brightly and waving with stars around her, saying 'Yahoo!' (やっほーい)" },
+        { "name": "cheer", "source": "research", "file": "tokai_teio/line_cheer.png", "look": "cheer, eyes closed in a delighted smile with her hands clasped, saying 'This is the best!' (最高だよ！)" },
+        { "name": "agree", "source": "research", "file": "tokai_teio/line_agree.png", "look": "agree, grinning and giving a big thumbs-up with sparkles, saying 'Exactly!!' (それな!!)" }
+      ]
+    },
+    "mejiro_mcqueen": {
+      "stickers": [
+        { "name": "surprised", "source": "stamp", "file": "100017.png", "look": "surprised, eyes blank and mouth open in shock with a big '!?' and an exclamation mark" },
+        { "name": "smug", "source": "research", "file": "mejiro_mcqueen/line_smug.png", "look": "smug, looking down her nose with a cool expression and sparkles, asking 'What do you want?' (なんの用ですの？)" },
+        { "name": "smile", "source": "research", "file": "mejiro_mcqueen/line_smile.png", "look": "smile, eyes closed with a soft, relieved smile and a gentle blush, saying 'You keep me on edge' (ハラハラさせますわ)" }
+      ]
+    },
+    "mejiro_palmer": {
+      "stickers": [
+        { "name": "happy", "source": "stamp", "file": "100059GL.png", "look": "happy, winking and pointing with a bright grin, saying 'What's up?'" },
+        { "name": "excited", "source": "stamp", "file": "413197364.png", "look": "excited, dashing forward at full speed in her yellow outfit, shouting 'Racing wild!' (爆走中！)" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1064 106401 0011.png", "look": "laughing, eyes closed in a cheerful grin and waving in her green and yellow outfit" }
+      ]
+    },
+    "gold_ship": {
+      "stickers": [
+        { "name": "fired-up", "source": "stamp", "file": "100009GL.png", "look": "fired-up, charging forward with a fierce grin and flames, shouting 'Victory or Death!'" },
+        { "name": "supportive", "source": "research", "file": "gold_ship/line_otukare.png", "look": "supportive, smiling gently with a plate of fish and saying 'Good work!' (おつかれ！)" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1007 100701 0011.png", "look": "laughing, eyes closed in a cheeky grin and waving in her red and white racewear" },
+        { "name": "teasing", "source": "research", "file": "gold_ship/line_sign.png", "look": "teasing, holding up a whiteboard with a cheeky grin that reads 'Play the fool!' (ボケろ), red exclamation marks around her" }
+      ]
+    },
+    "hishi_amazon": {
+      "stickers": [
+        { "name": "confident", "source": "stamp", "file": "100028GL.png", "look": "confident, grinning boldly and beckoning with a raised hand, calling 'One-on-one!'" },
+        { "name": "annoyed", "source": "research", "file": "hishi_amazon/line_angry.png", "look": "annoyed, pouting with arms crossed and little puffs of steam around her head" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1012 101201 0011.png", "look": "laughing, eyes closed in a bright grin and waving in her blue and white outfit" }
+      ]
+    },
+    "symboli_rudolf": {
+      "stickers": [
+        { "name": "smug", "source": "stamp", "file": "100014GL.png", "look": "smug, leaning on her desk with steepled fingers and a knowing smile, saying 'Easy'" },
+        { "name": "confident", "source": "research", "file": "symboli_rudolf/line_confident.png", "look": "confident, grinning with sparkles and declaring 'That sort of thing is a piece of cake!' (そんなもの鎧袖一触だ！)" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1017 101701 0011.png", "look": "happy, eyes closed in a warm smile and waving in her green and gold outfit" }
+      ]
+    },
+    "air_groove": {
+      "stickers": [
+        { "name": "stern", "source": "stamp", "file": "100041GL.png", "look": "stern, looking over her shoulder with a sharp, serious gaze, asking 'Need something?'" },
+        { "name": "thinking", "source": "research", "file": "air_groove/line_understand.png", "look": "thinking, arms crossed with a calm, knowing look, saying 'I see' (なるほどね)" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1018 101801 0011.png", "look": "happy, eyes closed in a soft smile and waving in her blue and white outfit" }
+      ]
+    },
+    "daiwa_scarlet": {
+      "stickers": [
+        { "name": "determined", "source": "stamp", "file": "100012GL.png", "look": "determined, pumping her fists with tears at the corners of her eyes, shouting 'Don't give up!'" },
+        { "name": "cheerful", "source": "research", "file": "daiwa_scarlet/line_morning.png", "look": "cheerful, smiling brightly with her hands raised beside her face, saying 'Morning!' (おはよー)" },
+        { "name": "charging", "source": "research", "file": "daiwa_scarlet/sigstick_charging_en.png", "look": "charging, resting her head on the table to recharge with a little lightning bolt overhead and the caption 'Charging...'" }
+      ]
+    },
+    "vodka": {
+      "stickers": [
+        { "name": "crying", "source": "stamp", "file": "100004.png", "look": "crying, wailing with tears and splashes around her as she rides a little toy horse" },
+        { "name": "confused", "source": "stamp", "file": "413197362.png", "look": "confused, looking sideways with a puzzled frown and a big question mark" },
+        { "name": "confident", "source": "stamp", "file": "61500323.png", "look": "confident, grinning with her hands on her hips and saying 'Count on me!' (よろしく頼む！)" }
+      ]
+    },
+    "inari_one": {
+      "stickers": [
+        { "name": "smug", "source": "stamp", "file": "100060GL.png", "look": "smug, eyes closed with a self-satisfied smile and a tiny horse on her head, captioned 'Cultured'" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1034 103401 0011.png", "look": "laughing, eyes closed in a big happy grin and waving in her purple outfit" },
+        { "name": "calm", "source": "petit", "file": "Game Asset petit chr 1034 103443 0010.png", "look": "calm, standing with a relaxed smile in her red and gold outfit" },
+        { "name": "playful", "source": "research", "file": "inari_one/sigstick_tehee_en.png", "look": "playful, winking and flashing double peace signs with a cheeky grin, captioned 'Tee-hee♥'" },
+        { "name": "love", "source": "research", "file": "inari_one/sigstick_love_jp.png", "look": "love, eyes closed in a happy smile with hearts floating around her and the caption 'Love' (ラブ)" }
+      ]
+    },
+    "winning_ticket": {
+      "stickers": [
+        { "name": "crying", "source": "stamp", "file": "100038GL.png", "look": "crying, overwhelmed with tears and clasping her hands, shouting 'OH THE FEELS'" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1035 103501 0011.png", "look": "laughing, eyes closed in a joyful grin and waving in her red and white racewear" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1035 103516 0011.png", "look": "happy, eyes closed in a bright smile and waving in her brown and gold outfit" }
+      ]
+    },
+    "nice_nature": {
+      "stickers": [
+        { "name": "happy", "source": "stamp", "file": "100027GL.png", "look": "happy, winking and waving with a playful grin, saying 'Hey'" },
+        { "name": "surprised", "source": "research", "file": "nice_nature/sigstick_shocked.png", "look": "surprised, eyes wide and mouth open with a green exclamation mark and a red shock mark beside her" },
+        { "name": "reassuring", "source": "stamp", "file": "664604281.png", "look": "reassuring, smiling warmly with sparkling eyes, saying 'It's okay, because!' (大丈夫、だって！)" }
+      ]
+    },
+    "rice_shower": {
+      "stickers": [
+        { "name": "nervous", "source": "stamp", "file": "100003.png", "look": "nervous, crouching with a huge sweat drop and an anxious look, hands held to her chest" },
+        { "name": "sorry", "source": "stamp", "file": "413197359.png", "look": "sorry, looking up with teary eyes and a hand on her chest, saying 'I'm sorry' (ごめんなさい)" },
+        { "name": "thinking", "source": "stamp", "file": "413197338.png", "look": "thinking, gazing away with a quiet, pensive look, murmuring 'Hmm...' (ふぅん…)" },
+        { "name": "determined", "source": "research", "file": "rice_shower/sigstick_with_feeling_en.png", "look": "determined, beaming and reaching her hand forward with spirit, sunburst rays around her and the caption 'With feeling!'" }
+      ]
+    },
+    "haru_urara": {
+      "stickers": [
+        { "name": "happy", "source": "stamp", "file": "100018GL.png", "look": "happy, throwing her arms wide in an energetic greeting, saying 'Morning!'" },
+        { "name": "laughing", "source": "petit", "file": "Game Asset petit chr 1052 105201 0011.png", "look": "laughing, eyes closed in a huge cheerful grin and waving in her red and white outfit" },
+        { "name": "excited", "source": "petit", "file": "Game Asset petit chr 1052 105210 0011.png", "look": "excited, arms spread wide with a joyful smile in her pink kimono" },
+        { "name": "determined", "source": "research", "file": "haru_urara/line_dont_give_up.png", "look": "determined, smiling bravely with a raised fist and declaring 'I won't give up, I won't lose!' (あきらめないよ 負けないよ)" }
+      ]
+    },
+    "admira_vega": {
+      "stickers": [
+        { "name": "thinking", "source": "stamp", "file": "100064GL.png", "look": "thinking, eyes closed and hand on her chin with a calm, pensive look, murmuring 'Hmm...'" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1033 103301 0011.png", "look": "happy, eyes closed in a soft smile and raising a hand in her blue and black outfit" },
+        { "name": "shy", "source": "petit", "file": "Game Asset petit chr 1033 103346 0011.png", "look": "shy, holding a hand to her chest with a gentle smile in her white dress" }
+      ]
+    },
+    "agnes_tachyon": {
+      "stickers": [
+        { "name": "smug", "source": "stamp", "file": "100023GL.png", "look": "smug, resting her chin on her hand with half-lidded eyes and a knowing smirk, saying 'Heh'" },
+        { "name": "sleepy", "source": "petit", "file": "Game Asset petit chr 1032 103202 0010.png", "look": "sleepy, standing lazily with half-lidded eyes in her dark gold-trimmed outfit" },
+        { "name": "happy", "source": "petit", "file": "Game Asset petit chr 1032 103201 0011.png", "look": "happy, eyes closed in a satisfied smile and waving in her white lab coat" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, standing calmly with a soft smile in her purple racewear"
+    },
+    "determined": {
+      "look": "determined, gazing ahead with a resolute sparkle and declaring 'To even greater heights...!' (至高へ…！さらなる)"
+    },
+    "happy": {
+      "look": "happy, raising a hand to her chest with a gentle smile in her purple racewear"
+    },
+    "shy": {
+      "look": "shy, holding a hand to her chest with a bashful smile in her blue idol dress"
+    },
+    "elegant": {
+      "look": "elegant, standing gracefully with a serene smile in her blue idol dress"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Daiichi Ruby cups her cheeks with a serene, eyes-closed smile"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: chibi Daiichi Ruby turns and waves cheerfully"
+    },
+    "gif-clap": {
+      "look": "clap, animated GIF reaction: Daiichi Ruby claps gracefully with a soft smile"
+    },
+    "gif-peace": {
+      "look": "peace, animated GIF reaction: Daiichi Ruby flashes a cheerful peace sign under the blue sky"
+    }
+  }
+}

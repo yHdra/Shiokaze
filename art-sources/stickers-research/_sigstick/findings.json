@@ -1,0 +1,20 @@
+{
+  "source": "SigStick (sigstick.com) — fan aggregator; sticker packs are user/Telegram re-uploads of official stamp art and fan edits",
+  "listing": "https://www.sigstick.com/topic/uma-musume — 76 packs found (scrolled topic page), shortlist inspected in browser",
+  "access_note": "Direct curl to sigstick.com pack pages is blocked by Cloudflare (403/challenge); pack data was read from the page's __NEXT_DATA__ JSON via a real browser session, sticker images downloaded from cdn2.cdnstep.com",
+  "reviewed_packs": [
+    {"pack": "kjcEB1m4mIuY1Sf1e87H", "title": "Umamusume: Pretty Derby MIX!", "author": "Noxtura", "n": 17, "verdict": "mostly clean chibi (official in-game arts + 3 anime-style rejects); 1 pick: Nice Nature '!' (#15)"},
+    {"pack": "iwH3bboTVzQUbjqcsm1h", "title": "Umamusume: Pretty Derby 1st Race", "author": "lyly", "n": 20, "verdict": "JP in-game chibi set (duplicates of wiki) + extras; picks: Oguri 'おなかすいた' (#11), Inari 'ラブ' (#17); rest duplicates or other characters (Taiki-like tan girl 'OK', pink-haired girl, tan girl 'いいね', unidentified 'おやすみぃ'/'興味深いな')"},
+    {"pack": "uim3c9jpEVv8LdIZ81To", "title": "Umamusume: Pretty Derby 2nd Race", "author": "lyly", "n": 20, "verdict": "JP in-game chibi set + extras; only #01 '?' is a candidate (Meisho Doto, medium confidence -> _review/_sigstick); rest duplicates or other/unidentified characters"},
+    {"pack": "R60uHnoyXU1A3e5YgtK7", "title": "Umamusume Stamps", "author": "SigStick", "n": 20, "verdict": "EN versions of official in-game chibi stamps; 14 are duplicates/EN twins of wiki stamps; pick: Oguri 'You earned a nap' (#18); #14/#15/#07/#19 are other/unidentified characters (tan 'Great!', 'Good night', 'Excellent!', star-praying girl)"},
+    {"pack": "ZrXVHNMJ4TmMotPR1ZyR", "title": "Umamusume Stamps", "author": "SigStick", "n": 11, "verdict": "EN extras; picks: Rice Shower 'With feeling!' (#00), Inari 'Tee-hee♥' (#05), Daiwa 'Charging...' (#09); #01 pink girl, #03 'Hip, Hip, Mun!', #04 'RAKU SHIIN!!', #08 'Interesting', #10 'Let's get swole!' = other/unidentified characters"},
+    {"pack": "4KjMuK2DkUaMRI1uX7K7", "title": "ウマ娘1", "author": "Umamusume", "n": 20, "verdict": "JP mirror of the same official chibi stamps; no new unique picks"},
+    {"pack": "UT5ik9icxTXFLjSVSCAh", "title": "gold ship umamusume", "author": "piapro", "n": 13, "verdict": "rejected: anime screenshots / 3D shots / memes, not chibi stamps"},
+    {"pack": "egKaqmnZ9QV7WohtdKiU", "title": "Umamusume", "author": "DunklesNuke", "n": 5, "verdict": "rejected: anime screenshots"},
+    {"pack": "L83j7hVcdVLkXBAq083a", "title": "Uma musume", "author": "noschiemon", "n": 13, "verdict": "rejected: fan art / memes / low quality"},
+    {"pack": "w82iKpGmF8k9iEt5m2RR", "title": "Uma musume 1", "author": "mocos23", "n": 20, "verdict": "rejected: memes / screenshots / low quality"},
+    {"pack": "e5KW08t63hkUFJzTWdqR", "title": "umamusume:Neo Universe", "author": "—", "n": 19, "verdict": "rejected: Neo Universe (not one of the 26), anime/screenshots"}
+  ],
+  "not_inspected": "Other ~60 packs in the topic listing are for characters outside the 26 (Cinderella Gray, Manhattan Cafe, Matikanetannhauser, Jungle Pocket, Biwa Hayahide, Nakayama Festa, etc.), animated/GIF packs, NSFW/meme packs, or single-character Telegram screenshot packs (sampled similar '@umamusume_stickers' Telegram packs -> anime screenshots, not chibi).",
+  "quality_note": "SigStick sticker files are small (170-190 px, one 305 px) and many have an opaque white background (RGB, not RGBA); they are backup-grade versus official 256px in-game PNG and 370x320 LINE CDN PNG (transparent)."
+}

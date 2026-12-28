@@ -1,0 +1,868 @@
+{
+ "generated": "2026-12-28T00:40:43Z",
+ "note": "REFERENCE ONLY. Catalogue of all official In-game stamp (JP) / In-game stamp (EN) from umamusu.wiki galleries. Do NOT deploy as a shared pack: a heroine may only send stamps depicting herself. Files are kept so the parent can pick the right one per heroine.",
+ "counts": {
+  "total": 45,
+  "jp": 26,
+  "en": 19,
+  "style_ok_true": 45,
+  "style_ok_false": 0
+ },
+ "items": [
+  {
+   "id": "special_week",
+   "file": "special_week/thanks_jp.png",
+   "lang": "jp",
+   "text": "ありがとうございます",
+   "mood": "thanks",
+   "style_ok": true,
+   "why": "Чиби Спешл Уик: глаза закрыты, широкая улыбка, руки вместе, искры; классический in-game стиль, крупная японская надпись, прозрачный фон.",
+   "look": "chibi Special Week smiling happily with eyes closed and hands together, caption \"ありがとうございます\"",
+   "source_url": "https://umamusu.wiki/w/images/c/c2/100001.png",
+   "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+   "wiki_file": "100001.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "special_week",
+   "file": "special_week/thanks_en.png",
+   "lang": "en",
+   "text": "Thank you!",
+   "mood": "thanks",
+   "style_ok": true,
+   "why": "Эталонный кандидат: тот же чистый милый чиби, короткая английская надпись «Thank you!», прозрачный фон.",
+   "look": "chibi Special Week smiling happily with eyes closed and hands together, caption \"Thank you!\"",
+   "source_url": "https://umamusu.wiki/w/images/f/f7/100001GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Special_Week/Gallery",
+   "wiki_file": "100001GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "silence_suzuka",
+   "file": "silence_suzuka/hello_jp.png",
+   "lang": "jp",
+   "text": "こんにちは…",
+   "mood": "hello",
+   "style_ok": true,
+   "why": "Чиби Сузука смотрит вбок, крупная вертикальная надпись «こんにちは…»; милый in-game стиль, прозрачный фон.",
+   "look": "chibi Silence Suzuka tilting her head and saying hello, caption \"こんにちは…\"",
+   "source_url": "https://umamusu.wiki/w/images/e/e1/100002.png",
+   "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+   "wiki_file": "100002.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "silence_suzuka",
+   "file": "silence_suzuka/hello_en.png",
+   "lang": "en",
+   "text": "Hello...",
+   "mood": "hello",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби, короткая английская надпись «Hello...».",
+   "look": "chibi Silence Suzuka tilting her head and saying hello, caption \"Hello...\"",
+   "source_url": "https://umamusu.wiki/w/images/8/81/100002GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Silence_Suzuka/Gallery",
+   "wiki_file": "100002GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "oguri_cap",
+   "file": "oguri_cap/carrot_snack_jp.png",
+   "lang": "jp",
+   "text": "",
+   "mood": "carrot_snack",
+   "style_ok": true,
+   "why": "Чиби Огури с закрытыми глазами уплетает морковку, искры; чисто, без текста. EN-версии нет. Самый милый стикер Огури.",
+   "look": "chibi Oguri Cap happily eating a carrot with eyes closed and sparkles",
+   "source_url": "https://umamusu.wiki/w/images/4/4c/100007.png",
+   "page_url": "https://umamusu.wiki/wiki/Oguri_Cap/Gallery",
+   "wiki_file": "100007.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tamamo_cross",
+   "file": "tamamo_cross/surprised_jp.png",
+   "lang": "jp",
+   "text": "なんだってね！",
+   "mood": "surprised",
+   "style_ok": true,
+   "why": "Чиби Тамамо вскидывает руки, энергичное удивление; крупная японская надпись.",
+   "look": "chibi Tamamo Cross throwing her arms out in surprise, caption \"なんだってね！\"",
+   "source_url": "https://umamusu.wiki/w/images/a/a2/100048.png",
+   "page_url": "https://umamusu.wiki/wiki/Tamamo_Cross/Gallery",
+   "wiki_file": "100048.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tamamo_cross",
+   "file": "tamamo_cross/surprised_en.png",
+   "lang": "en",
+   "text": "Da heck?!",
+   "mood": "surprised",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби, короткая английская надпись «Da heck?!».",
+   "look": "chibi Tamamo Cross throwing her arms out in surprise, caption \"Da heck?!\"",
+   "source_url": "https://umamusu.wiki/w/images/7/77/100048GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Tamamo_Cross/Gallery",
+   "wiki_file": "100048GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "daitaku_helios",
+   "file": "daitaku_helios/excited_jp.png",
+   "lang": "jp",
+   "text": "ヒャッホー",
+   "mood": "excited",
+   "style_ok": true,
+   "why": "Чиби Гелиос в прыжке с искрами, крупная розовая надпись «ヒャッホー»; EN-версии нет, надпись большая.",
+   "look": "chibi Daitaku Helios jumping excitedly with sparkles, caption \"ヒャッホー\"",
+   "source_url": "https://umamusu.wiki/w/images/0/02/100078.png",
+   "page_url": "https://umamusu.wiki/wiki/Daitaku_Helios/Gallery",
+   "wiki_file": "100078.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "daiichi_ruby",
+   "file": "daiichi_ruby/determined_jp.png",
+   "lang": "jp",
+   "text": "至高へ…！さらなる",
+   "mood": "determined",
+   "style_ok": true,
+   "why": "Чиби Руби с решительным взглядом; крупная японская надпись (её фраза), EN-версии нет.",
+   "look": "chibi Daiichi Ruby looking determined with sparkling eyes, caption \"至高へ…！さらなる\"",
+   "source_url": "https://umamusu.wiki/w/images/2/22/100080.png",
+   "page_url": "https://umamusu.wiki/wiki/Daiichi_Ruby/Gallery",
+   "wiki_file": "100080.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tm_opera_o",
+   "file": "tm_opera_o/wink_jp.png",
+   "lang": "jp",
+   "text": "",
+   "mood": "wink",
+   "style_ok": true,
+   "why": "Чиби Опера О подмигивает, искры; чисто, без текста. Самый чистый стикер Оперы.",
+   "look": "chibi T.M. Opera O winking confidently with sparkles",
+   "source_url": "https://umamusu.wiki/w/images/f/f2/100013.png",
+   "page_url": "https://umamusu.wiki/wiki/T.M._Opera_O/Gallery",
+   "wiki_file": "100013.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "meisho_doto",
+   "file": "meisho_doto/sorry_jp.png",
+   "lang": "jp",
+   "text": "ごめんなさい…",
+   "mood": "sorry",
+   "style_ok": true,
+   "why": "Чиби Дото сжимает кулачки и извиняется; крупная надпись.",
+   "look": "chibi Meisho Doto looking tearful and apologetic, caption \"ごめんなさい…\"",
+   "source_url": "https://umamusu.wiki/w/images/3/3b/100046.png",
+   "page_url": "https://umamusu.wiki/wiki/Meisho_Doto/Gallery",
+   "wiki_file": "100046.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "meisho_doto",
+   "file": "meisho_doto/sorry_en.png",
+   "lang": "en",
+   "text": "I'm so sorry...",
+   "mood": "sorry",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с английской надписью «I'm so sorry...».",
+   "look": "chibi Meisho Doto looking tearful and apologetic, caption \"I'm so sorry...\"",
+   "source_url": "https://umamusu.wiki/w/images/1/1c/100046GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Meisho_Doto/Gallery",
+   "wiki_file": "100046GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "grass_wonder",
+   "file": "grass_wonder/apology_jp.png",
+   "lang": "jp",
+   "text": "申し訳ございません",
+   "mood": "apology",
+   "style_ok": true,
+   "why": "Чиби Грасс кланяется, извиняется; крупная японская надпись.",
+   "look": "chibi Grass Wonder bowing politely and apologizing, caption \"申し訳ございません\"",
+   "source_url": "https://umamusu.wiki/w/images/a/a9/100039.png",
+   "page_url": "https://umamusu.wiki/wiki/Grass_Wonder/Gallery",
+   "wiki_file": "100039.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "grass_wonder",
+   "file": "grass_wonder/apology_en.png",
+   "lang": "en",
+   "text": "I'M VERY SORRY",
+   "mood": "apology",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с английской надписью «I'M VERY SORRY».",
+   "look": "chibi Grass Wonder bowing politely and apologizing, caption \"I'M VERY SORRY\"",
+   "source_url": "https://umamusu.wiki/w/images/0/09/100039GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Grass_Wonder/Gallery",
+   "wiki_file": "100039GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "el_condor_pasa",
+   "file": "el_condor_pasa/congrats_jp.png",
+   "lang": "jp",
+   "text": "Congratulation!!",
+   "mood": "congrats",
+   "style_ok": true,
+   "why": "Чиби Эль Кондор Паса радуется с искрами; английская надпись уже в JP-файле (с «Congratulation!!»).",
+   "look": "chibi El Condor Pasa cheering joyfully with sparkles, caption \"Congratulation!!\"",
+   "source_url": "https://umamusu.wiki/w/images/b/bd/100006.png",
+   "page_url": "https://umamusu.wiki/wiki/El_Condor_Pasa/Gallery",
+   "wiki_file": "100006.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "el_condor_pasa",
+   "file": "el_condor_pasa/congrats_en.png",
+   "lang": "en",
+   "text": "Congratulations!",
+   "mood": "congrats",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби, исправленная английская надпись «Congratulations!».",
+   "look": "chibi El Condor Pasa cheering joyfully with sparkles, caption \"Congratulations!\"",
+   "source_url": "https://umamusu.wiki/w/images/0/02/100006GL.png",
+   "page_url": "https://umamusu.wiki/wiki/El_Condor_Pasa/Gallery",
+   "wiki_file": "100006GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tokai_teio",
+   "file": "tokai_teio/greeting_jp.png",
+   "lang": "jp",
+   "text": "よろしく！",
+   "mood": "greeting",
+   "style_ok": true,
+   "why": "Чиби Тэйо машет рукой, искры; крупная японская надпись.",
+   "look": "chibi Tokai Teio waving cheerfully with sparkles, caption \"よろしく！\"",
+   "source_url": "https://umamusu.wiki/w/images/9/91/100010.png",
+   "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+   "wiki_file": "100010.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "tokai_teio",
+   "file": "tokai_teio/greeting_en.png",
+   "lang": "en",
+   "text": "Nice to meetcha!",
+   "mood": "greeting",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Nice to meetcha!».",
+   "look": "chibi Tokai Teio waving cheerfully with sparkles, caption \"Nice to meetcha!\"",
+   "source_url": "https://umamusu.wiki/w/images/5/5c/100010GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Tokai_Teio/Gallery",
+   "wiki_file": "100010GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "mejiro_mcqueen",
+   "file": "mejiro_mcqueen/shock_jp.png",
+   "lang": "jp",
+   "text": "",
+   "mood": "shock",
+   "style_ok": true,
+   "why": "Чиби Маккуин в шоке (символ молнии); чисто, без текста, EN-версии нет.",
+   "look": "chibi Mejiro McQueen looking shocked and startled with a lightning mark",
+   "source_url": "https://umamusu.wiki/w/images/4/48/100017.png",
+   "page_url": "https://umamusu.wiki/wiki/Mejiro_McQueen/Gallery",
+   "wiki_file": "100017.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "mejiro_palmer",
+   "file": "mejiro_palmer/whats_up_jp.png",
+   "lang": "jp",
+   "text": "どじゃん？",
+   "mood": "whats_up",
+   "style_ok": true,
+   "why": "Чиби Палмер с вопросительным жестом; крупная японская надпись.",
+   "look": "chibi Mejiro Palmer pointing at herself with a grin, caption \"どじゃん？\"",
+   "source_url": "https://umamusu.wiki/w/images/0/0f/100059.png",
+   "page_url": "https://umamusu.wiki/wiki/Mejiro_Palmer/Gallery",
+   "wiki_file": "100059.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "mejiro_palmer",
+   "file": "mejiro_palmer/whats_up_en.png",
+   "lang": "en",
+   "text": "What's up?",
+   "mood": "whats_up",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «What's up?».",
+   "look": "chibi Mejiro Palmer pointing at herself with a grin, caption \"What's up?\"",
+   "source_url": "https://umamusu.wiki/w/images/4/42/100059GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Mejiro_Palmer/Gallery",
+   "wiki_file": "100059GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "gold_ship",
+   "file": "gold_ship/victory_jp.png",
+   "lang": "jp",
+   "text": "絶対勝つ",
+   "mood": "victory",
+   "style_ok": true,
+   "why": "Чиби Голд Шип в боевом азарте; крупная японская надпись.",
+   "look": "chibi Gold Ship charging forward fiercely with a battle aura, caption \"絶対勝つ\"",
+   "source_url": "https://umamusu.wiki/w/images/2/2d/100009.png",
+   "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+   "wiki_file": "100009.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "gold_ship",
+   "file": "gold_ship/victory_en.png",
+   "lang": "en",
+   "text": "Victory or Death!",
+   "mood": "victory",
+   "style_ok": true,
+   "why": "Тот же чиби с английской надписью «Victory or Death!»; энергично-комично, не «милота», но чисто и соло.",
+   "look": "chibi Gold Ship charging forward fiercely with a battle aura, caption \"Victory or Death!\"",
+   "source_url": "https://umamusu.wiki/w/images/3/39/100009GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Gold_Ship/Gallery",
+   "wiki_file": "100009GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "hishi_amazon",
+   "file": "hishi_amazon/cheer_jp.png",
+   "lang": "jp",
+   "text": "ダイヤンっ！",
+   "mood": "cheer",
+   "style_ok": true,
+   "why": "Чиби Хиши в энергичном жесте, искры; крупная японская надпись.",
+   "look": "chibi Hishi Amazon pumping her fist energetically with sparkles, caption \"ダイヤンっ！\"",
+   "source_url": "https://umamusu.wiki/w/images/8/8e/100028.png",
+   "page_url": "https://umamusu.wiki/wiki/Hishi_Amazon/Gallery",
+   "wiki_file": "100028.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "hishi_amazon",
+   "file": "hishi_amazon/cheer_en.png",
+   "lang": "en",
+   "text": "One-on-one!",
+   "mood": "cheer",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «One-on-one!».",
+   "look": "chibi Hishi Amazon pumping her fist energetically with sparkles, caption \"One-on-one!\"",
+   "source_url": "https://umamusu.wiki/w/images/d/d9/100028GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Hishi_Amazon/Gallery",
+   "wiki_file": "100028GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "symboli_rudolf",
+   "file": "symboli_rudolf/easy_jp.png",
+   "lang": "jp",
+   "text": "余裕だな",
+   "mood": "easy",
+   "style_ok": true,
+   "why": "Чиби Рудольф с самодовольной улыбкой за столом; крупная японская надпись.",
+   "look": "chibi Symboli Rudolf smirking confidently with hands clasped on the table, caption \"余裕だな\"",
+   "source_url": "https://umamusu.wiki/w/images/8/8a/100014.png",
+   "page_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+   "wiki_file": "100014.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "symboli_rudolf",
+   "file": "symboli_rudolf/easy_en.png",
+   "lang": "en",
+   "text": "Easy",
+   "mood": "easy",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Easy».",
+   "look": "chibi Symboli Rudolf smirking confidently with hands clasped on the table, caption \"Easy\"",
+   "source_url": "https://umamusu.wiki/w/images/6/66/100014GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Symboli_Rudolf/Gallery",
+   "wiki_file": "100014GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "air_groove",
+   "file": "air_groove/need_something_jp.png",
+   "lang": "jp",
+   "text": "何か用か？",
+   "mood": "need_something",
+   "style_ok": true,
+   "why": "Чиби Эйр Грув, рука у подбородка, строгий взгляд; крупная японская надпись.",
+   "look": "chibi Air Groove with hand on chin raising an eyebrow, caption \"何か用か？\"",
+   "source_url": "https://umamusu.wiki/w/images/f/f3/100041.png",
+   "page_url": "https://umamusu.wiki/wiki/Air_Groove/Gallery",
+   "wiki_file": "100041.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "air_groove",
+   "file": "air_groove/need_something_en.png",
+   "lang": "en",
+   "text": "Need something?",
+   "mood": "need_something",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Need something?».",
+   "look": "chibi Air Groove with hand on chin raising an eyebrow, caption \"Need something?\"",
+   "source_url": "https://umamusu.wiki/w/images/0/08/100041GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Air_Groove/Gallery",
+   "wiki_file": "100041GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "daiwa_scarlet",
+   "file": "daiwa_scarlet/dont_give_up_jp.png",
+   "lang": "jp",
+   "text": "あきらめないで!!",
+   "mood": "dont_give_up",
+   "style_ok": true,
+   "why": "Чиби Дайва Скарлет сжимает кулачки, поддерживает; крупная японская надпись.",
+   "look": "chibi Daiwa Scarlet squeezing her fists and cheering you on, caption \"あきらめないで!!\"",
+   "source_url": "https://umamusu.wiki/w/images/d/dd/100012.png",
+   "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+   "wiki_file": "100012.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "daiwa_scarlet",
+   "file": "daiwa_scarlet/dont_give_up_en.png",
+   "lang": "en",
+   "text": "Don't give up!",
+   "mood": "dont_give_up",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Don't give up!».",
+   "look": "chibi Daiwa Scarlet squeezing her fists and cheering you on, caption \"Don't give up!\"",
+   "source_url": "https://umamusu.wiki/w/images/4/4a/100012GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Daiwa_Scarlet/Gallery",
+   "wiki_file": "100012GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "vodka",
+   "file": "vodka/splash_jp.png",
+   "lang": "jp",
+   "text": "",
+   "mood": "splash",
+   "style_ok": true,
+   "why": "Чиби Водка в брызгах, комично-испуганное лицо; чисто, без текста, EN-версии нет.",
+   "look": "chibi Vodka splashing into water with a comically panicked face",
+   "source_url": "https://umamusu.wiki/w/images/3/3b/100004.png",
+   "page_url": "https://umamusu.wiki/wiki/Vodka/Gallery",
+   "wiki_file": "100004.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "inari_one",
+   "file": "inari_one/smug_jp.png",
+   "lang": "jp",
+   "text": "だねぇ〜",
+   "mood": "smug",
+   "style_ok": true,
+   "why": "Чиби Инари с лисой-маскотом на голове, довольная; крупная японская надпись.",
+   "look": "chibi Inari One looking smug with a tiny fox mascot on her head, caption \"だねぇ〜\"",
+   "source_url": "https://umamusu.wiki/w/images/4/45/100060.png",
+   "page_url": "https://umamusu.wiki/wiki/Inari_One/Gallery",
+   "wiki_file": "100060.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "inari_one",
+   "file": "inari_one/smug_en.png",
+   "lang": "en",
+   "text": "Cultured",
+   "mood": "smug",
+   "style_ok": true,
+   "why": "Тот же чиби, EN-надпись «Cultured» (официальная, но мемно-локализованная).",
+   "look": "chibi Inari One looking smug with a tiny fox mascot on her head, caption \"Cultured\"",
+   "source_url": "https://umamusu.wiki/w/images/7/7c/100060GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Inari_One/Gallery",
+   "wiki_file": "100060GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "winning_ticket",
+   "file": "winning_ticket/crying_cheer_jp.png",
+   "lang": "jp",
+   "text": "応援よろしくお願いします",
+   "mood": "crying_cheer",
+   "style_ok": true,
+   "why": "Чиби Уининг Тикет с плачем-криком и зелёной вспышкой; крупная японская надпись.",
+   "look": "chibi Winning Ticket crying and cheering at the top of her lungs with a green burst, caption \"応援よろしくお願いします\"",
+   "source_url": "https://umamusu.wiki/w/images/2/20/100038.png",
+   "page_url": "https://umamusu.wiki/wiki/Winning_Ticket/Gallery",
+   "wiki_file": "100038.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "winning_ticket",
+   "file": "winning_ticket/crying_cheer_en.png",
+   "lang": "en",
+   "text": "OH THE FEELS",
+   "mood": "crying_cheer",
+   "style_ok": true,
+   "why": "Тот же чиби, EN-надпись «OH THE FEELS» (эмоционально-мемная, но официальная).",
+   "look": "chibi Winning Ticket crying and cheering at the top of her lungs with a green burst, caption \"OH THE FEELS\"",
+   "source_url": "https://umamusu.wiki/w/images/b/b8/100038GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Winning_Ticket/Gallery",
+   "wiki_file": "100038GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "nice_nature",
+   "file": "nice_nature/hey_jp.png",
+   "lang": "jp",
+   "text": "おいっすー",
+   "mood": "hey",
+   "style_ok": true,
+   "why": "Чиби Найс Нейчур сидит и машет; крупная японская надпись.",
+   "look": "chibi Nice Nature sitting and waving casually, caption \"おいっすー\"",
+   "source_url": "https://umamusu.wiki/w/images/1/14/100027.png",
+   "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+   "wiki_file": "100027.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "nice_nature",
+   "file": "nice_nature/hey_en.png",
+   "lang": "en",
+   "text": "Hey",
+   "mood": "hey",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Hey».",
+   "look": "chibi Nice Nature sitting and waving casually, caption \"Hey\"",
+   "source_url": "https://umamusu.wiki/w/images/4/4b/100027GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Nice_Nature/Gallery",
+   "wiki_file": "100027GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "rice_shower",
+   "file": "rice_shower/sweat_jp.png",
+   "lang": "jp",
+   "text": "",
+   "mood": "sweat",
+   "style_ok": true,
+   "why": "Чиби Райс Шауэр сидит, капельки пота; чисто, без текста, EN-версии нет. Очень милый стикер.",
+   "look": "chibi Rice Shower sitting nervously with sweat drops",
+   "source_url": "https://umamusu.wiki/w/images/3/31/100003.png",
+   "page_url": "https://umamusu.wiki/wiki/Rice_Shower/Gallery",
+   "wiki_file": "100003.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "haru_urara",
+   "file": "haru_urara/morning_jp.png",
+   "lang": "jp",
+   "text": "おはよー！",
+   "mood": "morning",
+   "style_ok": true,
+   "why": "Чиби Хару Урара с распростёртыми руками, искры; крупная японская надпись.",
+   "look": "chibi Haru Urara bouncing with arms spread wide and sparkles, caption \"おはよー！\"",
+   "source_url": "https://umamusu.wiki/w/images/d/da/100018.png",
+   "page_url": "https://umamusu.wiki/wiki/Haru_Urara/Gallery",
+   "wiki_file": "100018.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "haru_urara",
+   "file": "haru_urara/morning_en.png",
+   "lang": "en",
+   "text": "Morning!",
+   "mood": "morning",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Morning!».",
+   "look": "chibi Haru Urara bouncing with arms spread wide and sparkles, caption \"Morning!\"",
+   "source_url": "https://umamusu.wiki/w/images/4/43/100018GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Haru_Urara/Gallery",
+   "wiki_file": "100018GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "admira_vega",
+   "file": "admira_vega/thinking_jp.png",
+   "lang": "jp",
+   "text": "うーん",
+   "mood": "thinking",
+   "style_ok": true,
+   "why": "Чиби Адмайр Вега в задумчивой позе; крупная японская надпись.",
+   "look": "chibi Admire Vega resting her chin on her hand, thinking, caption \"うーん\"",
+   "source_url": "https://umamusu.wiki/w/images/4/47/100064.png",
+   "page_url": "https://umamusu.wiki/wiki/Admire_Vega/Gallery",
+   "wiki_file": "100064.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "admira_vega",
+   "file": "admira_vega/thinking_en.png",
+   "lang": "en",
+   "text": "Hmm...",
+   "mood": "thinking",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Hmm...».",
+   "look": "chibi Admire Vega resting her chin on her hand, thinking, caption \"Hmm...\"",
+   "source_url": "https://umamusu.wiki/w/images/a/ab/100064GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Admire_Vega/Gallery",
+   "wiki_file": "100064GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "agnes_tachyon",
+   "file": "agnes_tachyon/smug_jp.png",
+   "lang": "jp",
+   "text": "ふ〜ん",
+   "mood": "smug",
+   "style_ok": true,
+   "why": "Чиби Тахион с улыбочкой, рука у подбородка; крупная японская надпись.",
+   "look": "chibi Agnes Tachyon smirking with her hand on her chin, caption \"ふ〜ん\"",
+   "source_url": "https://umamusu.wiki/w/images/e/eb/100023.png",
+   "page_url": "https://umamusu.wiki/wiki/Agnes_Tachyon/Gallery",
+   "wiki_file": "100023.png",
+   "origin": "umamusu.wiki stamp (In-game stamp)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  },
+  {
+   "id": "agnes_tachyon",
+   "file": "agnes_tachyon/smug_en.png",
+   "lang": "en",
+   "text": "Heh",
+   "mood": "smug",
+   "style_ok": true,
+   "why": "Лучший кандидат: тот же чиби с короткой английской надписью «Heh».",
+   "look": "chibi Agnes Tachyon smirking with her hand on her chin, caption \"Heh\"",
+   "source_url": "https://umamusu.wiki/w/images/0/06/100023GL.png",
+   "page_url": "https://umamusu.wiki/wiki/Agnes_Tachyon/Gallery",
+   "wiki_file": "100023GL.png",
+   "origin": "umamusu.wiki stamp (In-game stamp EN)",
+   "official": true,
+   "dims": [
+    256,
+    256
+   ]
+  }
+ ]
+}

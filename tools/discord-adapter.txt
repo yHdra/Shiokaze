@@ -1,0 +1,36 @@
+  const configPath=process.env.SHIOKAZE_DISCORD_CONFIG
+  if(!configPath)throw Error('Укажите SHIOKAZE_DISCORD_CONFIG')
+  const policy=discordPolicy(JSON.parse(readFileSync(configPath,'utf8')),__ROSTER__)
+  return {
+    async start(handlers:TransportHandlers){
+      const me=await client.api.users.getCurrent()
+      client.on(GatewayDispatchEvents.MessageCreate,({data})=>{
+        if(data.type!==0&&data.type!==19)return
+        const msg=policy.incoming(data)
+        if(msg)handlers.line(msg)
+      })
+      gateway.on(WebSocketShardEvents.Error,()=>warn('Discord connection failed'))
+      /*CONNECTION*/
+    },
+    async post(channelId,line){
+      const payload=policy.outgoing(channelId,line)
+      if(!payload)throw Error('Публикация заблокирована правилами Shiokaze')
+      try{
+        const channel=await client.api.channels.get(channelId)
+        if(channel.type!==ChannelType.GuildText||channel.guild_id!==policy.guild)throw Error()
+        await client.api.channels.createMessage(channelId,payload)
+      }
+      catch{throw Error('Discord не принял сообщение')}
+    },
+    async check(channelId){
+      if(!policy.accepts(channelId))return {problem:'Канал закрыт правилами Shiokaze'}
+      const ch=await client.api.channels.get(channelId)
+      if(ch.type!==ChannelType.GuildText||ch.guild_id!==policy.guild)return {problem:'Нужен текстовый канал указанного сервера'}
+      return {name:ch.name}
+    },
+    async remove(){throw new MissingPermission()},
+    async typing(){},
+    async markUndelivered(){},
+    async stop(){client.removeAllListeners();await gateway.destroy()}
+  }
+}

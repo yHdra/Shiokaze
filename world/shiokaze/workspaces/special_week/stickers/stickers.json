@@ -1,0 +1,34 @@
+{
+  "stickers": {
+    "thanks": {
+      "look": "thanks, beaming with eyes squeezed shut and both fists raised, saying 'Thank you!' with sparkles"
+    },
+    "happy": {
+      "look": "happy, waving brightly with a cheerful grin and saying 'Yes!' (はーい), with green sparkles"
+    },
+    "hungry": {
+      "look": "hungry, grinning with a bowl of rice and a plate of food while carrots float around her"
+    },
+    "sorry": {
+      "look": "sorry, squeezing her eyes shut and pressing her hands together in apology, sweating, saying 'Sorry' (ごめんね)"
+    },
+    "snack": {
+      "look": "snack, happily munching a carrot on the run with puffed cheeks, a sweat drop and little sparkles"
+    },
+    "crying": {
+      "look": "crying, eyes shut and mouth wide open in comical defeat, wailing 'I lost!' (負けましたぁ)"
+    },
+    "gif-excited": {
+      "look": "excited, animated GIF reaction: Special Week pumps her fist with a bright, beaming smile and bounces happily"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Special Week smiles with her eyes closed and hands clasped, hopping happily"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Special Week waves both hands excitedly with a big cheerful grin"
+    },
+    "gif-hungry": {
+      "look": "hungry, animated GIF reaction: Special Week happily digs into a meal with chopsticks, beaming over her food"
+    }
+  }
+}

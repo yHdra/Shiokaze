@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "hello": {
+      "look": "hello, tilting her head with a soft smile and saying 'Hello...'"
+    },
+    "smile": {
+      "look": "smile, eyes closed with a serene, happy smile, surrounded by soft green sparkles"
+    },
+    "thanks": {
+      "look": "thanks, smiling gently with a soft blush and saying 'Thank you' (ありがとう), warm sparkles around her"
+    },
+    "cheerful": {
+      "look": "cheerful, smiling with eyes closed and waving happily in her blue summer dress"
+    },
+    "gif-peace": {
+      "look": "peace, animated GIF reaction: Silence Suzuka flashes a calm peace sign under a blue sky"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Silence Suzuka smiles softly and gives a gentle wink"
+    },
+    "gif-calm": {
+      "look": "calm, animated GIF reaction: Silence Suzuka blinks calmly, quiet and composed"
+    },
+    "gif-thinking": {
+      "look": "thinking, animated GIF reaction: pixel-art Silence Suzuka rests her chin on her hand, lost in thought"
+    }
+  }
+}

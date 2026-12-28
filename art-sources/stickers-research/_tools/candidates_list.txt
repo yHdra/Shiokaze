@@ -1,0 +1,102 @@
+## special_week Спешл Уик | ok 7 | rej 6
+    special_week/ingame_thanks_jp.png | thanks | jp | 'ありがとうございます' | in-game
+    special_week/ingame_thanks_en.png | thanks | en | 'Thank you!' | in-game
+    special_week/line_hello.png | hello | jp | 'はーい' | line LINE2x [370, 320]
+    special_week/line_dinner.png | hungry | none | '' | line LINE2x [370, 320]
+    special_week/line_carrot.png | snack | none | '' | line LINE2x [370, 320]
+    special_week/line_sorry.png | sorry | jp | 'ごめんね' | line LINE2x [370, 320]
+    special_week/line_crying.png | crying | jp | '負けましたぁ' | line LINE2x [370, 320]
+## silence_suzuka Сайленс Сузука | ok 4 | rej 5
+    silence_suzuka/ingame_hello_jp.png | hello | jp | 'こんにちは…' | in-game
+    silence_suzuka/ingame_hello_en.png | hello | en | 'Hello...' | in-game
+    silence_suzuka/line_thanks.png | thanks | jp | 'ありがとう' | line LINE2x [370, 320]
+    silence_suzuka/line_smile.png | smile | none | '' | line LINE2x [370, 320]
+## oguri_cap Огури Кап | ok 4 | rej 0
+    oguri_cap/ingame_carrot_snack_jp.png | carrot_snack | jp | '' | in-game
+    oguri_cap/line_sorry.png | sorry | jp | 'すまない…' | line LINE2x [370, 320]
+    oguri_cap/sigstick_hungry.png | hungry | jp | 'おなかすいた' | in-game SIG [187, 175] RGBA
+    oguri_cap/sigstick_nap_en.png | sleepy | en | 'You earned a nap' | in-game SIG [172, 173] RGB
+## tamamo_cross Тамамо Кросс | ok 2 | rej 0
+    tamamo_cross/ingame_surprised_jp.png | surprised | jp | 'なんだってね！' | in-game
+    tamamo_cross/ingame_surprised_en.png | surprised | en | 'Da heck?!' | in-game
+## daitaku_helios Дайтаку Гелиос | ok 1 | rej 2
+    daitaku_helios/ingame_excited_jp.png | excited | jp | 'ヒャッホー' | in-game
+## daiichi_ruby Дайичи Руби | ok 1 | rej 0
+    daiichi_ruby/ingame_determined_jp.png | determined | jp | '至高へ…！さらなる' | in-game
+## tm_opera_o Т.М. Опера О | ok 2 | rej 1
+    tm_opera_o/ingame_wink_jp.png | wink | jp | '' | in-game
+    tm_opera_o/line_sparkle.png | sparkle | none | '' | line LINE2x [370, 320]
+## meisho_doto Мэйшо Дото | ok 2 | rej 0
+    meisho_doto/ingame_sorry_jp.png | sorry | jp | 'ごめんなさい…' | in-game
+    meisho_doto/ingame_sorry_en.png | sorry | en | "I'm so sorry..." | in-game
+## grass_wonder Грасс Вондер | ok 3 | rej 1
+    grass_wonder/ingame_apology_jp.png | apology | jp | '申し訳ございません' | in-game
+    grass_wonder/ingame_apology_en.png | apology | en | "I'M VERY SORRY" | in-game
+    grass_wonder/line_please.png | please | jp | 'おねがいします♡' | line LINE2x [370, 320]
+## el_condor_pasa Эль Кондор Паса | ok 3 | rej 1
+    el_condor_pasa/ingame_congrats_jp.png | congrats | jp | 'Congratulation!!' | in-game
+    el_condor_pasa/ingame_congrats_en.png | congrats | en | 'Congratulations!' | in-game
+    el_condor_pasa/line_ok.png | ok | jp | 'OK' | line LINE2x [370, 320]
+## tokai_teio Токай Тэйо | ok 5 | rej 6
+    tokai_teio/ingame_greeting_jp.png | greeting | jp | 'よろしく！' | in-game
+    tokai_teio/ingame_greeting_en.png | greeting | en | 'Nice to meetcha!' | in-game
+    tokai_teio/line_hello.png | hello | jp | 'やっほーい' | line LINE2x [370, 320]
+    tokai_teio/line_cheer.png | cheer | jp | '最高だよ！' | line LINE2x [370, 320]
+    tokai_teio/line_agree.png | agree | jp | 'それな!!' | line LINE2x [370, 320]
+## mejiro_mcqueen Меджиро Маккуин | ok 3 | rej 7
+    mejiro_mcqueen/ingame_shock_jp.png | shock | jp | '' | in-game
+    mejiro_mcqueen/line_smug.png | smug | jp | 'なんの用ですの？' | line LINE2x [370, 320]
+    mejiro_mcqueen/line_smile.png | smile | jp | 'ハラハラさせますわ' | line LINE2x [370, 320]
+## mejiro_palmer Меджиро Палмер | ok 2 | rej 1
+    mejiro_palmer/ingame_whats_up_jp.png | whats_up | jp | 'どじゃん？' | in-game
+    mejiro_palmer/ingame_whats_up_en.png | whats_up | en | "What's up?" | in-game
+## gold_ship Голд Шип | ok 4 | rej 71
+    gold_ship/ingame_victory_jp.png | victory | jp | '絶対勝つ' | in-game
+    gold_ship/ingame_victory_en.png | victory | en | 'Victory or Death!' | in-game
+    gold_ship/line_otukare.png | cheers | jp | 'おつかれ！' | line LINE2x [370, 320]
+    gold_ship/line_sign.png | teasing | jp | 'ボケろ' | line LINE2x [370, 320]
+## hishi_amazon Хиши Амазон | ok 3 | rej 0
+    hishi_amazon/ingame_cheer_jp.png | cheer | jp | 'ダイヤンっ！' | in-game
+    hishi_amazon/ingame_cheer_en.png | cheer | en | 'One-on-one!' | in-game
+    hishi_amazon/line_angry.png | angry | none | '' | line LINE2x [370, 320]
+## symboli_rudolf Симболи Рудольф | ok 3 | rej 2
+    symboli_rudolf/ingame_easy_jp.png | easy | jp | '余裕だな' | in-game
+    symboli_rudolf/ingame_easy_en.png | easy | en | 'Easy' | in-game
+    symboli_rudolf/line_confident.png | confident | jp | 'そんなもの鎧袖一触だ！' | line LINE2x [370, 320]
+## air_groove Эйр Грув | ok 3 | rej 0
+    air_groove/ingame_need_something_jp.png | need_something | jp | '何か用か？' | in-game
+    air_groove/ingame_need_something_en.png | need_something | en | 'Need something?' | in-game
+    air_groove/line_understand.png | understand | jp | 'なるほどね' | line LINE2x [370, 320]
+## daiwa_scarlet Дайва Скарлет | ok 4 | rej 3
+    daiwa_scarlet/ingame_dont_give_up_jp.png | dont_give_up | jp | 'あきらめないで!!' | in-game
+    daiwa_scarlet/ingame_dont_give_up_en.png | dont_give_up | en | "Don't give up!" | in-game
+    daiwa_scarlet/line_morning.png | morning | jp | 'おはよー' | line LINE2x [370, 320]
+    daiwa_scarlet/sigstick_charging_en.png | charging | en | 'Charging...' | in-game SIG [170, 175] RGB
+## vodka Водка | ok 2 | rej 3
+    vodka/ingame_splash_jp.png | splash | jp | '' | in-game
+    vodka/line_please.png | please | jp | '頼む！よろしく' | line LINE2x [370, 320]
+## inari_one Инари Ван | ok 4 | rej 0
+    inari_one/ingame_smug_jp.png | smug | jp | 'だねぇ〜' | in-game
+    inari_one/ingame_smug_en.png | smug | en | 'Cultured' | in-game
+    inari_one/sigstick_tehee_en.png | playful | en | 'Tee-hee♥' | in-game SIG [176, 176] RGB
+    inari_one/sigstick_love_jp.png | love | jp | 'ラブ' | in-game SIG [181, 175] RGBA
+## winning_ticket Уининг Тикет | ok 2 | rej 1
+    winning_ticket/ingame_crying_cheer_jp.png | crying_cheer | jp | '応援よろしくお願いします' | in-game
+    winning_ticket/ingame_crying_cheer_en.png | crying_cheer | en | 'OH THE FEELS' | in-game
+## nice_nature Найс Нейчур | ok 3 | rej 5
+    nice_nature/ingame_hey_jp.png | hey | jp | 'おいっすー' | in-game
+    nice_nature/ingame_hey_en.png | hey | en | 'Hey' | in-game
+    nice_nature/sigstick_shocked.png | shocked | none | '' | in-game SIG [305, 263] RGBA
+## rice_shower Райс Шауэр | ok 2 | rej 4
+    rice_shower/ingame_sweat_jp.png | sweat | jp | '' | in-game
+    rice_shower/sigstick_with_feeling_en.png | determined | en | 'With feeling!' | in-game SIG [180, 178] RGB
+## haru_urara Хару Урара | ok 3 | rej 0
+    haru_urara/ingame_morning_jp.png | morning | jp | 'おはよー！' | in-game
+    haru_urara/ingame_morning_en.png | morning | en | 'Morning!' | in-game
+    haru_urara/line_dont_give_up.png | dont_give_up | jp | 'あきらめないよ 負けじゃないよ' | line LINE2x [370, 320]
+## admira_vega Адмайр Вега | ok 2 | rej 0
+    admira_vega/ingame_thinking_jp.png | thinking | jp | 'うーん' | in-game
+    admira_vega/ingame_thinking_en.png | thinking | en | 'Hmm...' | in-game
+## agnes_tachyon Агнес Тахион | ok 2 | rej 1
+    agnes_tachyon/ingame_smug_jp.png | smug | jp | 'ふ〜ん' | in-game
+    agnes_tachyon/ingame_smug_en.png | smug | en | 'Heh' | in-game

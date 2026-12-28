@@ -1,0 +1,25 @@
+{
+  "stickers": {
+    "smug": {
+      "look": "smug, eyes closed with a self-satisfied smile and a tiny horse on her head, captioned 'Cultured'"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a big happy grin and waving in her purple outfit"
+    },
+    "calm": {
+      "look": "calm, standing with a relaxed smile in her red and gold outfit"
+    },
+    "playful": {
+      "look": "playful, winking and flashing double peace signs with a cheeky grin, captioned 'Tee-hee♥'"
+    },
+    "love": {
+      "look": "love, eyes closed in a happy smile with hearts floating around her and the caption 'Love' (ラブ)"
+    },
+    "gif-smile": {
+      "look": "smile, animated GIF reaction: Inari One flashes a bright, lively smile"
+    },
+    "gif-wave": {
+      "look": "wave, animated GIF reaction: Inari One waves cheerfully in her tracksuit"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "stickers": {
+    "crying": {
+      "look": "crying, overwhelmed with tears and clasping her hands, shouting 'OH THE FEELS'"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed in a joyful grin and waving in her red and white racewear"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a bright smile and waving in her brown and gold outfit"
+    },
+    "gif-excited": {
+      "look": "excited, animated GIF reaction: Winning Ticket throws her arms up in triumph, beaming"
+    },
+    "gif-happy": {
+      "look": "happy, animated GIF reaction: Winning Ticket cheers happily with a raised arm"
+    }
+  }
+}

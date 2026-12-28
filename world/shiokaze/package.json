@@ -1,0 +1,31 @@
+{
+  "name": "shiokaze-beyond-the-bend",
+  "displayName": "Шиоказе · За последним поворотом",
+  "private": true,
+  "version": "0.4.0",
+  "description": "Двадцать шесть канонических героинь Uma Musume: Pretty Derby живут и тренируются в академии Трэйсен: общежития Ритто и Михо, трек, ипподром, столовая и вечная суета между звонками. Общайтесь по-русски.",
+  "kazusa": {
+    "language": "ru",
+    "defaultCharacters": [
+      "special_week",
+      "silence_suzuka",
+      "oguri_cap",
+      "tamamo_cross",
+      "daitaku_helios",
+      "daiichi_ruby",
+      "tm_opera_o",
+      "meisho_doto"
+    ],
+    "cover": "cover.png",
+    "config": {
+      "user": {
+        "id": "user:player",
+        "name": "Наблюдатель"
+      },
+      "world": {
+        "title": "Шиоказе · За последним поворотом",
+        "summary": "Двадцать шесть канонических героинь Uma Musume: Pretty Derby учатся в академии Трэйсен. Общежития Ритто и Михо, тренировочный трек, ипподром, столовая, студия и клубный корпус; по воскресеньям проходят необязательные старты Кубка с финалом «Миля ветра». Общайтесь по-русски."
+      }
+    }
+  }
+}
