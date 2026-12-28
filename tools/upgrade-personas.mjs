@@ -21,13 +21,14 @@ export function upgrade(folder,apply=false){
   const world=fs.realpathSync(folder)
   const pending=[],skipped=[]
   let current=0
-  for(const [rel,[before,after]] of Object.entries(manifest)){
+  for(const [rel,versions] of Object.entries(manifest)){
+    const after=versions.at(-1)
     const file=checked(world,rel)
     if(!fs.existsSync(file)){skipped.push(rel);continue}
     const old=fs.readFileSync(file)
     const actual=hash(old)
     if(actual===after){current++;continue}
-    if(actual!==before){skipped.push(rel);continue}
+    if(!versions.includes(actual)){skipped.push(rel);continue}
     const next=fs.readFileSync(checked(template,rel))
     if(hash(next)!==after)throw Error('Изменён шаблон 1.3: '+rel)
     pending.push({file,rel,old,next})
@@ -56,6 +57,6 @@ if(import.meta.main){
   const folder=process.argv[2]||path.join(root,'Kazusa/apps/kazusa/world')
   const apply=process.argv[3]==='--apply'
   const result=upgrade(folder,apply)
-  console.log(apply?'Обновлено':'Можно обновить',result.pending,'· Уже 1.3',result.current,'· Пропущено',result.skipped.length)
+  console.log(apply?'Обновлено':'Можно обновить',result.pending,'· Уже обновлено',result.current,'· Пропущено',result.skipped.length)
   for(const rel of result.skipped)console.log('Изменён или отсутствует:',rel)
 }
