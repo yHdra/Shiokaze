@@ -77,6 +77,18 @@ SHIOKAZE_ENGINE=$K node --test --test-isolation=none tools/discord-mesh-core.tes
 - Старый мост (`tools/discord-install.mjs`, `tools/discord-adapter.txt`, `docs/DISCORD.md`) — отдельный режим; его установщик и новый Mesh не запускайте одновременно.
 - Не подменяйте файлы действующего мира и не переносите в новую копию чужие ключи, `.state` и `openclaw.json`.
 
+## Брендинг Шиокезе и обновления
+
+Правки брендинга и отвязки от инфраструктуры Kazusa внесены в **установленную копию** `C:\Games\Shiokaze` (движок в этот репозиторий не входит; при переустановке из нового архива их нужно повторить или перенести):
+
+- **Пользовательский бренд — «Шиоказе»**: строки в `apps/web/messages/*.json`, hardcoded-сообщения веб-клиента, строки и описания плагина, имя плагина в `openclaw.plugin.json`, сообщения Discord-моста и `webhook`-имя переведены с `Kazusa` на `Шиоказе`.
+- **Наши ссылки**: GitHub — `https://github.com/yHdra/Shiokaze`, Discord — `https://discord.gg/vnb7GVFb`. Ссылки на Kazusa Cloud, апстримный GitHub, Discord, X и QQ из интерфейса удалены.
+- **Сетевые обращения к Kazusa убраны**: `scripts/update.mjs` смотрит в `yHdra/Shiokaze` (не в `f1yingbanana/kazusa`), development-автообновление отключено, перед применением архива проверяется наличие `apps/web/package.json`; `apps/kazusa/world-sources.json` не содержит реестр `openrp.ai` (`"registries": []`); `STARTER_ORIGIN`, `starter/package.json`, ссылки в настройках и `discord-mesh` User-Agent указывают на наш репозиторий; `Kazusa/VERSION` = `1.4`.
+- **Обновления через кнопку**: чтобы она реально скачивала сборку, в `yHdra/Shiokaze` нужно публиковать GitHub Release с совместимым архивом (содержащим `apps/web/package.json` и структуру приложения). Сейчас релизов нет — проверка обновлений показывает текущую версию `1.4` без ошибок.
+- **OpenRP как провайдер**: эндпоинты `openrp.ai/api/v1` остаются в коде только как необязательный провайдер моделей (Jev/embeddings/voice) и не вызываются, если провайдер не выбран и ключ не задан.
+- **Технические имена не переименовывать массово**: `Kazusa/`, `@kazusa/*`, `KAZUSA_*`, маршруты `/kazusa/*`, id плагина `kazusa`, лицензионные упоминания движка (Apache 2.0, f1yingbanana) оставлены для совместимости и атрибуции; в интерфейсе и внешних ссылках их нет. При правках UI заменяйте значения строк/сообщений, а не ключи и импорты.
+- **После правок движка**: пересобрать плагин `node scripts/build-plugin.mjs` из `Kazusa/`, проверить веб-клиент `node ..\..\node_modules\typescript\bin\tsc -p tsconfig.json --noEmit` из `Kazusa/apps/web`, синхронизировать `tools/discord-mesh/service.mjs` с копией в `apps/kazusa/plugins/kazusa/src/discord-mesh/`, затем перезапустить игру.
+
 ## Discord Mesh: инварианты приватности
 
 - **Invitation-only по умолчанию:** новая группа создаётся с `access: "invite"`; только явно открытая (`open: true`) доступна тренерам без приглашения. **Общий чат `#общий` — общий** для всех привязанных тренеров.
